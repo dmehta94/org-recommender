@@ -1,23 +1,16 @@
 {
- "generated_at": "2026-11-27T01:57:49+00:00",
+ "generated_at": "2026-11-27T17:00:29+00:00",
  "model": "tfidf",
- "targets": 40,
- "candidates": 46,
+ "targets": 53,
+ "candidates": 51,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.415,
-    "recall_at_10": 0.675,
-    "targets": 40,
-    "pool": 46
-   },
-   {
-    "model": "embed",
-    "mrr": 0.386,
-    "recall_at_10": 0.575,
-    "targets": 40,
-    "pool": 46
+    "mrr": 0.394,
+    "recall_at_10": 0.736,
+    "targets": 53,
+    "pool": 51
    }
   ],
   "labels": [
@@ -49,13 +42,12 @@
   {
    "key": "libertyuniversity",
    "name": "Liberty University",
-   "score": 0.1709,
-   "role": 0.1575,
-   "mission": 0.1842,
+   "score": 0.1792,
+   "role": 0.1667,
+   "mission": 0.1917,
    "like": [
-    "Mathematica",
-    "Abt Global",
-    "McGraw Hill"
+    "ICF",
+    "Mathematica"
    ],
    "excluded": null,
    "why": "top score",
@@ -72,9 +64,9 @@
   {
    "key": "savvaslearningcompany",
    "name": "Savvas Learning Company",
-   "score": 0.1531,
-   "role": 0.1601,
-   "mission": 0.1461,
+   "score": 0.1425,
+   "role": 0.1499,
+   "mission": 0.1351,
    "like": [
     "Overdeck Family Foundation",
     "Code.org",
@@ -93,38 +85,15 @@
    ]
   },
   {
-   "key": "theuniversityofarizona",
-   "name": "The University of Arizona",
-   "score": 0.1483,
-   "role": 0.1487,
-   "mission": 0.148,
-   "like": [
-    "NYU",
-    "Mathematica",
-    "Stanford University"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Market Analyst, Enrollment Management",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/market-analyst-enrollment-management-19917"
-    }
-   ]
-  },
-  {
    "key": "publicconsultinggroup",
    "name": "Public Consulting Group",
-   "score": 0.1424,
-   "role": 0.1539,
-   "mission": 0.1308,
+   "score": 0.1372,
+   "role": 0.1557,
+   "mission": 0.1187,
    "like": [
     "Mathematica",
-    "Arnold Ventures",
-    "McGraw Hill"
+    "Recidiviz",
+    "ICF"
    ],
    "excluded": null,
    "why": "top score",
@@ -139,11 +108,57 @@
    ]
   },
   {
+   "key": "lmi",
+   "name": "LMI",
+   "score": 0.137,
+   "role": 0.134,
+   "mission": 0.14,
+   "like": [
+    "McGraw Hill",
+    "Pearson",
+    "ICF"
+   ],
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Atlassian Instructional Designer Level III",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/atlassian-instructional-designer-level-iii-80668"
+    }
+   ]
+  },
+  {
+   "key": "theuniversityofarizona",
+   "name": "The University of Arizona",
+   "score": 0.1359,
+   "role": 0.1361,
+   "mission": 0.1357,
+   "like": [
+    "NYU",
+    "The Education Trust",
+    "Mathematica"
+   ],
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Market Analyst, Enrollment Management",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/market-analyst-enrollment-management-19917"
+    }
+   ]
+  },
+  {
    "key": "centralreach",
    "name": "CentralReach",
-   "score": 0.1404,
-   "role": 0.165,
-   "mission": 0.1158,
+   "score": 0.1346,
+   "role": 0.1558,
+   "mission": 0.1135,
    "like": [
     "Cambium Assessment",
     "Cognia",
@@ -162,36 +177,14 @@
    ]
   },
   {
-   "key": "lmi",
-   "name": "LMI",
-   "score": 0.14,
-   "role": 0.135,
-   "mission": 0.1449,
-   "like": [
-    "Pearson",
-    "McGraw Hill"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Atlassian Instructional Designer Level III",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/atlassian-instructional-designer-level-iii-80668"
-    }
-   ]
-  },
-  {
    "key": "stride",
    "name": "Stride",
-   "score": 0.1368,
-   "role": 0.1515,
-   "mission": 0.122,
+   "score": 0.1333,
+   "role": 0.1463,
+   "mission": 0.1203,
    "like": [
     "Code.org",
-    "Northwell Health",
+    "CommonLit",
     "Pearson"
    ],
    "excluded": null,
@@ -207,43 +200,60 @@
    ]
   },
   {
-   "key": "newyorkcityindependentbudgetoffice",
-   "name": "New York City Independent Budget Office",
-   "score": 0.1341,
-   "role": 0.1353,
-   "mission": 0.1328,
+   "key": "venasolutions",
+   "name": "Vena Solutions",
+   "score": 0.1264,
+   "role": 0.1355,
+   "mission": 0.1173,
    "like": [
-    "The Education Trust",
     "Recidiviz",
-    "Mathematica"
+    "ICF",
+    "McGraw Hill"
    ],
    "excluded": null,
    "why": "top score",
-   "postings": 2,
+   "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Housing Budget and Policy Analyst",
-     "location": "New York City",
-     "url": "https://jobs.cityandstateny.com/jobs/650858364-housing-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
-    },
+     "title": "Instructional Designer",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-86897"
+    }
+   ]
+  },
+  {
+   "key": "environmentaldefensefund",
+   "name": "Environmental Defense Fund",
+   "score": 0.1227,
+   "role": 0.0929,
+   "mission": 0.1525,
+   "like": [
+    "Natural Resources Defense Council",
+    "Pacific Northwest National Laboratory"
+   ],
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
     {
-     "title": "Public Safety Budget and Policy Analyst",
-     "location": "New York City",
-     "url": "https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
+     "title": "Director, Data & Integration Services",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38229/"
     }
    ]
   },
   {
    "key": "relativity",
    "name": "Relativity",
-   "score": 0.1281,
-   "role": 0.1604,
-   "mission": 0.0958,
+   "score": 0.1228,
+   "role": 0.1551,
+   "mission": 0.0905,
    "like": [
+    "RAND",
     "Pearson",
-    "American Institutes for Research",
-    "McGraw Hill"
+    "ICF"
    ],
    "excluded": null,
    "why": "views disagree: a label here teaches the weight",
@@ -256,31 +266,9 @@
      "url": "https://www.edtech.com/jobs/instructional-design-specialist-33073"
     }
    ]
-  },
-  {
-   "key": "acluofthedistrictofcolumbia",
-   "name": "ACLU of the District of Columbia",
-   "score": 0.1308,
-   "role": 0.1146,
-   "mission": 0.147,
-   "like": [
-    "Education Analytics",
-    "Community Service Society of NY",
-    "Advocates for Children of NY"
-   ],
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Digital Communications Strategist",
-     "location": "Washington, DC",
-     "url": "https://techjobsforgood.com/jobs/37415/"
-    }
-   ]
   }
  ],
+ "set_aside": 0,
  "excluded": [
   {
    "name": "Booz Allen Hamilton",
