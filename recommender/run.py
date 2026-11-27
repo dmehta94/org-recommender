@@ -6,7 +6,7 @@ import csv
 import json
 import os
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import corpus, evaluate, feed, rank, tjfg
@@ -16,6 +16,8 @@ DATA = ROOT / "data"
 TOP = 8          # best-scoring suggestions
 EXPLORE = 2      # plus suggestions where the two views disagree most: the labels that teach the weight fastest
 EXPLORE_FROM = 30
+SNOOZE_AFTER_WEEKS = 2   # suggested in this many earlier weeks with no yes or no...
+SNOOZE_WEEKS = 8         # ...sets the employer aside for this many weeks (not counted as a no)
 
 
 def load_labels(path=ROOT / "labels.csv"):
@@ -42,6 +44,36 @@ def workable_from_here(prof):
                for p in prof["postings"].values())
 
 
+def week_of(day):
+    y, w, _ = date.fromisoformat(day).isocalendar()
+    return f"{y}-W{w:02d}"
+
+
+def snoozed(history, labels, today):
+    """Employers suggested in SNOOZE_AFTER_WEEKS earlier weeks without a label, set aside until SNOOZE_WEEKS after
+    the last of those weeks. history maps employer key -> sorted ISO weeks it was suggested in."""
+    this_week = week_of(today)
+    out = set()
+    for k, weeks in history.items():
+        earlier = [w for w in weeks if w < this_week]
+        if k in labels or len(earlier) < SNOOZE_AFTER_WEEKS:
+            continue
+        y, w = map(int, earlier[-1].split("-W"))
+        until = date.fromisocalendar(y, w, 1) + timedelta(weeks=SNOOZE_WEEKS)
+        if date.fromisoformat(today) < until:
+            out.add(k)
+    return out
+
+
+def remember(history, suggestions, today):
+    week = week_of(today)
+    for s in suggestions:
+        weeks = history.setdefault(s["key"], [])
+        if week not in weeks:
+            weeks.append(week)
+    return history
+
+
 def pick(rows, profiles):
     """TOP by score, then EXPLORE from the next EXPLORE_FROM where role and mission ranks disagree most.
     Employers whose postings are all somewhere Dev can't work are left out."""
@@ -62,7 +94,8 @@ def markdown(out):
     loo = ", ".join(f"{r['model']} MRR {r.get('mrr')}" for r in ev["leave_one_out"])
     lines = [f"# Employer suggestions ({out['generated_at'][:10]})", "",
              f"{out['candidates']} candidate employers compared with {out['targets']} targets. Vectorizer: "
-             f"{out['model']} (leave-one-out: {loo}). Role weight {ev['w_role']}, {ev['chosen_by']}.", ""]
+             f"{out['model']} (leave-one-out: {loo}). Role weight {ev['w_role']}, {ev['chosen_by']}. "
+             f"Set aside after two unanswered weeks: {out['set_aside']}.", ""]
     if not out["suggestions"]:
         lines.append("No candidates this run.")
     for i, s in enumerate(out["suggestions"], 1):
@@ -90,12 +123,17 @@ def main():
     corpus.save(profiles)
     labels = load_labels()
     space, w_role, report = evaluate.choose(profiles, labels)
-    rows = rank.rank(profiles, space, labels, w_role)
+    today = date.today().isoformat()
+    history = json.loads((DATA / "history.json").read_text()) if (DATA / "history.json").exists() else {}
+    resting = snoozed(history, labels, today)
+    rows = [r for r in rank.rank(profiles, space, labels, w_role) if r["key"] not in resting]
     out = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "model": space.model,
            "targets": sum(1 for p in profiles.values() if p.get("kind") == "target"),
            "candidates": sum(1 for p in profiles.values() if p.get("kind") == "candidate"),
-           "evaluation": report, "suggestions": pick(rows, profiles),
+           "evaluation": report, "suggestions": pick(rows, profiles), "set_aside": len(resting),
            "excluded": [{"name": r["name"], "excluded": r["excluded"]} for r in rows if r["excluded"]]}
+    (DATA / "history.json").write_text(json.dumps(remember(history, out["suggestions"], today), indent=1,
+                                                  sort_keys=True) + "\n")
     (DATA / "suggestions.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     (DATA / "suggestions.md").write_text(markdown(out), encoding="utf-8")
     print(markdown(out))

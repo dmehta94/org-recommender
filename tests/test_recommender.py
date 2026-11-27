@@ -93,3 +93,15 @@ def test_labels_and_location_filter(tmp_path):
     far = {"postings": {"u": {"location": "St. Louis, MO"}}}
     near = {"postings": {"u": {"location": "St. Louis, MO"}, "v": {"location": "Remote (US)"}}}
     assert not run.workable_from_here(far) and run.workable_from_here(near)
+
+
+def test_two_unanswered_weeks_set_an_employer_aside_for_eight():
+    history = {}
+    for day in ("2026-11-30", "2026-12-01", "2026-12-07"):  # two weeks (the 1st repeats week one)
+        run.remember(history, [{"key": "pureearth"}], day)
+    assert history["pureearth"] == ["2026-W49", "2026-W50"]
+    assert run.snoozed(history, {}, "2026-12-08") == set()          # second week not over yet
+    assert run.snoozed(history, {}, "2026-12-14") == {"pureearth"}
+    assert run.snoozed(history, {}, "2027-01-31") == {"pureearth"}
+    assert run.snoozed(history, {}, "2027-02-01") == set()           # 8 weeks after the Monday of the second week
+    assert run.snoozed(history, {"pureearth": {"label": "no"}}, "2026-12-14") == set()  # labeled: handled by labels

@@ -30,6 +30,10 @@ Suggests employers that resemble the organizations already in [jobs-feed](https:
 - **No:** the employer leaves the suggestions and pushes similar ones down.
 - **Yes:** the employer counts as a target until it's added to jobs-feed's `orgs.csv`.
 
+## Unanswered suggestions
+
+`data/history.json` records the ISO weeks each employer was suggested in. An employer suggested in 2 earlier weeks with no yes or no is set aside for 8 weeks after the second one. It isn't counted as a no, because skipping a week isn't the same as declining.
+
 ## Running
 
 ```
