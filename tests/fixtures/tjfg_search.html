@@ -1,0 +1,4420 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- Load Jquery first -->
+    <script defer
+            src="https://code.jquery.com/jquery-3.4.0.min.js"
+            integrity="sha256-BJeo0qm959uMBGb65z40ejJYGSgR7REI4+CW1fNKwOg="
+            crossorigin="anonymous"></script>
+    <!-- <script defer src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui/2.4.1/semantic.min.js"></script>-->
+
+    <script defer
+            src="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/accordion.min.js,npm/semantic-ui@2.4.2/dist/components/dimmer.min.js,npm/semantic-ui@2.4.2/dist/components/api.min.js,npm/semantic-ui@2.4.2/dist/components/checkbox.min.js,npm/semantic-ui@2.4.2/dist/components/dropdown.min.js,npm/semantic-ui@2.4.2/dist/components/form.min.js,npm/semantic-ui@2.4.2/dist/components/modal.min.js,npm/semantic-ui@2.4.2/dist/components/progress.min.js,npm/semantic-ui@2.4.2/dist/components/rating.min.js,npm/semantic-ui@2.4.2/dist/components/search.min.js,npm/semantic-ui@2.4.2/dist/components/sidebar.min.js,npm/semantic-ui@2.4.2/dist/components/site.min.js,npm/semantic-ui@2.4.2/dist/components/tab.min.js,npm/semantic-ui@2.4.2/dist/components/visibility.min.js,npm/semantic-ui@2.4.2/dist/components/transition.min.js"></script>
+
+    <!-- Google Tag Manager
+    <script>(function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({
+            'gtm.start':
+                new Date().getTime(), event: 'gtm.js'
+        });
+        var f = d.getElementsByTagName(s)[0],
+            j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-P26SV22');</script>
+    End Google Tag Manager -->
+
+
+    <!-- Plausible analytics -->
+    <script defer data-domain="techjobsforgood.com"
+            src="https://plausible.io/js/script.outbound-links.tagged-events.js"></script>
+
+    <!-- / Plausible -->
+
+    <!-- Standard Meta -->
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+    <!--Favicon
+    <link rel="icon"
+          type="image/x-icon"
+          href="/static/jobs/favicon.ico">-->
+
+    <link rel="icon" href="/static/jobs/svG.svg" type="image/svg+xml">
+
+    
+    <!-- HTML Meta Tags -->
+    <title>Tech Jobs for Good | Social Impact Tech Job Board</title>
+    <meta name="description"
+          content="Use Tech Jobs for Good to find tech jobs at mission driven companies and nonprofits working on pressing social and environmental issues.">
+
+    <!-- Google / Search Engine Tags -->
+    <meta itemprop="name" content="Tech Jobs for Good">
+    <meta itemprop="description"
+          content="Use Tech Jobs for Good to find tech jobs at mission driven companies and nonprofits working on presssing social and environmental issues.">
+    <meta itemprop="image" content="https://techjobsforgood.com/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png">
+
+    <!-- Facebook Meta Tags -->
+    <meta property="og:url" content="https://techjobsforgood.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tech Jobs for Good">
+    <meta property="og:description"
+          content="Use Tech Jobs for Good to find tech jobs at mission driven companies and nonprofits working on pressing social and environmental issues.">
+    <meta property="og:image" content="https://techjobsforgood.com/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tech Jobs for Good">
+    <meta name="twitter:description"
+          content="Use Tech Jobs for Good to find tech jobs at mission driven companies and nonprofits working on pressing social and environmental issues.">
+    <meta name="twitter:image" content="https://techjobsforgood.com/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png">
+
+    <!-- Meta Tags Generated via http://heymeta.com -->
+
+    <!-- Google SEO Search -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "url": "https://techjobsforgood.com/",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://techjobsforgood.com/jobs/?q={search_term_string}"
+                },
+            "query-input": "required name=search_term_string"
+          }
+        }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "url": "https://techjobsforgood.com",
+      "logo": "https://techjobsforgood.com/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png"
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@700&family=Montserrat:wght@600&display=swap"
+          rel="stylesheet">
+
+
+    
+
+    
+
+    <!-- Site Properties -->
+    
+
+    <!--Custom Styles-->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        .overview {
+            background-color: #ffffff;
+            padding: 8px 15px 8px 15px;
+        }
+
+        .values {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .posted {
+            padding: 8px 15px 8px 15px;
+        }
+
+        .impact-areas {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .tech-stack {
+            padding: 0px 6px 0px 6px;
+        }
+
+        .sidebar {
+            padding: 80px 20px 40px 20px;
+        }
+
+        /* Save Job CSS" */
+        #save-job {
+            text-align: right;
+            float: right;
+            background-color: #FFFFFF;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        /* Save Job Hover" */
+        #save-job:hover {
+            text-align: right;
+            float: right;
+            background-color: #D0D0CE;
+            color: #1D252C;
+            border: 2px solid #1D252C;
+            width: 120px;
+        }
+
+        @media only screen and (max-width: 1432px) {
+            .sidebar {
+                display: none;
+            }
+        }
+
+        
+        
+
+    </style>
+
+    <!-- Scripts to load last -->
+    <link rel="preload"
+          href="https://cdn.jsdelivr.net/combine/npm/semantic-ui@2.4.2/dist/components/container.min.css,npm/semantic-ui@2.4.2/dist/components/button.min.css,npm/semantic-ui@2.4.2/dist/components/card.min.css"
+          as="style" onload="this.onload=null;this.rel='stylesheet'"
+          media="handheld"/>
+
+    <noscript>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css" media="screen"/>
+
+    <!-- Twitter universal website tag code
+    <script>
+        !function (e, t, n, s, u, a) {
+            e.twq || (s = e.twq = function () {
+                s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+            }, s.version = '1.1', s.queue = [], u = t.createElement(n), u.async = !0, u.src = '//static.ads-twitter.com/uwt.js',
+                a = t.getElementsByTagName(n)[0], a.parentNode.insertBefore(u, a))
+        }(window, document, 'script');
+        // Insert Twitter Pixel ID and Standard Event data below
+        twq('init', 'o8j0b');
+        twq('track', 'PageView');
+    </script>
+    End Twitter universal website tag code -->
+
+    <!-- Tech Jobs for Good Branding Settings -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/jobs/TJFG_branding.css">
+
+    <script defer src="/static/jobs/js/base.js"></script>
+    
+    
+</head>
+
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P26SV22"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+ End Google Tag Manager (noscript) -->
+
+<div class="ui secondary container menu">
+    <a href="/" class="ui item" style="padding: 0px 0px 0px 0px;">
+        <img src="/static/jobs/Tech_Jobs_for_Good_Logo_Light_RGB.png" alt="Tech Jobs for Good Logo"
+             class="ui small image">
+    </a>
+    
+        <div class="ui dropdown item" id="job-seeker-header-menu">
+            For Job Seekers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/" class="item">Browse Jobs</a>
+                <a href="/companies/" class="item">Browse Organizations</a>
+                <a href="/accounts/signup/" class="item">Get Matched to Companies</a>
+                <a href="/impact-areas/" class="item">About our Impact Areas</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="employer-header-menu">
+            For Employers
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/jobs/new/" class="item" id="click-post-job-menu">Post a Job</a>
+                <a href="/jobs/companies/create" class="item">Create Employer Profile</a>
+                <a href="/pricing/" class="item">Pricing</a>
+            </div>
+        </div>
+        <div class="ui dropdown item" id="community-header-menu">
+            Community
+            <i class="dropdown icon"></i>
+            <div class="menu">
+                <a href="/events/" class="item">Events</a>
+                <a href="/blog/" class="item">Blog</a>
+                <a href="https://subscribe.page/s/937d3fc580" class="item">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    
+
+
+    <div class="right menu">
+        <div class="item" id="login-header-menu">
+            
+                <a href="/accounts/login">Log In</a>
+            
+        </div>
+
+        
+
+        <div class="item">
+            
+                <a href="/pricing/" class="ui button" id="click-post-job-header">
+                    Post a Job
+                </a>
+            
+        </div>
+
+        <div class="ui dropdown right icon item">
+            <i class="bars icon"></i>
+            <div class="menu">
+                
+                    <div class="job-seeker-bars header" style="color: #0047BB;">
+                        For Job Seekers
+                    </div>
+                    <a href="/" class="job-seeker-bars item">Find a Job</a>
+                    <a href="/companies/" class="job-seeker-bars item">Browse Organizations</a>
+                    <a href="/users/profile/edit/" class="job-seeker-bars item">Get Matched to Companies</a>
+                    <a href="/impact-areas/" class="job-seeker-bars item">About our Impact Areas</a>
+
+                    <div class="job-seeker-bars divider"></div>
+
+
+                    <div class="employer-bars header" style="color: #0047BB;">
+                        For Employers
+                    </div>
+                    <a href="/jobs/new/" class="employer-bars item" id="click-post-job-burger-menu">Post a Job</a>
+                    <a href="/jobs/companies/create" class="employer-bars item">Create Employer Profile</a>
+                    <a href="/pricing/" class="employer-bars item">Pricing</a>
+
+                    <div class="employer-bars divider"></div>
+                
+
+                
+
+                
+
+
+                <div class="community-bars header" style="color: #0047BB;">
+                    Community
+                </div>
+                <a href="/events/" class="community-bars item">Events</a>
+                <a href="/blog/" class="community-bars item">Blog</a>
+
+                <div class="community-bars divider"></div>
+
+                <div class="header" style="color: #0047BB;">
+                    Account
+                </div>
+
+                
+                    <a href="/accounts/signup/" class="item">Create Account</a>
+                    <a href="/accounts/login/" class="item">Log In</a>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div></div>
+
+<!--Load content here-->
+
+
+    <!--Container-->
+    <div class="ui container">
+        <div class="ui segments">
+            <div class="ui segment">
+
+                <div class="ui header centered headerText">
+                    Tech Jobs for
+
+                    <div class="rotate-wrap">
+                        <div class="rotatingText">fighting climate change.</div>
+                        <div class="rotatingText">ending homelessness.</div>
+                        <div class="rotatingText">improving healthcare.</div>
+                        <div class="rotatingText" style="color: #97D700;">Good.</div>
+                    </div>
+                </div>
+                <br>
+                <!--Search Bar-->
+                <form method="get" action="/jobs/">
+                    <div class="ui form">
+                        <div class="three fields">
+
+                            <div class="field">
+                                <label>Job Function</label>
+                                <select id="job_function" name="job_function" multiple=""
+                                        class="ui dropdown">
+                                    <option value="">Select Job Function</option>
+                                    
+                                        <option 
+                                            value="Software Engineering">Software Engineering</option>
+                                    
+                                        <option 
+                                            value="Data + Analytics">Data + Analytics</option>
+                                    
+                                        <option 
+                                            value="Design + UX">Design + UX</option>
+                                    
+                                        <option 
+                                            value="Product">Product</option>
+                                    
+                                        <option 
+                                            value="Information Technology">Information Technology</option>
+                                    
+                                        <option 
+                                            value="Hardware Engineering">Hardware Engineering</option>
+                                    
+                                        <option 
+                                            value="Digital Marketing">Digital Marketing</option>
+                                    
+                                        <option 
+                                            value="Other">Other</option>
+                                    
+                                </select>
+                            </div>
+
+                            <div class="field">
+                                <label>Location</label>
+                                <select name="locations" multiple="" class="ui fluid search dropdown">
+                                    <option value="">Select City or Remote</option>
+
+                                    <option value="remote" >Remote (US)
+                                    </option>
+                                    
+                                        <option value="Alameda, CA"
+                                                >Alameda, CA</option>
+                                    
+                                        <option value="Albuquerque, NM"
+                                                >Albuquerque, NM</option>
+                                    
+                                        <option value="Alexandria, VA"
+                                                >Alexandria, VA</option>
+                                    
+                                        <option value="Anchorage, AK"
+                                                >Anchorage, AK</option>
+                                    
+                                        <option value="Ankeny, IA"
+                                                >Ankeny, IA</option>
+                                    
+                                        <option value="Ann Arbor, MI"
+                                                >Ann Arbor, MI</option>
+                                    
+                                        <option value="Arlington, TX"
+                                                >Arlington, TX</option>
+                                    
+                                        <option value="Asbury Park, NJ"
+                                                >Asbury Park, NJ</option>
+                                    
+                                        <option value="Atlanta, GA"
+                                                >Atlanta, GA</option>
+                                    
+                                        <option value="Austin, TX"
+                                                >Austin, TX</option>
+                                    
+                                        <option value="Baltimore, MD"
+                                                >Baltimore, MD</option>
+                                    
+                                        <option value="Bar Harbor, ME"
+                                                >Bar Harbor, ME</option>
+                                    
+                                        <option value="Battle Creek, MI"
+                                                >Battle Creek, MI</option>
+                                    
+                                        <option value="Berkeley, CA"
+                                                >Berkeley, CA</option>
+                                    
+                                        <option value="Bethesda, MD"
+                                                >Bethesda, MD</option>
+                                    
+                                        <option value="Bloomington, MN"
+                                                >Bloomington, MN</option>
+                                    
+                                        <option value="Boston, MA"
+                                                >Boston, MA</option>
+                                    
+                                        <option value="Boulder, CO"
+                                                >Boulder, CO</option>
+                                    
+                                        <option value="Brisbane, CA"
+                                                >Brisbane, CA</option>
+                                    
+                                        <option value="Brooklyn, NY"
+                                                >Brooklyn, NY</option>
+                                    
+                                        <option value="Cambridge, MA"
+                                                >Cambridge, MA</option>
+                                    
+                                        <option value="Campbell, CA"
+                                                >Campbell, CA</option>
+                                    
+                                        <option value="Cary, NC"
+                                                >Cary, NC</option>
+                                    
+                                        <option value="Charlotte, NC"
+                                                >Charlotte, NC</option>
+                                    
+                                        <option value="Chicago, IL"
+                                                >Chicago, IL</option>
+                                    
+                                        <option value="Cincinnati, OH"
+                                                >Cincinnati, OH</option>
+                                    
+                                        <option value="Columbus, OH"
+                                                >Columbus, OH</option>
+                                    
+                                        <option value="Dallas, TX"
+                                                >Dallas, TX</option>
+                                    
+                                        <option value="Denver, CO"
+                                                >Denver, CO</option>
+                                    
+                                        <option value="Devens, MA"
+                                                >Devens, MA</option>
+                                    
+                                        <option value="Dublin, OH"
+                                                >Dublin, OH</option>
+                                    
+                                        <option value="Durham, NC"
+                                                >Durham, NC</option>
+                                    
+                                        <option value="Eden Prairie, MN"
+                                                >Eden Prairie, MN</option>
+                                    
+                                        <option value="El Segundo, CA"
+                                                >El Segundo, CA</option>
+                                    
+                                        <option value="Emeryville, CA"
+                                                >Emeryville, CA</option>
+                                    
+                                        <option value="Escondido, CA"
+                                                >Escondido, CA</option>
+                                    
+                                        <option value="Eugene, OR"
+                                                >Eugene, OR</option>
+                                    
+                                        <option value="Farmington, CT"
+                                                >Farmington, CT</option>
+                                    
+                                        <option value="Fort Lupton, CO"
+                                                >Fort Lupton, CO</option>
+                                    
+                                        <option value="Fort Wayne, IN"
+                                                >Fort Wayne, IN</option>
+                                    
+                                        <option value="Foster City, CA"
+                                                >Foster City, CA</option>
+                                    
+                                        <option value="Freeland, MD"
+                                                >Freeland, MD</option>
+                                    
+                                        <option value="Fremont, CA"
+                                                >Fremont, CA</option>
+                                    
+                                        <option value="Glendale, CA"
+                                                >Glendale, CA</option>
+                                    
+                                        <option value="Hampton, VA"
+                                                >Hampton, VA</option>
+                                    
+                                        <option value="Harrisburg, PA"
+                                                >Harrisburg, PA</option>
+                                    
+                                        <option value="Harrisonburg, VA"
+                                                >Harrisonburg, VA</option>
+                                    
+                                        <option value="Horsham, PA"
+                                                >Horsham, PA</option>
+                                    
+                                        <option value="Houston, TX"
+                                                >Houston, TX</option>
+                                    
+                                        <option value="Irvine, CA"
+                                                >Irvine, CA</option>
+                                    
+                                        <option value="Jackson, MS"
+                                                >Jackson, MS</option>
+                                    
+                                        <option value="Jamaica, NY"
+                                                >Jamaica, NY</option>
+                                    
+                                        <option value="Kenosha, WI"
+                                                >Kenosha, WI</option>
+                                    
+                                        <option value="Lacey, WA"
+                                                >Lacey, WA</option>
+                                    
+                                        <option value="Lansing, MI"
+                                                >Lansing, MI</option>
+                                    
+                                        <option value="Laredo, TX"
+                                                >Laredo, TX</option>
+                                    
+                                        <option value="Las Cruces, NM"
+                                                >Las Cruces, NM</option>
+                                    
+                                        <option value="Las Vegas, NV"
+                                                >Las Vegas, NV</option>
+                                    
+                                        <option value="Lehi, UT"
+                                                >Lehi, UT</option>
+                                    
+                                        <option value="Lincoln, NE"
+                                                >Lincoln, NE</option>
+                                    
+                                        <option value="Little Rock, AR"
+                                                >Little Rock, AR</option>
+                                    
+                                        <option value="Los Angeles, CA"
+                                                >Los Angeles, CA</option>
+                                    
+                                        <option value="Madison, WI"
+                                                >Madison, WI</option>
+                                    
+                                        <option value="Medford, MA"
+                                                >Medford, MA</option>
+                                    
+                                        <option value="Memphis, TN"
+                                                >Memphis, TN</option>
+                                    
+                                        <option value="Mesquite, TX"
+                                                >Mesquite, TX</option>
+                                    
+                                        <option value="Miami, FL"
+                                                >Miami, FL</option>
+                                    
+                                        <option value="Milpitas, CA"
+                                                >Milpitas, CA</option>
+                                    
+                                        <option value="Minden, NV"
+                                                >Minden, NV</option>
+                                    
+                                        <option value="Montgomery, AL"
+                                                >Montgomery, AL</option>
+                                    
+                                        <option value="Mountain View, CA"
+                                                >Mountain View, CA</option>
+                                    
+                                        <option value="Nashville, TN"
+                                                >Nashville, TN</option>
+                                    
+                                        <option value="New Orleans, LA"
+                                                >New Orleans, LA</option>
+                                    
+                                        <option value="New York, NY"
+                                                >New York, NY</option>
+                                    
+                                        <option value="Newark, NJ"
+                                                >Newark, NJ</option>
+                                    
+                                        <option value="Oahu, HI"
+                                                >Oahu, HI</option>
+                                    
+                                        <option value="Oakland, CA"
+                                                >Oakland, CA</option>
+                                    
+                                        <option value="Omaha, NE"
+                                                >Omaha, NE</option>
+                                    
+                                        <option value="Orange, CA"
+                                                >Orange, CA</option>
+                                    
+                                        <option value="Oxnard, CA"
+                                                >Oxnard, CA</option>
+                                    
+                                        <option value="Palo Alto, CA"
+                                                >Palo Alto, CA</option>
+                                    
+                                        <option value="Philadelphia, PA"
+                                                >Philadelphia, PA</option>
+                                    
+                                        <option value="Plano, TX"
+                                                >Plano, TX</option>
+                                    
+                                        <option value="Playa Vista, CA"
+                                                >Playa Vista, CA</option>
+                                    
+                                        <option value="Princeton, NJ"
+                                                >Princeton, NJ</option>
+                                    
+                                        <option value="Raleigh, NC"
+                                                >Raleigh, NC</option>
+                                    
+                                        <option value="Rancho Cucamonga, CA"
+                                                >Rancho Cucamonga, CA</option>
+                                    
+                                        <option value="Raritan, NJ"
+                                                >Raritan, NJ</option>
+                                    
+                                        <option value="Redwood City, CA"
+                                                >Redwood City, CA</option>
+                                    
+                                        <option value="Renton, WA"
+                                                >Renton, WA</option>
+                                    
+                                        <option value="Reston, VA"
+                                                >Reston, VA</option>
+                                    
+                                        <option value="Riverside, CA"
+                                                >Riverside, CA</option>
+                                    
+                                        <option value="Roseville, CA"
+                                                >Roseville, CA</option>
+                                    
+                                        <option value="Sacramento, CA"
+                                                >Sacramento, CA</option>
+                                    
+                                        <option value="Salt Lake City, UT"
+                                                >Salt Lake City, UT</option>
+                                    
+                                        <option value="San Antonio, TX"
+                                                >San Antonio, TX</option>
+                                    
+                                        <option value="San Bernardino, CA"
+                                                >San Bernardino, CA</option>
+                                    
+                                        <option value="San Bruno, CA"
+                                                >San Bruno, CA</option>
+                                    
+                                        <option value="San Diego, CA"
+                                                >San Diego, CA</option>
+                                    
+                                        <option value="San Francisco, CA"
+                                                >San Francisco, CA</option>
+                                    
+                                        <option value="San Jose, CA"
+                                                >San Jose, CA</option>
+                                    
+                                        <option value="San Mateo, CA"
+                                                >San Mateo, CA</option>
+                                    
+                                        <option value="San Rafael, CA"
+                                                >San Rafael, CA</option>
+                                    
+                                        <option value="Santa Clara, CA"
+                                                >Santa Clara, CA</option>
+                                    
+                                        <option value="Scottsdale, AZ"
+                                                >Scottsdale, AZ</option>
+                                    
+                                        <option value="Seattle, WA"
+                                                >Seattle, WA</option>
+                                    
+                                        <option value="Silver Spring, MD"
+                                                >Silver Spring, MD</option>
+                                    
+                                        <option value="Somerville, MA"
+                                                >Somerville, MA</option>
+                                    
+                                        <option value="South San Francisco, CA"
+                                                >South San Francisco, CA</option>
+                                    
+                                        <option value="St. Louis, MO"
+                                                >St. Louis, MO</option>
+                                    
+                                        <option value="Sunnyvale, CA"
+                                                >Sunnyvale, CA</option>
+                                    
+                                        <option value="Tacoma, WA"
+                                                >Tacoma, WA</option>
+                                    
+                                        <option value="Tampa, FL"
+                                                >Tampa, FL</option>
+                                    
+                                        <option value="Toronto, ON"
+                                                >Toronto, ON</option>
+                                    
+                                        <option value="Torrance, CA"
+                                                >Torrance, CA</option>
+                                    
+                                        <option value="Trenton, NJ"
+                                                >Trenton, NJ</option>
+                                    
+                                        <option value="Tucson, AZ"
+                                                >Tucson, AZ</option>
+                                    
+                                        <option value="Waltham, MA"
+                                                >Waltham, MA</option>
+                                    
+                                        <option value="Washington, DC"
+                                                >Washington, DC</option>
+                                    
+                                        <option value="Waterloo, ON"
+                                                >Waterloo, ON</option>
+                                    
+                                        <option value="West Palm Beach, FL"
+                                                >West Palm Beach, FL</option>
+                                    
+                                        <option value="West Roseville, CA"
+                                                >West Roseville, CA</option>
+                                    
+                                        <option value="Yonkers, NY"
+                                                >Yonkers, NY</option>
+                                    
+
+                                </select>
+                            </div>
+
+
+                            <div class="field">
+                                <label>Impact Area</label>
+                                <select id="impact_areas" name="impact_areas" multiple="" class="ui dropdown">
+                                    <option value="">Select Impact Areas</option>
+                                    
+                                        <option 
+                                                                                         value="Clean Energy">Clean Energy</option>
+                                    
+                                        <option 
+                                                                                         value="Climate Change">Climate Change</option>
+                                    
+                                        <option 
+                                                                                         value="Education">Education</option>
+                                    
+                                        <option 
+                                                                                         value="Environment">Environment</option>
+                                    
+                                        <option 
+                                                                                         value="Food &amp; Agriculture">Food &amp; Agriculture</option>
+                                    
+                                        <option 
+                                                                                         value="Global Peace &amp; Safety">Global Peace &amp; Safety</option>
+                                    
+                                        <option 
+                                                                                         value="Health &amp; Well-Being">Health &amp; Well-Being</option>
+                                    
+                                        <option 
+                                                                                         value="Human Rights &amp; Equality">Human Rights &amp; Equality</option>
+                                    
+                                        <option 
+                                                                                         value="Partners &amp; Advocates">Partners &amp; Advocates</option>
+                                    
+                                        <option 
+                                                                                         value="Poverty Alleviation &amp; Economic Development">Poverty Alleviation &amp; Economic Development</option>
+                                    
+                                        <option 
+                                                                                         value="Public Infrastructure">Public Infrastructure</option>
+                                    
+                                        <option 
+                                                                                         value="Public Service &amp; Civic Engagement">Public Service &amp; Civic Engagement</option>
+                                    
+                                </select>
+                            </div>
+                        </div>
+                        <div class="ui left aligned field">
+                            <div class="ui left aligned accordion">
+                                <div class="left aligned title">
+                                    <i class="dropdown icon"></i>
+                                    Advanced Search
+                                </div>
+                                <div class="content">
+
+                                    <div class="three fields">
+
+                                        <div class="field">
+                                            <label>Keyword</label>
+                                            <div class="ui fluid icon input search">
+                                                <input id="q" name="q" type="text"
+                                                       value="data"
+                                                       placeholder="Search for a job title, company or skill.">
+                                            </div>
+                                        </div>
+
+                                        <div class="field">
+                                            <label>Seniority Level</label>
+                                            <select id="seniority" name="seniority" multiple="" class="ui dropdown">
+                                                <option value="">Select Seniority Level</option>
+                                                
+                                                    <option 
+                                                        value="Entry Level">Entry Level</option>
+                                                
+                                                    <option 
+                                                        value="Executive">Executive</option>
+                                                
+                                                    <option 
+                                                        value="Intern">Intern</option>
+                                                
+                                                    <option 
+                                                        value="Mid Level">Mid Level</option>
+                                                
+                                                    <option 
+                                                        value="Senior">Senior</option>
+                                                
+                                                    <option 
+                                                        value="None">None</option>
+                                                
+                                            </select>
+                                        </div>
+
+
+                                    </div>
+
+
+                                    <div class="ui toggle checkbox transition hidden">
+                                        <input type="checkbox" id="remote_jobs" name="remote_jobs"
+                                                >
+                                        <label>Remote Jobs Only</label>
+                                    </div>
+                                    <br><br>
+                                    <div class="ui toggle checkbox">
+                                        <input type="checkbox" name="has_salary" >
+                                        <label>Only Show Jobs with Salary Range</label>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div style="text-align: center">
+                            <button id="search-jobs" class="ui center button submit">Search Jobs</button>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+        <div class="ui grid">
+            <div class="sixteen wide column">
+                <div class="ui breadcrumb"
+                     style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                    <!-- Left-aligned breadcrumb -->
+                    <div>
+                        
+                            Sort by: <strong>Relevance</strong> |
+                            <a href="/jobs/?q=data&sort_by=date#q" class="section">Date</a>
+                        
+                    </div>
+
+                    <!-- Right-aligned breadcrumb -->
+                    <div>
+                        <a href="/saved-jobs/" class="section">Saved Jobs</a>
+                        <div class="divider"> |</div>
+                        <a href="/my-applications/" class="section">My Applications</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="ui segment">
+            
+                <div class="ui disabled basic button"
+                     style="color: #000000!important; opacity: 85%!important;">24 jobs found
+                </div>
+                
+                    <span style="color:#9e28b5;"><i class="gem outline icon"
+                                                    style="color:#9e28b5;"></i><u><a
+                            href="/upgrade-to-premium/"
+                            style="color:#9e28b5;">Upgrade to see 209 additional jobs</a></u></span>
+                
+                
+                    <a class="ui white button" name="create-alert" id="save-search"
+                       style="position: absolute; right: 8px;"
+                       href="/my-alerts/?add_search_term=data&add_location=">
+                        <i class="bell outline icon"></i>
+                        Create Email Alert
+                    </a>
+                
+                <div class="ui hidden divider"></div>
+
+            
+
+            <!--NEW Stackable Grid-->
+            
+                <div class="ui fluid grid container" id="jobList">
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38092/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Web Administration &amp; Technology Specialist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Web Administration &amp; Technology Specialist
+                    </div>
+                    <div class="meta company-name"
+                         title="University of Georgia"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">University of Georgia</span>
+                    </div>
+                    <div class="loc-and-sal" title="Athens, GA$50K - $55K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Athens, GA">Athens, GA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$50K - $55K">$50K - $55K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Information Technology</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Education</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Since our founding in 1785, the University of Georgia has operated as Georgia’s oldest, most comprehensive, and most diversified institution of higher education. The proof is in our more than 235 years of academic and professional achievements and our continual commitment to higher education.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 6 days ago
+                        
+                            <span style="align-items: normal;"> | <strong>Application deadline:</strong> January 20, 2027</span>
+                    
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38092"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38092';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38092/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38229/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Director, Data &amp; Integration Services"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Director, Data &amp; Integration Services
+                    </div>
+                    <div class="meta company-name"
+                         title="Environmental Defense Fund"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Environmental Defense Fund</span>
+                    </div>
+                    <div class="loc-and-sal" title="Remote (US)$152K - $162K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Remote (US)">Remote (US)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$152K - $162K">$152K - $162K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Environment</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Climate Change</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Clean Energy</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Environmental Defense Fund is a leading international nonprofit organization representing more than 2.5 million members. Since 1967, we have linked science, economics and law to create innovative, equitable and cost-effective solutions to society&#39;s most urgent environmental problems.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 days ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38229"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38229';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38229/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37413/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Full Stack Software &amp; Data Engineer"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Full Stack Software &amp; Data Engineer
+                    </div>
+                    <div class="meta company-name"
+                         title="eQual Public Benefit Corp."
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">eQual Public Benefit Corp.</span>
+                    </div>
+                    <div class="loc-and-sal" title="Remote (US)$95K - $125K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Remote (US)">Remote (US)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$95K - $125K">$95K - $125K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Software Engineering</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Service &amp; Civic Engagement</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                We provide software and data services that help grassroots orgs qualify for-the-people state ballot measures.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 3 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37413"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37413';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37413/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38062/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Engineer"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Engineer
+                    </div>
+                    <div class="meta company-name"
+                         title="Education Analytics"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Education Analytics</span>
+                    </div>
+                    <div class="loc-and-sal" title="Remote (US) / Madison, WI (Hybrid)$100K - $125K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Remote (US) / Madison, WI (Hybrid)">Remote (US) / Madison, WI (Hybrid)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$100K - $125K">$100K - $125K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Education</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Partners &amp; Advocates</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                As a mission-driven non-profit, we use data and analytics to improve outcomes for students and the education system. Education Analytics conducts research and develops rigorous analytics that support actionable solutions and drive continuous improvement that leads to success for all students.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 1 week ago
+                        
+                            <span style="align-items: normal;"> | <strong>Application deadline:</strong> January 19, 2027</span>
+                    
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38062"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38062';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38062/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38127/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Director of Audience Growth/Product"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Director of Audience Growth/Product
+                    </div>
+                    <div class="meta company-name"
+                         title="ParentsTogether Foundation"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">ParentsTogether Foundation</span>
+                    </div>
+                    <div class="loc-and-sal" title="Remote (US)$145K - $165K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Remote (US)">Remote (US)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$145K - $165K">$145K - $165K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Product</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Education</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Infrastructure</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Our mission is to provide the news families need. We cover the latest research, policies, and trends affecting kids and families, so busy parents have the information they need to help their families thrive.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 5 days ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38127"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38127';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38127/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37888/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Product Manager: Data &amp; Innovation"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Product Manager: Data &amp; Innovation
+                    </div>
+                    <div class="meta company-name"
+                         title="City of San Rafael"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">City of San Rafael</span>
+                    </div>
+                    <div class="loc-and-sal" title="San Rafael, CA$144K - $175K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="San Rafael, CA">San Rafael, CA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$144K - $175K">$144K - $175K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Product</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Service &amp; Civic Engagement</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                The City of San Rafael is focused on enhancing our community members’ quality of life through well-designed services and a positive workplace culture.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 weeks ago
+                        
+                            <span style="align-items: normal;"> | <strong>Application deadline:</strong> December 6, 2026</span>
+                    
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37888"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37888';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37888/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38262/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Specialist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Specialist
+                    </div>
+                    <div class="meta company-name"
+                         title="Nurses For Newborns"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Nurses For Newborns</span>
+                    </div>
+                    <div class="loc-and-sal" title="St. Louis, MO$20 - $22 Per Hour"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="St. Louis, MO">St. Louis, MO</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$20 - $22 Per Hour">$20 - $22 Per Hour</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+
+                        </div>
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Nurses For Newborns is a healthcare organization that provides critical home-based health care services through an In-Home Nurse Visitation Program to support the well-being of infants and their families.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 1 day ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38262"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38262';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38262/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37348/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Scientist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Scientist
+                    </div>
+                    <div class="meta company-name"
+                         title="Pure Earth"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Pure Earth</span>
+                    </div>
+                    <div class="loc-and-sal" title="New York, NY$97K - $170K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="New York, NY">New York, NY</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$97K - $170K">$97K - $170K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Environment</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Guided by our commitment to impact, collaboration, and technical excellence, Pure Earth works with governments, communities, and industry leaders to sustainably address the root causes of pollution and exposure to toxins.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 4 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37348"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37348';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37348/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38057/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Senior Analyst (Limited Term)"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Senior Analyst (Limited Term)
+                    </div>
+                    <div class="meta company-name"
+                         title="Judicial Council of California"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Judicial Council of California</span>
+                    </div>
+                    <div class="loc-and-sal" title="San Francisco, CA/Sacramento, CA$8K - $12K Per Month"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="San Francisco, CA/Sacramento, CA">San Francisco, CA/Sacramento, CA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$8K - $12K Per Month">$8K - $12K Per Month</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Service &amp; Civic Engagement</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                The Judicial Council of California is the policy setting body for the state court system.  The Council’s staff organization is a dynamic public service entity, focused on improving access to justice for all Californians by innovating and responding to the changing needs of the courts and the public.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 1 week ago
+                        
+                            <span style="align-items: normal;"> | <strong>Application deadline:</strong> December 19, 2027</span>
+                    
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38057"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38057';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38057/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37966/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Water Quality Planner/Project Manager III (Senior Data Steward)"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Water Quality Planner/Project Manager III (Senior Data Steward)
+                    </div>
+                    <div class="meta company-name"
+                         title="King County Wastewater Treatment Division"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">King County Wastewater Treatment Division</span>
+                    </div>
+                    <div class="loc-and-sal" title="Seattle, WA (Hybrid)$114K - $145K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Seattle, WA (Hybrid)">Seattle, WA (Hybrid)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$114K - $145K">$114K - $145K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Environment</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Infrastructure</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                We protect public health and the environment by collecting and cleaning wastewater while recovering valuable resources for a thriving Puget Sound region.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 1 week ago
+                        
+                            <span style="align-items: normal;"> | <strong>Application deadline:</strong> November 27, 2026</span>
+                    
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37966"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37966';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37966/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37772/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Sr Staff Product Designer"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Sr Staff Product Designer
+                    </div>
+                    <div class="meta company-name"
+                         title="Honor"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Honor</span>
+                    </div>
+                    <div class="loc-and-sal" title="Remote (US)$195K - $217K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Remote (US)">Remote (US)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$195K - $217K">$195K - $217K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Product</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Honor leads the world’s largest home care network with the most advanced care platform. We’re revolutionizing how society cares for older adults, their families, and Care Professionals.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37772"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37772';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37772/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37925/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Scientist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Scientist
+                    </div>
+                    <div class="meta company-name"
+                         title="Zocdoc"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Zocdoc</span>
+                    </div>
+                    <div class="loc-and-sal" title="New York, NY$165K - $175K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="New York, NY">New York, NY</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$165K - $175K">$165K - $175K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                We created Zocdoc to solve patient problems, beginning with online appointment-booking – and we haven’t stopped building since. With Zocdoc, you can see doctors’ open appointment times and book instantly online, make informed choices with verified reviews, and stay on top of important checkups with tailored reminders.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37925"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37925';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37925/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37457/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Analyst / Outcomes Specialist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Analyst / Outcomes Specialist
+                    </div>
+                    <div class="meta company-name"
+                         title="All Seniors"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">All Seniors</span>
+                    </div>
+                    <div class="loc-and-sal" title="Los Angeles, CA$65K - $90K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Los Angeles, CA">Los Angeles, CA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$65K - $90K">$65K - $90K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+
+                        </div>
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                All Seniors is a nonprofit organization that provides free care and support services to seniors in Los Angeles, distinguishing itself through its community-focused approach.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 3 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37457"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37457';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37457/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37898/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="AI Tooling Software Engineer - Data Platform, Autonomy"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        AI Tooling Software Engineer - Data Platform, Autonomy
+                    </div>
+                    <div class="meta company-name"
+                         title="Zipline"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Zipline</span>
+                    </div>
+                    <div class="loc-and-sal" title="South San Francisco, CA$180K - $150K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="South San Francisco, CA">South San Francisco, CA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$180K - $150K">$180K - $150K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Software Engineering</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Global Peace &amp; Safety</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Climate Change</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                We created Zipline to deliver medicine via drone to those who need it most
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37898"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37898';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37898/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38231/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Office of Children and Families (OCF) - Data Service Coordinator"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Office of Children and Families (OCF) - Data Service Coordinator
+                    </div>
+                    <div class="meta company-name"
+                         title="City of Philadelphia"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">City of Philadelphia</span>
+                    </div>
+                    <div class="loc-and-sal" title="Philadelphia, PA$60K - $75K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Philadelphia, PA">Philadelphia, PA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$60K - $75K">$60K - $75K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Service &amp; Civic Engagement</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                City of Philadelphia is a government entity that provides various public services and governs the local area.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 days ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38231"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38231';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38231/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38261/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Director of IT, Data &amp; Business Intelligence"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Director of IT, Data &amp; Business Intelligence
+                    </div>
+                    <div class="meta company-name"
+                         title="W.K. Kellogg Foundation"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">W.K. Kellogg Foundation</span>
+                    </div>
+                    <div class="loc-and-sal" title="Battle Creek, MI$183K - $228K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Battle Creek, MI">Battle Creek, MI</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$183K - $228K">$183K - $228K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Information Technology</div>
+
+                        </div>
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                W.K. Kellogg Foundation is a nonprofit foundation that focuses on social impact through philanthropic efforts in community development.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 1 day ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38261"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38261';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38261/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37763/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Specialist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Specialist
+                    </div>
+                    <div class="meta company-name"
+                         title="Legal Services of Eastern Missouri"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Legal Services of Eastern Missouri</span>
+                    </div>
+                    <div class="loc-and-sal" title="St. Louis, MO$60K - $68K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="St. Louis, MO">St. Louis, MO</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$60K - $68K">$60K - $68K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+
+                        </div>
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Legal Services of Eastern Missouri is a non-profit organization that provides legal aid and support to the community in need of justice.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 3 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37763"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37763';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37763/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37268/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Impact Analytics Data Analyst"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Impact Analytics Data Analyst
+                    </div>
+                    <div class="meta company-name"
+                         title="Recidiviz"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Recidiviz</span>
+                    </div>
+                    <div class="loc-and-sal" title="New York, NY/Oakland, CA/Remote (US)$97K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="New York, NY/Oakland, CA/Remote (US)">New York, NY/Oakland, CA/Remote (US)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$97K">$97K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Human Rights &amp; Equality</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Recidiviz is a non-profit technology company based in San Francisco, CA. We build common, open source technical infrastructure to help the criminal justice system end mass incarceration and focus on ongoing iteration towards better outcomes (both for the public and the individuals in the system).
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 4 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37268"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37268';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37268/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37926/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Director, Marketing Data Science"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Director, Marketing Data Science
+                    </div>
+                    <div class="meta company-name"
+                         title="Zocdoc"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Zocdoc</span>
+                    </div>
+                    <div class="loc-and-sal" title="New York, NY/Silicon Valley, CA/Remote (US)$220K - $300K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="New York, NY/Silicon Valley, CA/Remote (US)">New York, NY/Silicon Valley, CA/Remote (US)</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$220K - $300K">$220K - $300K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                We created Zocdoc to solve patient problems, beginning with online appointment-booking – and we haven’t stopped building since. With Zocdoc, you can see doctors’ open appointment times and book instantly online, make informed choices with verified reviews, and stay on top of important checkups with tailored reminders.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37926"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37926';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37926/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37922/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Senior Product Manager"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Senior Product Manager
+                    </div>
+                    <div class="meta company-name"
+                         title="Zocdoc"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Zocdoc</span>
+                    </div>
+                    <div class="loc-and-sal" title="New York, NY$170K - $230K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="New York, NY">New York, NY</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$170K - $230K">$170K - $230K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Product</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Health &amp; Well-Being</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                We created Zocdoc to solve patient problems, beginning with online appointment-booking – and we haven’t stopped building since. With Zocdoc, you can see doctors’ open appointment times and book instantly online, make informed choices with verified reviews, and stay on top of important checkups with tailored reminders.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 2 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37922"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37922';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37922/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38048/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Lead Data Scientist, Forecasting"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Lead Data Scientist, Forecasting
+                    </div>
+                    <div class="meta company-name"
+                         title="Guild"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Guild</span>
+                    </div>
+                    <div class="loc-and-sal" title="Denver, CO$140K - $200K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Denver, CO">Denver, CO</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$140K - $200K">$140K - $200K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Education</div>
+                                
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">
+                                        Economic
+                                        Development
+                                    </div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                As the leader in education benefits, Guild offers the single most scalable solution for preparing the workforce of today for the jobs of tomorrow.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 1 week ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38048"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38048';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38048/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/38238/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Data Engineer-Integration Specialist"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Data Engineer-Integration Specialist
+                    </div>
+                    <div class="meta company-name"
+                         title="City of Philadelphia"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">City of Philadelphia</span>
+                    </div>
+                    <div class="loc-and-sal" title="Philadelphia, PA$96K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="Philadelphia, PA">Philadelphia, PA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$96K">$96K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Data + Analytics</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Public Service &amp; Civic Engagement</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                City of Philadelphia is a government entity that provides various public services and governs the local area.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 3 days ago
+                        
+                            <span style="align-items: normal;"> | <strong>Application deadline:</strong> January 24, 2027</span>
+                    
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="38238"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=38238';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/38238/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37416/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="DIRECTOR, DATA ENGINEERING &amp; ANALYTICS"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        DIRECTOR, DATA ENGINEERING &amp; ANALYTICS
+                    </div>
+                    <div class="meta company-name"
+                         title="Second Harvest of Silicon Valley"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">Second Harvest of Silicon Valley</span>
+                    </div>
+                    <div class="loc-and-sal" title="San Jose, CA$163K - $192K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="San Jose, CA">San Jose, CA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$163K - $192K">$163K - $192K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Information Technology</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Food &amp; Agriculture</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                Our mission is to end hunger in our community. Our volunteers, donors and supporters help us provide food to families, multi-generational households, seniors and college students. We offer more than just nourishment, we are helping people in our own community feel a little more secure and find joy in the pleasure of cooking and sharing a meal with loved ones.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 3 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37416"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37416';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37416/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+                    <div class="sixteen wide centered column">
+
+                    
+                        <div class="ui raised fluid card job-card"
+                             style="box-shadow: 0 0 0 1px #d4d4d5, 6px 6px 6px 0 #d4d4d580, 0 2px 10px 0 #d4d4d526;">
+                    
+
+                <div class="content card-inner" style="min-width:90%;max-width: 100%;">
+
+                    
+                        <a class="content"
+                           href="/jobs/37350/?ref=search-data"
+                           style="cursor: pointer;text-decoration: none !important;
+    color: inherit !important;">
+                    
+
+                    <div class="header job-title"
+                         title="Multimedia Designer III"
+                         style="padding-bottom: 8px; font-family: Lato;font-style: normal;font-weight: normal;font-size: 20px;line-height: 20px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        Multimedia Designer III
+                    </div>
+                    <div class="meta company-name"
+                         title="IQAir"
+                         style="padding-bottom: 4px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                            <span class="company_name"
+                                  style="font-family: Montserrat;text-transform: uppercase;">IQAir</span>
+                    </div>
+                    <div class="loc-and-sal" title="La Mirada, CA$80K - $85K"
+                         style="font-family: Lato;font-style: normal;font-weight: normal;font-size: 14px;line-height: 19px;padding-bottom: 8px;overflow: hidden;width: 100%;white-space: nowrap;text-overflow: ellipsis;">
+                        <span class="location" title="La Mirada, CA">La Mirada, CA</span>
+                        
+                            -
+                            <span class="salary"
+                                  title="$80K - $85K">$80K - $85K</span>
+                        
+                    </div>
+
+                    
+
+                        <div class="extra content">
+                            <div class="ui violet label" style="margin-top: 4px;">Design + UX</div>
+                            
+                                
+                                    <div class="ui label"
+                                         style="background-color: #0047BB;color: #F1F1F1;margin-top: 4px;">Environment</div>
+                                
+                            
+                        </div>
+
+                    
+
+                    <br>
+                    
+                        <div class="description">
+                            <div class="content job-snippet"
+                                 style="overflow: hidden; font-family: Lato; font-style: normal; font-weight: normal; font-size: 14px; line-height: 18px;">
+                                IQAir is an environmental technology company that provides air quality data and innovative solutions for monitoring and improving air quality globally.
+                            </div>
+                            <p></p>
+                        </div>
+                    
+
+                    <div class="ui divider"></div>
+
+                    <div class="extra content" style="display: flex;
+    justify-content: space-between;
+    align-items: center;">
+                        <span class="date-posted">Posted 4 weeks ago
+                        
+
+                        </span>
+                         
+
+
+                    </div>
+                    </a>
+                    </a>
+                </div>
+
+                
+<div class="card-actions">
+    
+    
+        <button id="37350"
+                class="ui button save job-card-save-button plausible-event-name=Save+Job"
+                onclick="location.href='/accounts/signup/?add_saved_job=37350';"
+                style="color: #1D252C;">
+            <i class="heart outline icon"></i>Save
+        </button>
+    
+
+    
+    
+        <a href="/jobs/37350/?ref=search-data"
+           class="ui button job-card-view-button">
+            View Job
+        </a>
+    
+</div>
+
+
+                </div>
+
+                </div>
+
+
+                
+
+            </div>
+                <!---->
+
+            
+            </a>
+            <!-- END NEW STACKABLE GRID-->
+
+
+            <!--Pagination-->
+
+            
+
+            </a>
+            </div>
+
+            <div class="row"><br></div>
+        </div>
+
+        
+            <div class="ui container">
+                <div class="ui segments">
+                    <div class="ui inverted segment" style="background-color: #97D700; color: #1D252C;">
+                        <div class="ui padded center aligned segment">
+                            <div class="ui centered item">
+                                <h3 class="centered">Create a talent profile & get connected with hiring managers at
+                                    mission-driven
+                                    organizations.</h3>
+                                <a href="/accounts/signup/?ref=match" id="create-profile"
+                                   class="ui centered aligned button">
+                                    Create Profile
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row"><br></div>
+        
+
+        <input type="hidden" name="csrfmiddlewaretoken" value="5qo5ux2b26lkTCIBzoEkhi9fygUerrt4zLMGqs7vYngwqBwSgtcmLZDtuBHLnZsG">
+        <script type="text/javascript">
+            document.addEventListener("DOMContentLoaded", function () {
+                var csrftoken = jQuery("[name=csrfmiddlewaretoken]").val();
+                $.ajaxSetup({
+                    beforeSend: function (xhr, settings) {
+                        if (!this.crossDomain) {
+                            xhr.setRequestHeader("X-CSRFToken", csrftoken);
+                        }
+                    }
+                });
+
+                // Save Job Toggle
+                $(".save-job").on("click", function (event) {
+
+                    // Log id from clicked button
+                    console.log(this.id);
+
+                    var saveButton = document.getElementById(this.id);
+
+                    if (saveButton.innerText == "Save") {
+                        saveButton.innerText = '';
+                        saveButton.innerHTML = '<i class="heart icon" style="color: #FF595A;"></i>Saved';
+
+                        $.ajax({
+                            'type': 'POST',
+                            'url': '/jobs/save-job-webhook/' + this.id + '/',
+                            'contentType': 'application/JSON',
+                            'data': jQuery.param({
+                                job_id: this.id,
+                                action: 'save'
+                            }),
+                            'async': true
+                        }).always(function () {
+                            console.log("always");
+                        }).done(function () {
+                            console.log("done");
+                        }).fail(function () {
+                            console.log("fail");
+                        });
+
+                        console.log("job saved " + this.id);
+                    } else {
+                        saveButton.innerText = '';
+                        saveButton.innerHTML = '<i class="heart outline icon"></i>Save';
+
+                        $.ajax({
+                            'type': 'POST',
+                            'url': '/jobs/save-job-webhook/' + this.id + '/',
+                            'contentType': 'application/JSON',
+                            'data': jQuery.param({
+                                job_id: this.id,
+                                action: 'save'
+                            }),
+                            'async': true
+                        }).always(function () {
+                            console.log("always");
+                        }).done(function () {
+                            console.log("done");
+                        }).fail(function () {
+                            console.log("fail");
+                        });
+
+                        console.log("job unsaved " + this.id);
+                    }
+
+                })
+                ;
+
+                // Display Tooltips for cut off job titles, company names, location, and salary
+                document.querySelectorAll('.job-title, .company-name, .location, .salary').forEach(el => {
+                    if (el.scrollWidth > el.clientWidth) {
+                        el.setAttribute('title', el.textContent.trim());
+                    } else {
+                        el.removeAttribute('title');
+                    }
+                });
+
+            })
+            ;
+        </script>
+
+        <style>
+            .g-recaptcha {
+                transform: translateX(-50%);
+                margin-left: 50%;
+            }
+
+            .title {
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            /* light highlight when hovering */
+            .job-title:hover,
+            .company-name:hover,
+            .location:hover,
+            .salary:hover {
+                background-color: #0083c51a;
+                transition: background-color 0.2s ease;
+            }
+
+            .job-card:hover {
+                transform: translateY(-4px) !important;
+                box-shadow: 0 6px 20px #009CDE !important;
+                transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+            }
+
+            /* Split out for premium users */
+            .gem:hover {
+                background-color: #0083c51a;
+                transition: background-color 0.2s ease;
+            }
+
+
+            span.location {
+                /* CSS styles for the span */
+                color: black;
+                font-weight: normal;
+            }
+
+            span.salary {
+                /* CSS styles for the span */
+                color: black;
+                font-weight: normal;
+            }
+
+            span.date-posted {
+                /* CSS styles for the span */
+                color: black;
+                font-weight: normal;
+                opacity: 50%;
+            }
+
+
+            #search-jobs {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #009CDE;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #search-jobs:hover {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #0083c5;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #create-profile {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #009CDE;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #create-profile:hover {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #0083c5;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #premium-subscription-signup {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #9f28b5db;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #premium-subscription-signup:hover {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #9F28B5;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #premium-subscription-feedback {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #9f28b5db;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #premium-subscription-feedback:hover {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #9F28B5;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #pricing-page-cta {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #009CDE;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            #pricing-page-cta:hover {
+                cursor: pointer;
+                border-width: thin;
+                border-color: #FFFFFF;
+                border-style: solid;
+                background-color: #0083c5;
+                border-radius: 100px;
+                color: #FFFFFF;
+            }
+
+            .ui.header.centered.headerText {
+                font-size: 32px;
+                padding-top: 20px;
+                color: #0047BB;
+                font-family: 'Libre Franklin', sans-serif;
+            }
+
+            .rotate-wrap {
+                position: relative;
+                overflow: hidden;
+                height: 40px;
+            }
+
+            .rotatingText {
+                position: absolute;
+                left: 0%;
+                top: 0%;
+                right: 0%;
+                bottom: 0%;
+                display: block;
+                margin-top: 0px;
+                margin-bottom: 0px;
+                font-size: 32px;
+                line-height: 40px;
+                text-align: center;
+                color: #0047BB;
+            }
+
+            .rotatingText {
+                transform: translate3d(0, 100px, 0);
+                animation: rotate 10s infinite;
+                transition-timing-function: cubic-bezier(0.2, 0.5, 0.3, 1)
+            }
+
+            .rotatingText:nth-of-type(2) {
+                animation-delay: 2.5s;
+            }
+
+            .rotatingText:nth-of-type(3) {
+                animation-delay: 5s;
+            }
+
+            .rotatingText:nth-of-type(4) {
+                animation-delay: 7.5s;
+            }
+
+            @keyframes rotate {
+                /* Text is positioned below the wrap */
+                0% {
+                    transform: translate3d(0, 100px, 0);
+                }
+
+                /* Move text up and make it visible */
+                2.5% {
+                    transform: translate3d(0, 0, 0);
+                }
+
+                /* Between 2.5% and 25%, nothing changes (text is visible) */
+                25% {
+                    transform: translate3d(0, 0, 0);
+                }
+
+                /* Move text up and out of the wrap */
+                27.5% {
+                    transform: translate3d(0, -100px, 0);
+                }
+
+                /* Between 27.5% and 99%, nothing changes (text is invisible) */
+                99.9999% {
+                    transform: translate3d(0, -100px, 0);
+                }
+
+                /* Move text to it's original position (loop starts over) */
+                100% {
+                    transform: translate3d(0, 100px, 0);
+                }
+            }
+
+            /* New card layout test */
+            .job-card .card-inner {
+                display: flex;
+                justify-content: space-between;
+                align-items: stretch;
+                gap: 16px;
+            }
+
+
+            .job-card .card-details {
+                flex: 1 1 auto;
+                cursor: pointer;
+            }
+
+            /* Desktop / default: Save button fixed top-right, View Job hidden */
+            .job-card .card-actions {
+                position: absolute;
+                right: 20px;
+                top: 14px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                gap: 8px;
+            }
+
+            .job-card .job-card-save-button {
+                /* desktop-specific tweaks if needed */
+            }
+
+            .job-card .job-card-view-button {
+                display: none; /* only show on mobile */
+            }
+
+            .job-card .description {
+                flex: 1;
+                display: flex;
+            }
+
+            /* ensures short descriptions still occupy space */
+            .job-snippet {
+                min-height: 36px; /* about two lines at 14px/18px */
+                max-height: 72px; /* clamp if it's too long */
+                overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 4;
+                -webkit-box-orient: vertical;
+                font-family: Lato;
+                font-size: 14px;
+                line-height: 18px;
+            }
+
+            .card-gem {
+                position: absolute;
+                right: 20px;
+                bottom: 20px;
+            }
+
+            /* Mobile layout */
+            @media (max-width: 767px) {
+                .job-card .card-inner {
+                    display: block;
+                    padding-bottom: 56px;
+                }
+
+                .job-card .card-inner {
+                    display: block;
+                    padding-bottom: 56px;
+                }
+
+                .job-card .card-actions {
+                    position: relative;
+                    right: auto;
+                    top: auto;
+                    bottom: 0;
+                    left: 0;
+                     gap: 0;
+                    display: flex;
+                    flex-direction: row;
+                    border-top: 1px solid rgba(34, 36, 38, .15);
+                    background: #fff;
+                }
+
+                .job-card .job-card-save-button,
+                .job-card .job-card-view-button {
+                    flex: 1;
+                    border-radius: 0;
+                    margin-right: 0;
+                }
+
+                .job-card .job-card-view-button {
+                    display: flex; /* now visible on mobile */
+                    justify-content: center;
+                    align-items: center;
+                    border-left: 1px solid #1D252C;
+                    color: #0047BB;
+                }
+
+                .card-gem {
+                    position: absolute;
+                    right: 20px;
+                    top: 20px;
+                }
+            }
+
+            @media only screen and (min-width: 350px) and (max-width: 430px) {
+                /* put your css styles in here */
+                .ui.header.centered.headerText {
+                    font-size: 24px;
+                    padding-top: 20px;
+                    color: #0047BB;
+                    font-family: 'Libre Franklin', sans-serif;
+                }
+
+                .rotatingText {
+                    position: absolute;
+                    left: 0%;
+                    top: 0%;
+                    right: 0%;
+                    bottom: 0%;
+                    display: block;
+                    margin-top: 0px;
+                    margin-bottom: 0px;
+                    font-size: 24px;
+                    line-height: 40px;
+                    text-align: center;
+                    color: #0047BB;
+                }
+
+                .card-gem {
+                    position: absolute;
+                    right: 20px;
+                    top: 20px;
+                }
+            }
+
+            @media only screen and (min-width: 0px) and (max-width: 350px) {
+                /* put your css styles in here */
+                .ui.header.centered.headerText {
+                    font-size: 18px;
+                    padding-top: 20px;
+                    color: #0047BB;
+                    font-family: 'Libre Franklin', sans-serif;
+                }
+
+                .rotatingText {
+                    position: absolute;
+                    left: 0%;
+                    top: 0%;
+                    right: 0%;
+                    bottom: 0%;
+                    display: block;
+                    margin-top: 0px;
+                    margin-bottom: 0px;
+                    font-size: 18px;
+                    line-height: 40px;
+                    text-align: center;
+                    color: #0047BB;
+                }
+
+                .card-gem {
+                    position: absolute;
+                    right: 20px;
+                    bottom: 20px;
+                }
+            }
+        </style>
+
+
+
+<!--Container for footer-->
+<div class="ui inverted vertical footer segment" style="background: #1D252C;">
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            $('.menu .item').tab();
+            $('.ui.accordion').accordion();
+            $('.ui.dropdown').dropdown();
+            $('.message .close')
+                .on('click', function () {
+                    $(this)
+                        .closest('.message')
+                        .transition('fade')
+                    ;
+                })
+            ;
+        });
+    </script>
+    <div class="ui center aligned container">
+        <br>
+        <div class="ui stackable inverted divided grid">
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Job Seekers</h4>
+                <div class="ui inverted link list">
+                    <a href="/" class="item">Find a Job</a>
+                    <a href="/users/profile/edit/" class="item">Get Matched to Companies</a>
+                    <a href="/companies/" class="item">Browse Organizations</a>
+                    <a href="https://techjobsforgood.com/remote-jobs/" class="item">Find a Remote Tech Job</a>
+                    <a href="https://techjobsforgood.com/impact-areas/" class="item">Our Impact Areas</a>
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">For Companies</h4>
+                <div class="ui inverted link list">
+                    <a href="/jobs/new/" class="item" id="click-post-job-footer-link">Post a Job</a>
+                    <a href="/jobs/companies/create/" class="item">Create Company Profile</a>
+                    <a href="/users/search/" class="item">Search Candidate Database</a>
+                    <a href="/pricing/" class="item">Pricing</a>
+                    <!-- <a href="/blog/" class="item">Community Blog</a>-->
+                </div>
+            </div>
+            <div class="three wide column">
+                <h4 class="ui inverted header">Connect with Us</h4>
+                <div class="ui inverted link list">
+                    <a href="/about/" class="item">About Us</a>
+                    <a href="/events/" class="item">Upcoming Events</a>
+                    <a href="/blog/" class="item">Community Blog</a>
+                    <a href="https://www.linkedin.com/company/tech-jobs-for-good/" target="_blank"
+                       class="item" rel="noopener">LinkedIn</a>
+                    <a href="https://bsky.app/profile/techjobsforgood.bsky.social" target="_blank"
+                       class="item">Bluesky</a>
+                </div>
+            </div>
+            <div class="seven wide column">
+                <h4 class="ui inverted header">About Tech Jobs for Good</h4>
+                <p style="font-size: 1em;">Tech Jobs for Good helps mission-driven companies hire the best tech talent
+                    in the United States.</p>
+                <div class="ui large green buttons">
+                    <button onclick="window.location.href='/jobs/'" class="ui button"
+                            id="click-find-a-job-footer-button">Find a
+                        Job
+                    </button>
+                    <div class="or" style="z-index:0;"></div>
+                    <button onclick="window.location.href='/jobs/new/'" class="ui button"
+                            id="click-post-job-footer-button">Post a Job
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="ui inverted section divider"></div>
+        <a href="/" class="ui item">
+            <img src="/static/jobs/TJFG%20Logo_Stacked_DarkMode_RGB%201%20-%20no%20border.png"
+                 class="ui centered small image"
+                 alt="Tech Jobs for Good Logo">
+        </a>
+        <div class="ui horizontal inverted small divided link list">
+            <a class="item" href="/cdn-cgi/l/email-protection#ccbfb9bcbca3beb88cb8a9afa4a6a3aebfaaa3beaba3a3a8e2afa3a1">Contact Us</a>
+            <a class="item"
+               href="https://app.termly.io/document/terms-of-use-for-saas/01597699-ff1e-43b8-b193-eb4fff26f271"
+               target="_blank" rel="noopener">Terms and Conditions</a>
+            <a class="item" href="https://app.termly.io/document/privacy-policy/03839c01-7246-4617-9cc6-a300c34546fb"
+               target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+    </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a60d7b840f93acee',t:'MTc5NTc0NDIzMQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a60d7b840f93acee',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<footer>
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #F2F4F4;
+        }
+
+        #click-find-a-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-find-a-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-footer-button:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header {
+            background-color: #97D700;
+            color: #1D252C;
+            border-radius: 100px;
+        }
+
+        #click-post-job-header:hover {
+            background-color: #7EBE00;
+            border-radius: 100px;
+        }
+    </style>
+
+
+    <!-- Non critical scripts-->
+
+    <!-- Start of Async Drift Code - don't run on mobile -->
+    <script defer>
+        function isMobile() {
+            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+        }
+
+        if (!isMobile()) {
+//place script you don't want to run on mobile here
+            "use strict";
+
+            <!-- HelpScout -->
+            !function (e, t, n) {
+                function a() {
+                    var e = t.getElementsByTagName("script")[0], n = t.createElement("script");
+                    n.type = "text/javascript", n.async = !0, n.src = "https://beacon-v2.helpscout.net", e.parentNode.insertBefore(n, e)
+                }
+
+                if (e.Beacon = n = function (t, n, a) {
+                    e.Beacon.readyQueue.push({method: t, options: n, data: a})
+                }, n.readyQueue = [], "complete" === t.readyState) return a();
+                e.attachEvent ? e.attachEvent("onload", a) : e.addEventListener("load", a, !1)
+            }(window, document, window.Beacon || function () {
+            });
+            window.Beacon('init', '8596340c-3e4e-46ba-a7e3-56e56b18c538');
+
+        }
+    </script>
+    <!-- End of Async Drift Code -->
+
+
+    <!--Convertkit ten seconds on page only anonymous users-->
+    
+        <script defer data-uid="d8b9006888" src="https://tech-jobs-for-good.ck.page/d8b9006888/index.js"></script>
+    
+
+    <style>
+        @media only screen and (min-width: 990px) {
+            /* Logged out */
+            .community-bars {
+                display: none !important;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+
+            .employer-profile-bars {
+                display: none !important;
+            }
+
+        }
+
+        @media only screen and (min-width: 778px) and (max-width: 990px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            .job-seeker-bars {
+                display: none !important;
+            }
+
+            .employer-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            .jobs-bars {
+                display: none !important;
+            }
+
+            .profile-bars {
+                display: none !important;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            .job-postings-bars {
+                display: none !important;
+            }
+
+            .candidates-bars {
+                display: none !important;
+            }
+        }
+
+        @media only screen and (min-width: 440px) and (max-width: 778px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+
+        @media only screen and (max-width: 440px) {
+            /* Logged out */
+            #community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-header-menu {
+                display: none;
+            }
+
+            #employer-header-menu {
+                display: none;
+            }
+
+            #login-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Job Seeker */
+            #job-seeker-community-header-menu {
+                display: none;
+            }
+
+            #job-seeker-jobs-header-menu {
+                display: none;
+            }
+
+            #job-seeker-profile-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Employer */
+            #employer-profile-header-menu {
+                display: none;
+            }
+
+            #employer-job-postings-header-menu {
+                display: none;
+            }
+
+            #employer-candidates-header-menu {
+                display: none;
+            }
+
+            /* Logged in - Premium Job Seeker */
+            #premium-menu-text {
+                display: none;
+            }
+
+            #premium-gem-header {
+                display: none;
+            }
+        }
+    </style>
+    <!--CSS Styles -->
+</footer>
+</html>

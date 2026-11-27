@@ -1,0 +1,106 @@
+"""Update profiles from the jobs-feed checkout and Tech Jobs for Good, then write this run's suggestions.
+
+    JOBS_FEED=path/to/jobs-feed python -m recommender.run        (OFFLINE=1 skips the board fetch)
+"""
+import csv
+import json
+import os
+import sys
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+from . import corpus, evaluate, feed, rank, tjfg
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+TOP = 8          # best-scoring suggestions
+EXPLORE = 2      # plus suggestions where the two views disagree most: the labels that teach the weight fastest
+EXPLORE_FROM = 30
+
+
+def load_labels(path=ROOT / "labels.csv"):
+    """{employer key: {"name", "label": "yes"|"no", "date", "note"}} from Dev's decisions."""
+    if not Path(path).exists():
+        return {}
+    with open(path, newline="", encoding="utf-8") as f:
+        return {feed.key(r["employer"]): {"name": r["employer"], "label": r["label"].strip().lower(),
+                                          "date": r.get("date"), "note": r.get("note")}
+                for r in csv.DictReader(f) if r.get("employer")}
+
+
+def describe(row, prof, why):
+    posts = sorted(prof["postings"].items(), key=lambda kv: kv[1].get("last_seen", ""), reverse=True)
+    platform = next((p for p in (feed.platform_from_url(u) for u, _ in posts) if p[0]), (None, None))
+    return {**row, "why": why, "postings": len(posts),
+            "readable": f"{platform[0]}|{platform[1]}" if platform[0] else None,
+            "examples": [{"title": p["title"], "location": p.get("location"), "url": u} for u, p in posts[:3]]}
+
+
+def workable_from_here(prof):
+    """Whether any of the employer's postings is in NYC, Nassau, the DC area, or remote, by the collector's rule."""
+    return any(feed.location_is_ok(p.get("location") or "", "remote" in (p.get("location") or "").lower() or None)
+               for p in prof["postings"].values())
+
+
+def pick(rows, profiles):
+    """TOP by score, then EXPLORE from the next EXPLORE_FROM where role and mission ranks disagree most.
+    Employers whose postings are all somewhere Dev can't work are left out."""
+    ok = [r for r in rows if not r["excluded"] and workable_from_here(profiles[r["key"]])]
+    chosen = [describe(r, profiles[r["key"]], "top score") for r in ok[:TOP]]
+    rest = ok[TOP:TOP + EXPLORE_FROM]
+    if rest:
+        by_role = {r["key"]: i for i, r in enumerate(sorted(ok, key=lambda r: -r["role"]))}
+        by_mission = {r["key"]: i for i, r in enumerate(sorted(ok, key=lambda r: -r["mission"]))}
+        rest.sort(key=lambda r: -abs(by_role[r["key"]] - by_mission[r["key"]]))
+        chosen += [describe(r, profiles[r["key"]], "views disagree: a label here teaches the weight")
+                   for r in rest[:EXPLORE]]
+    return chosen
+
+
+def markdown(out):
+    ev = out["evaluation"]
+    loo = ", ".join(f"{r['model']} MRR {r.get('mrr')}" for r in ev["leave_one_out"])
+    lines = [f"# Employer suggestions ({out['generated_at'][:10]})", "",
+             f"{out['candidates']} candidate employers compared with {out['targets']} targets. Vectorizer: "
+             f"{out['model']} (leave-one-out: {loo}). Role weight {ev['w_role']}, {ev['chosen_by']}.", ""]
+    if not out["suggestions"]:
+        lines.append("No candidates this run.")
+    for i, s in enumerate(out["suggestions"], 1):
+        lines.append(f"{i}. **{s['name']}**: score {s['score']} (role {s['role']}, mission {s['mission']}), "
+                     f"{s['postings']} postings" + (f", readable as {s['readable']}" if s["readable"] else "")
+                     + f". Most like {', '.join(s['like'])}." + ("" if s["why"] == "top score" else f" *{s['why']}*"))
+        for e in s["examples"]:
+            lines.append(f"   - [{e['title']}]({e['url']}) ({e.get('location') or 'location not listed'})")
+    if out["excluded"]:
+        lines += ["", "Excluded by a hard line: " + "; ".join(f"{e['name']} ({e['excluded']})" for e in out["excluded"])]
+    return "\n".join(lines) + "\n"
+
+
+def main():
+    orgs = feed.load_orgs()
+    jobs = feed.load_jobs()
+    if os.environ.get("OFFLINE") != "1":
+        try:
+            board = tjfg.fetch()
+            print(f"Tech Jobs for Good: {len(board)} postings")
+            jobs += board
+        except Exception as exc:  # one board failing shouldn't stop the run
+            print(f"Tech Jobs for Good failed: {exc}")
+    profiles = corpus.update(corpus.load(), jobs, orgs, date.today().isoformat())
+    corpus.save(profiles)
+    labels = load_labels()
+    space, w_role, report = evaluate.choose(profiles, labels)
+    rows = rank.rank(profiles, space, labels, w_role)
+    out = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "model": space.model,
+           "targets": sum(1 for p in profiles.values() if p.get("kind") == "target"),
+           "candidates": sum(1 for p in profiles.values() if p.get("kind") == "candidate"),
+           "evaluation": report, "suggestions": pick(rows, profiles),
+           "excluded": [{"name": r["name"], "excluded": r["excluded"]} for r in rows if r["excluded"]]}
+    (DATA / "suggestions.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (DATA / "suggestions.md").write_text(markdown(out), encoding="utf-8")
+    print(markdown(out))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

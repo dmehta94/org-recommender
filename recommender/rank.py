@@ -1,0 +1,147 @@
+"""Scoring candidate employers by how much they resemble the target organizations.
+
+Two views of each employer, both built from its postings:
+  - role:    the full postings, which mostly describe the work (titles weighted double);
+  - mission: the first LEAD_CHARS of each posting plus any impact-area tags, which mostly describe the employer.
+Each employer is the mean of its postings' unit vectors in a view. A candidate's view score is the mean cosine
+similarity to its K nearest targets, minus PENALTY times its similarity to the nearest employer Dev turned down.
+The final score mixes the two views with weight W_ROLE (role) and 1 - W_ROLE (mission); evaluate.py sets W_ROLE
+from Dev's labels once there are enough of them.
+"""
+import re
+
+import numpy as np
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+from . import feed
+
+K = 3
+PENALTY = 0.5
+LEAD_CHARS = 600
+VIEWS = ("role", "mission")
+EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+
+# Employer-level hard lines, from the collector's own filters plus large finance firms.
+FINANCE_ORG = re.compile(r"\b(bank|bancorp|capital one|jpmorgan|goldman sachs|morgan stanley|citigroup|citi|"
+                         r"wells fargo|blackrock|hedge fund|asset management|securities|brokerage)\b", re.I)
+
+
+def excluded(name):
+    """Why an employer is out regardless of similarity, or None."""
+    s = feed.feed_screen
+    if s.FORCE_ORG.search(name):
+        return "policing, corrections, intelligence, or military employer"
+    if s.DEFENSE_CONTRACTOR.search(name):
+        return "defense contractor"
+    if s.AI_EMPLOYER.search(name) and not re.search(r"deepmind", name, re.I):
+        return "frontier AI or big-tech AI employer"
+    if s.CHARTER.search(name):
+        return "charter or private school"
+    if FINANCE_ORG.search(name):
+        return "finance employer"
+    return None
+
+
+def documents(prof, view):
+    posts = prof["postings"].values()
+    if view == "role":
+        return [f"{p['title']}. {p['title']}. {p.get('text', '')}" for p in posts]
+    return [" ".join(p.get("impact_areas") or []) + " " + (p.get("text") or "")[:LEAD_CHARS] for p in posts]
+
+
+class Tfidf:
+    name = "tfidf"
+
+    def fit(self, texts):
+        self.vec = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_df=0.5, sublinear_tf=True,
+                                   stop_words="english", max_features=60000).fit(texts)
+        return self
+
+    def transform(self, texts):
+        return self.vec.transform(texts).toarray()
+
+
+class Embed:
+    name = "embed"
+    _model = None
+
+    def fit(self, texts):
+        if Embed._model is None:
+            from sentence_transformers import SentenceTransformer
+            Embed._model = SentenceTransformer(EMBED_MODEL)
+        return self
+
+    def transform(self, texts):
+        return Embed._model.encode([t[:2000] for t in texts], normalize_embeddings=True, batch_size=32)
+
+
+def available_models():
+    models = [Tfidf]
+    try:
+        import sentence_transformers  # noqa: F401
+        models.append(Embed)
+    except ImportError:
+        pass
+    return models
+
+
+def _unit(X):
+    return X / (np.linalg.norm(X, axis=-1, keepdims=True) + 1e-12)
+
+
+class Space:
+    """Employer vectors in both views for one vectorizer."""
+
+    def __init__(self, profiles, model_cls):
+        self.model = model_cls.name
+        self.keys = [k for k, p in profiles.items() if p["postings"]]
+        self.index = {k: i for i, k in enumerate(self.keys)}
+        self.vecs = {}
+        for view in VIEWS:
+            docs, owner = [], []
+            for i, k in enumerate(self.keys):
+                for d in documents(profiles[k], view):
+                    docs.append(d)
+                    owner.append(i)
+            X = _unit(np.asarray(model_cls().fit(docs).transform(docs), dtype=float))
+            owner = np.array(owner)
+            self.vecs[view] = _unit(np.array([X[owner == i].mean(axis=0) for i in range(len(self.keys))]))
+
+    def view_score(self, view, k, targets, negatives):
+        V = self.vecs[view]
+        v = V[self.index[k]]
+        sims = V[[self.index[t] for t in targets]] @ v
+        top = np.argsort(-sims)[:K]
+        s = float(sims[top].mean())
+        if negatives:
+            s -= PENALTY * max(0.0, float((V[[self.index[n] for n in negatives]] @ v).max()))
+        return s, [targets[i] for i in top], sims[top]
+
+    def score(self, k, targets, negatives, w_role):
+        role, like, sims = self.view_score("role", k, targets, negatives)
+        mission, like_m, sims_m = self.view_score("mission", k, targets, negatives)
+        return w_role * role + (1 - w_role) * mission, {"role": round(role, 4), "mission": round(mission, 4),
+                                                        "like_role": like, "like_mission": like_m}
+
+
+def split(profiles, labels, space):
+    yes = {k for k, v in labels.items() if v["label"] == "yes"}
+    no = {k for k, v in labels.items() if v["label"] == "no"}
+    targets = [k for k in space.keys if profiles[k].get("kind") == "target" or k in yes]
+    negatives = [k for k in space.keys if k in no]
+    pool = [k for k in space.keys if profiles[k].get("kind") == "candidate" and k not in yes and k not in no]
+    return targets, negatives, pool
+
+
+def rank(profiles, space, labels, w_role):
+    """Candidates ranked by mixed score, with the targets each most resembles and any hard-line exclusion."""
+    targets, negatives, pool = split(profiles, labels, space)
+    rows = []
+    for k in pool:
+        s, parts = space.score(k, targets, negatives, w_role)
+        like = list(dict.fromkeys(parts["like_mission"][:2] + parts["like_role"][:2]))[:3]
+        rows.append({"key": k, "name": profiles[k]["name"], "score": round(s, 4), "role": parts["role"],
+                     "mission": parts["mission"], "like": [profiles[t]["name"] for t in like],
+                     "excluded": excluded(profiles[k]["name"])})
+    rows.sort(key=lambda r: -r["score"])
+    return rows
