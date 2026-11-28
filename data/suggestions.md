@@ -1,4 +1,4 @@
-# Employer suggestions (2026-11-27)
+# Employer suggestions (2026-11-28)
 
 51 candidate employers compared with 53 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.394). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 0.
 
