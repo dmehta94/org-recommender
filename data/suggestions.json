@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-29T19:08:40+00:00",
+ "generated_at": "2026-11-29T19:11:02+00:00",
  "model": "tfidf",
  "targets": 59,
  "candidates": 51,
- "directory_organizations": 462,
+ "directory_organizations": 455,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.326,
-    "recall_at_10": 0.603,
+    "mrr": 0.328,
+    "recall_at_10": 0.621,
     "targets": 58,
     "pool": 51
    }
@@ -43,9 +43,9 @@
   {
    "key": "libertyuniversity",
    "name": "Liberty University",
-   "score": 0.1781,
+   "score": 0.178,
    "role": 0.1667,
-   "mission": 0.1894,
+   "mission": 0.1893,
    "like": [
     "ICF",
     "Mathematica"
@@ -68,7 +68,7 @@
    "name": "Savvas Learning Company",
    "score": 0.1393,
    "role": 0.1499,
-   "mission": 0.1286,
+   "mission": 0.1287,
    "like": [
     "Overdeck Family Foundation",
     "Pearson",
@@ -90,9 +90,9 @@
   {
    "key": "lmi",
    "name": "LMI",
-   "score": 0.1376,
+   "score": 0.1377,
    "role": 0.134,
-   "mission": 0.1413,
+   "mission": 0.1414,
    "like": [
     "McGraw Hill",
     "Pearson",
@@ -114,9 +114,9 @@
   {
    "key": "theuniversityofarizona",
    "name": "The University of Arizona",
-   "score": 0.1365,
+   "score": 0.1364,
    "role": 0.1361,
-   "mission": 0.1369,
+   "mission": 0.1367,
    "like": [
     "NYU",
     "Mathematica",
@@ -140,7 +140,7 @@
    "name": "Public Consulting Group",
    "score": 0.1314,
    "role": 0.1557,
-   "mission": 0.1071,
+   "mission": 0.107,
    "like": [
     "Mathematica",
     "Recidiviz",
@@ -162,9 +162,9 @@
   {
    "key": "venasolutions",
    "name": "Vena Solutions",
-   "score": 0.1303,
+   "score": 0.1304,
    "role": 0.1355,
-   "mission": 0.1252,
+   "mission": 0.1253,
    "like": [
     "Recidiviz",
     "ICF",
@@ -188,7 +188,7 @@
    "name": "CentralReach",
    "score": 0.1301,
    "role": 0.1558,
-   "mission": 0.1045,
+   "mission": 0.1044,
    "like": [
     "Cambium Assessment",
     "Cognia",
@@ -210,9 +210,9 @@
   {
    "key": "stride",
    "name": "Stride",
-   "score": 0.1291,
+   "score": 0.129,
    "role": 0.1463,
-   "mission": 0.112,
+   "mission": 0.1117,
    "like": [
     "Code.org",
     "Panorama Education",
@@ -236,7 +236,7 @@
    "name": "Environmental Defense Fund",
    "score": 0.1152,
    "role": 0.0929,
-   "mission": 0.1375,
+   "mission": 0.1374,
    "like": [
     "Natural Resources Defense Council",
     "Pacific Northwest National Laboratory"
@@ -257,9 +257,9 @@
   {
    "key": "unitypointhealth",
    "name": "UnityPoint Health",
-   "score": 0.124,
+   "score": 0.1239,
    "role": 0.1163,
-   "mission": 0.1317,
+   "mission": 0.1316,
    "like": [
     "Northwell Health",
     "ICF",
@@ -283,9 +283,9 @@
   {
    "key": "prometheus",
    "name": "Prometheus",
-   "score": 0.1757,
+   "score": 0.1979,
    "role": null,
-   "mission": 0.1757,
+   "mission": 0.1979,
    "like": [
     "U.S. Digital Response",
     "DataKind"
@@ -298,28 +298,11 @@
    "about": "Prometheus provides technology and data services to nonprofit organizations by connecting them with student and professional volunteers. Our network of pro bono technologists from universities, boot camps, and corporations and staff of experienced technology professionals collaborate to deliver expe"
   },
   {
-   "key": "ainowinstitute",
-   "name": "AI Now Institute",
-   "score": 0.1529,
-   "role": null,
-   "mission": 0.1529,
-   "like": [
-    "Data & Society",
-    "Code.org"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://ainowinstitute.org/",
-   "place": "New York",
-   "about": "The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence. The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of"
-  },
-  {
    "key": "wetheaction",
    "name": "We the Action",
-   "score": 0.1409,
+   "score": 0.1973,
    "role": null,
-   "mission": 0.1409,
+   "mission": 0.1973,
    "like": [
     "DataKind",
     "U.S. Digital Response"
@@ -329,41 +312,58 @@
    "why": "Civic Tech Field Guide directory",
    "website": "https://wetheaction.org/",
    "place": "USA",
-   "about": "We The Action connects volunteer lawyers with nonprofit organizations. We The Action connects volunteer lawyers with nonprofit organizations. Help out Pro bono and volunteer"
+   "about": "We The Action connects volunteer lawyers with nonprofit organizations. Help out Pro bono and volunteer"
   },
   {
-   "key": "newyorkcitycivicengagementcommissioncec",
-   "name": "New York City Civic Engagement Commission (CEC)",
-   "score": 0.136,
+   "key": "legaladvocatesforsafescienceandtechnologylasst",
+   "name": "Legal Advocates for Safe Science and Technology (LASST)",
+   "score": 0.1815,
    "role": null,
-   "mission": 0.136,
+   "mission": 0.1815,
    "like": [
     "Protect Democracy",
-    "The Education Trust"
+    "DataKind"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://www1.nyc.gov/site/civicengagement/index.page",
+   "website": "https://lasst.org/",
    "place": "New York",
-   "about": "The Civic Engagement Commission will enhance civic participation, promote civic trust, and strengthen democracy in New York City. The Civic Engagement Commission was established by the voters of New York city as part of an amendment to the City Charter adopted in 2018. The Civic Engagement Commissio"
+   "about": "Legal Advocates for Safe Science and Technology is dedicated to using legal advocacy to make advances in science and technology safer for people and the planet. Join us in shaping a safer future.  Learn More Advocacy tech Legal tech Peer networks Pro bono and volunteer Strategic litigation The Tech"
   },
   {
-   "key": "techforpalestine",
-   "name": "Tech For Palestine",
-   "score": 0.1339,
+   "key": "ainowinstitute",
+   "name": "AI Now Institute",
+   "score": 0.1743,
    "role": null,
-   "mission": 0.1339,
+   "mission": 0.1743,
    "like": [
-    "DataKind",
-    "U.S. Digital Response"
+    "Data & Society",
+    "Code.org"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://techforpalestine.org/",
-   "place": "USA",
-   "about": "Harnessing Technology for a Free Palestine Tech for Palestine is a 501(c)(3) nonprofit operating a free incubator for pro-Palestine initiatives. We connect project leaders with:\n\n- One-on-one mentorship from experienced startup founders\n- A network of technically skilled volunteers via our Discord\n-"
+   "website": "https://ainowinstitute.org/",
+   "place": "New York",
+   "about": "The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence. Artificial Intelligence (AI) Civil society research outfits Emerging tech Learn about civic tech Peer-reviewed research Research and poli"
+  },
+  {
+   "key": "nyupublicsafetylab",
+   "name": "NYU Public Safety Lab",
+   "score": 0.1698,
+   "role": null,
+   "mission": 0.1698,
+   "like": [
+    "DataKind",
+    "Data & Society"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://publicsafetylab.org/",
+   "place": "New York",
+   "about": "Using data + social science to support communities' efforts to improve equity and efficiency in public safety outcomes Academia Data science for social good Open justice Research and policy centers"
   }
  ],
  "set_aside": 0,
