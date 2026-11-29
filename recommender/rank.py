@@ -43,10 +43,13 @@ def excluded(name):
 
 
 def documents(prof, view):
+    """One text per posting. The mission view also takes the employer's own "about" text (from the Civic Tech
+    Field Guide directory) when there is one, so directory organizations with no postings can still be compared."""
     posts = prof["postings"].values()
     if view == "role":
         return [f"{p['title']}. {p['title']}. {p.get('text', '')}" for p in posts]
-    return [" ".join(p.get("impact_areas") or []) + " " + (p.get("text") or "")[:LEAD_CHARS] for p in posts]
+    docs = [" ".join(p.get("impact_areas") or []) + " " + (p.get("text") or "")[:LEAD_CHARS] for p in posts]
+    return docs + ([prof["about"]] if prof.get("about") else [])
 
 
 class Tfidf:
@@ -90,38 +93,53 @@ def _unit(X):
 
 
 class Space:
-    """Employer vectors in both views for one vectorizer."""
+    """Employer vectors in both views for one vectorizer. An employer appears in a view only if it has text for
+    it: directory organizations with no postings have a mission vector but no role vector."""
 
     def __init__(self, profiles, model_cls):
         self.model = model_cls.name
-        self.keys = [k for k, p in profiles.items() if p["postings"]]
-        self.index = {k: i for i, k in enumerate(self.keys)}
-        self.vecs = {}
+        self.vecs, self.index = {}, {}
         for view in VIEWS:
-            docs, owner = [], []
-            for i, k in enumerate(self.keys):
-                for d in documents(profiles[k], view):
-                    docs.append(d)
-                    owner.append(i)
+            keys, docs, owner = [], [], []
+            for k, prof in profiles.items():
+                texts = [t for t in documents(prof, view) if t.strip()]
+                if texts:
+                    docs += texts
+                    owner += [len(keys)] * len(texts)
+                    keys.append(k)
             X = _unit(np.asarray(model_cls().fit(docs).transform(docs), dtype=float))
             owner = np.array(owner)
-            self.vecs[view] = _unit(np.array([X[owner == i].mean(axis=0) for i in range(len(self.keys))]))
+            self.index[view] = {k: i for i, k in enumerate(keys)}
+            self.vecs[view] = _unit(np.array([X[owner == i].mean(axis=0) for i in range(len(keys))]))
+        self.keys = list(self.index["mission"])
+
+    def has(self, view, k):
+        return k in self.index[view]
 
     def view_score(self, view, k, targets, negatives):
-        V = self.vecs[view]
-        v = V[self.index[k]]
-        sims = V[[self.index[t] for t in targets]] @ v
+        """Score in one view, or (None, [], []) when k or every target has no text in that view."""
+        idx, V = self.index[view], self.vecs[view]
+        targets = [t for t in targets if t in idx and t != k]
+        if k not in idx or not targets:
+            return None, [], []
+        v = V[idx[k]]
+        sims = V[[idx[t] for t in targets]] @ v
         top = np.argsort(-sims)[:K]
         s = float(sims[top].mean())
+        negatives = [n for n in negatives if n in idx]
         if negatives:
-            s -= PENALTY * max(0.0, float((V[[self.index[n] for n in negatives]] @ v).max()))
+            s -= PENALTY * max(0.0, float((V[[idx[n] for n in negatives]] @ v).max()))
         return s, [targets[i] for i in top], sims[top]
 
     def score(self, k, targets, negatives, w_role):
-        role, like, sims = self.view_score("role", k, targets, negatives)
-        mission, like_m, sims_m = self.view_score("mission", k, targets, negatives)
-        return w_role * role + (1 - w_role) * mission, {"role": round(role, 4), "mission": round(mission, 4),
-                                                        "like_role": like, "like_mission": like_m}
+        """Mixed score; mission alone when k has no postings (role is then None)."""
+        role, like, _ = self.view_score("role", k, targets, negatives)
+        mission, like_m, _ = self.view_score("mission", k, targets, negatives)
+        if mission is None:
+            mission = 0.0
+        mixed = mission if role is None else w_role * role + (1 - w_role) * mission
+        return mixed, {"role": None if role is None else round(role, 4), "mission": round(mission, 4),
+                       "like_role": like, "like_mission": like_m}
 
 
 def split(profiles, labels, space):
@@ -142,6 +160,7 @@ def rank(profiles, space, labels, w_role):
         like = list(dict.fromkeys(parts["like_mission"][:2] + parts["like_role"][:2]))[:3]
         rows.append({"key": k, "name": profiles[k]["name"], "score": round(s, 4), "role": parts["role"],
                      "mission": parts["mission"], "like": [profiles[t]["name"] for t in like],
+                     "directory_only": not profiles[k]["postings"],
                      "excluded": excluded(profiles[k]["name"])})
     rows.sort(key=lambda r: -r["score"])
     return rows

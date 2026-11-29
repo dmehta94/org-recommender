@@ -105,3 +105,46 @@ def test_two_unanswered_weeks_set_an_employer_aside_for_eight():
     assert run.snoozed(history, {}, "2027-01-31") == {"pureearth"}
     assert run.snoozed(history, {}, "2027-02-01") == set()           # 8 weeks after the Monday of the second week
     assert run.snoozed(history, {"pureearth": {"label": "no"}}, "2026-12-14") == set()  # labeled: handled by labels
+
+
+def _ctfg_row(title, country="United States of America 🇺🇸", city="New York", types=("Organization",),
+              org=("Non-profit / charity / foundation",), status="active", desc="x", url="https://x.org"):
+    return {"title": title, "url": url, "status": status, "projectTypes": list(types), "organizationType": list(org),
+            "location": {"city": city, "country": country}, "description": desc, "categories": ["Civic data"],
+            "raw_data": {"Longer description": ""}}
+
+
+def test_ctfg_keeps_active_us_organizations_dev_could_work_for():
+    from recommender import ctfg
+    rows = [_ctfg_row("Keep Me"),
+            _ctfg_row("Abroad", country="United Kingdom"),
+            _ctfg_row("A Tool", types=("Tool or platform",)),
+            _ctfg_row("Startup", org=("For-profit business / social enterprise / B Corp",)),
+            _ctfg_row("Dormant", status="inactive"),
+            _ctfg_row("No Site", url=None)]
+    found = ctfg.employers(rows)
+    assert list(found) == ["Keep Me"]
+    assert found["Keep Me"]["place"] == "New York" and "Civic data" in found["Keep Me"]["about"]
+
+
+def test_directory_entries_join_targets_or_become_candidates_without_postings():
+    p = _profiles()
+    directory = {"Mathematica Policy Research": {"about": "policy research evaluation", "website": "https://m.org",
+                                                 "place": "Princeton, NJ"},
+                 "Data Justice Lab": {"about": "criminal justice data sentencing policy reform research",
+                                      "website": "https://djl.org", "place": "New York"},
+                 "Sneaker Club": {"about": "retail sneakers fashion footwear", "website": "https://s.com",
+                                  "place": "Chicago"}}
+    orgs = [{"name": n, "category": "Civic Tech", "tier": "2"} for n in ("Recidiviz", "Vera", "Mathematica")]
+    merged = corpus.with_directory(p, directory, orgs)
+    assert merged["mathematica"]["about"] == "policy research evaluation" and merged["mathematica"]["kind"] == "target"
+    assert merged["datajusticelab"]["kind"] == "candidate" and merged["datajusticelab"]["postings"] == {}
+    assert "about" not in p["mathematica"]  # the saved profiles are untouched
+    space = rank.Space(merged, rank.Tfidf)
+    rows = rank.rank(merged, space, {}, 0.5)
+    lab = next(r for r in rows if r["name"] == "Data Justice Lab")
+    assert lab["directory_only"] and lab["role"] is None
+    picks = run.pick_directory(rows, merged)
+    assert [x["name"] for x in picks][0] == "Data Justice Lab"
+    assert "Sneaker Club" not in [x["name"] for x in picks]           # Chicago: not somewhere Dev can work
+    assert "Data Justice Lab" not in [x["name"] for x in run.pick(rows, merged)]  # kept out of the job-board list

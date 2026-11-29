@@ -18,6 +18,7 @@ MIN_LABELS = 12
 
 def leave_one_out(profiles, space, labels, w_role):
     targets, negatives, pool = rank.split(profiles, labels, space)
+    pool = [k for k in pool if profiles[k]["postings"]]  # job-board candidates only, so runs stay comparable
     if len(targets) < 4 or not pool:
         return None
     ranks = []

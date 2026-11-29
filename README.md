@@ -5,6 +5,7 @@ Suggests employers that resemble the organizations already in [jobs-feed](https:
 ## What it does
 
 1. **Collects candidate employers.** These come from jobs-feed postings whose employer isn't in `orgs.csv` (Edtech.com, City & State, NYN Jobs and the other boards), plus a dozen searches of Tech Jobs for Good. Agency feeds (NYC Jobs, StateJobsNY, USAJOBS) are left out because the collector already reads them.
+   It also reads the [Civic Tech Field Guide](https://civictech.guide) directory, through its public API (no key; data under CC BY 4.0), once a week. It keeps active US organizations (nonprofits, government, research groups, think tanks, advocacy groups) and caches them in `data/ctfg_directory.json`. A directory entry that matches a target or a job-board candidate adds its description to that employer's mission view. Any other entry becomes a candidate with no postings: it's ranked on the mission view alone and reported in its own list, with its website.
 2. **Keeps a running profile** of each employer's postings in `data/profiles.json` for 180 days, so a target organization with nothing open today still has text to compare against.
 3. **Represents each employer two ways.** Each view is the mean of its postings' TF-IDF vectors, or sentence-embedding vectors on Sundays.
    - **Role view:** the full postings, which mostly describe the work.
