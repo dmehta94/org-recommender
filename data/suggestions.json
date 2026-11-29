@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T15:54:11+00:00",
- "model": "tfidf",
+ "generated_at": "2026-11-29T16:33:35+00:00",
+ "model": "embed",
  "targets": 53,
  "candidates": 51,
  "evaluation": {
@@ -9,6 +9,13 @@
     "model": "tfidf",
     "mrr": 0.394,
     "recall_at_10": 0.736,
+    "targets": 53,
+    "pool": 51
+   },
+   {
+    "model": "embed",
+    "mrr": 0.407,
+    "recall_at_10": 0.623,
     "targets": 53,
     "pool": 51
    }
@@ -40,37 +47,15 @@
  },
  "suggestions": [
   {
-   "key": "libertyuniversity",
-   "name": "Liberty University",
-   "score": 0.1792,
-   "role": 0.1667,
-   "mission": 0.1917,
-   "like": [
-    "ICF",
-    "Mathematica"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Business Data Analyst I",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/business-data-analyst-i-19264"
-    }
-   ]
-  },
-  {
    "key": "savvaslearningcompany",
    "name": "Savvas Learning Company",
-   "score": 0.1425,
-   "role": 0.1499,
-   "mission": 0.1351,
+   "score": 0.5925,
+   "role": 0.627,
+   "mission": 0.558,
    "like": [
-    "Overdeck Family Foundation",
-    "Code.org",
-    "McGraw Hill"
+    "McGraw Hill",
+    "Cognia",
+    "Pearson"
    ],
    "excluded": null,
    "why": "top score",
@@ -85,14 +70,83 @@
    ]
   },
   {
-   "key": "publicconsultinggroup",
-   "name": "Public Consulting Group",
-   "score": 0.1372,
-   "role": 0.1557,
-   "mission": 0.1187,
+   "key": "medlineindustrieslp",
+   "name": "Medline Industries, LP",
+   "score": 0.5737,
+   "role": 0.6215,
+   "mission": 0.5258,
    "like": [
-    "Mathematica",
-    "Recidiviz",
+    "Pearson",
+    "McGraw Hill",
+    "Kiddom"
+   ],
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Designer-Quality",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-quality-88337"
+    }
+   ]
+  },
+  {
+   "key": "ptsolutionsphysicaltherapy",
+   "name": "PT Solutions Physical Therapy",
+   "score": 0.567,
+   "role": 0.6122,
+   "mission": 0.5218,
+   "like": [
+    "Northwell Health",
+    "Pearson",
+    "Kiddom"
+   ],
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Designer",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-71112"
+    }
+   ]
+  },
+  {
+   "key": "inotiv",
+   "name": "Inotiv",
+   "score": 0.5576,
+   "role": 0.5862,
+   "mission": 0.529,
+   "like": [
+    "McGraw Hill",
+    "Udacity",
+    "Kiddom"
+   ],
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Technical Writer / Instructional Designer",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/technical-writer-instructional-designer-59478"
+    }
+   ]
+  },
+  {
+   "key": "libertyuniversity",
+   "name": "Liberty University",
+   "score": 0.5519,
+   "role": 0.5935,
+   "mission": 0.5103,
+   "like": [
+    "Education Analytics",
+    "NYU",
     "ICF"
    ],
    "excluded": null,
@@ -101,22 +155,22 @@
    "readable": null,
    "examples": [
     {
-     "title": "Training and Curriculum Specialist",
+     "title": "Business Data Analyst I",
      "location": "Remote",
-     "url": "https://www.edtech.com/jobs/training-and-curriculum-specialist-89112"
+     "url": "https://www.edtech.com/jobs/business-data-analyst-i-19264"
     }
    ]
   },
   {
    "key": "lmi",
    "name": "LMI",
-   "score": 0.137,
-   "role": 0.134,
-   "mission": 0.14,
+   "score": 0.5427,
+   "role": 0.5985,
+   "mission": 0.487,
    "like": [
     "McGraw Hill",
     "Pearson",
-    "ICF"
+    "Kiddom"
    ],
    "excluded": null,
    "why": "top score",
@@ -131,132 +185,46 @@
    ]
   },
   {
-   "key": "theuniversityofarizona",
-   "name": "The University of Arizona",
-   "score": 0.1359,
-   "role": 0.1361,
-   "mission": 0.1357,
+   "key": "ellucian",
+   "name": "Ellucian",
+   "score": 0.5371,
+   "role": 0.6129,
+   "mission": 0.4613,
    "like": [
-    "NYU",
-    "The Education Trust",
-    "Mathematica"
+    "Coursera",
+    "Udacity",
+    "Amplify"
    ],
    "excluded": null,
    "why": "top score",
-   "postings": 1,
+   "postings": 2,
    "readable": null,
    "examples": [
     {
-     "title": "Market Analyst, Enrollment Management",
+     "title": "Solutions Specialist - Student Success & Curriculum",
      "location": "Remote",
-     "url": "https://www.edtech.com/jobs/market-analyst-enrollment-management-19917"
-    }
-   ]
-  },
-  {
-   "key": "centralreach",
-   "name": "CentralReach",
-   "score": 0.1346,
-   "role": 0.1558,
-   "mission": 0.1135,
-   "like": [
-    "Cambium Assessment",
-    "Cognia",
-    "McGraw Hill"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
+     "url": "https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081"
+    },
     {
-     "title": "Instructional Designer I",
+     "title": "FinOps Analyst -Remote - US",
      "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-i-72869"
-    }
-   ]
-  },
-  {
-   "key": "stride",
-   "name": "Stride",
-   "score": 0.1333,
-   "role": 0.1463,
-   "mission": 0.1203,
-   "like": [
-    "Code.org",
-    "CommonLit",
-    "Pearson"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Curriculum Quality Assurance Specialist - Contractor",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-13948"
-    }
-   ]
-  },
-  {
-   "key": "venasolutions",
-   "name": "Vena Solutions",
-   "score": 0.1264,
-   "role": 0.1355,
-   "mission": 0.1173,
-   "like": [
-    "Recidiviz",
-    "ICF",
-    "McGraw Hill"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Designer",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-86897"
-    }
-   ]
-  },
-  {
-   "key": "environmentaldefensefund",
-   "name": "Environmental Defense Fund",
-   "score": 0.1227,
-   "role": 0.0929,
-   "mission": 0.1525,
-   "like": [
-    "Natural Resources Defense Council",
-    "Pacific Northwest National Laboratory"
-   ],
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Director, Data & Integration Services",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38229/"
+     "url": "https://www.edtech.com/jobs/finops-analyst-remote-us-73053"
     }
    ]
   },
   {
    "key": "relativity",
    "name": "Relativity",
-   "score": 0.1228,
-   "role": 0.1551,
-   "mission": 0.0905,
+   "score": 0.5353,
+   "role": 0.6004,
+   "mission": 0.4701,
    "like": [
-    "RAND",
+    "McGraw Hill",
     "Pearson",
-    "ICF"
+    "Kiddom"
    ],
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
+   "why": "top score",
    "postings": 1,
    "readable": null,
    "examples": [
@@ -264,6 +232,52 @@
      "title": "Instructional Design Specialist",
      "location": "Remote",
      "url": "https://www.edtech.com/jobs/instructional-design-specialist-33073"
+    }
+   ]
+  },
+  {
+   "key": "creatoriq",
+   "name": "CreatorIQ",
+   "score": 0.5221,
+   "role": 0.6289,
+   "mission": 0.4152,
+   "like": [
+    "Pearson",
+    "Code.org",
+    "Kiddom"
+   ],
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Designer, Customer Education & Enablement",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-customer-education-enablement-20136"
+    }
+   ]
+  },
+  {
+   "key": "stride",
+   "name": "Stride",
+   "score": 0.4777,
+   "role": 0.5811,
+   "mission": 0.3743,
+   "like": [
+    "Pearson",
+    "Panorama Education",
+    "McGraw Hill"
+   ],
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Curriculum Quality Assurance Specialist - Contractor",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-13948"
     }
    ]
   }
