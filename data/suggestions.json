@@ -1,22 +1,16 @@
 {
- "generated_at": "2026-11-29T16:33:35+00:00",
- "model": "embed",
- "targets": 53,
+ "generated_at": "2026-11-29T19:07:22+00:00",
+ "model": "tfidf",
+ "targets": 59,
  "candidates": 51,
+ "directory_organizations": 462,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.394,
-    "recall_at_10": 0.736,
-    "targets": 53,
-    "pool": 51
-   },
-   {
-    "model": "embed",
-    "mrr": 0.407,
-    "recall_at_10": 0.623,
-    "targets": 53,
+    "mrr": 0.326,
+    "recall_at_10": 0.603,
+    "targets": 58,
     "pool": 51
    }
   ],
@@ -47,108 +41,16 @@
  },
  "suggestions": [
   {
-   "key": "savvaslearningcompany",
-   "name": "Savvas Learning Company",
-   "score": 0.5925,
-   "role": 0.627,
-   "mission": 0.558,
-   "like": [
-    "McGraw Hill",
-    "Cognia",
-    "Pearson"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Curriculum Specialist (K-12 Literacy & Humanities)",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-literacy-humanities-82039"
-    }
-   ]
-  },
-  {
-   "key": "medlineindustrieslp",
-   "name": "Medline Industries, LP",
-   "score": 0.5737,
-   "role": 0.6215,
-   "mission": 0.5258,
-   "like": [
-    "Pearson",
-    "McGraw Hill",
-    "Kiddom"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Designer-Quality",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-quality-88337"
-    }
-   ]
-  },
-  {
-   "key": "ptsolutionsphysicaltherapy",
-   "name": "PT Solutions Physical Therapy",
-   "score": 0.567,
-   "role": 0.6122,
-   "mission": 0.5218,
-   "like": [
-    "Northwell Health",
-    "Pearson",
-    "Kiddom"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Designer",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-71112"
-    }
-   ]
-  },
-  {
-   "key": "inotiv",
-   "name": "Inotiv",
-   "score": 0.5576,
-   "role": 0.5862,
-   "mission": 0.529,
-   "like": [
-    "McGraw Hill",
-    "Udacity",
-    "Kiddom"
-   ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Technical Writer / Instructional Designer",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/technical-writer-instructional-designer-59478"
-    }
-   ]
-  },
-  {
    "key": "libertyuniversity",
    "name": "Liberty University",
-   "score": 0.5519,
-   "role": 0.5935,
-   "mission": 0.5103,
+   "score": 0.1781,
+   "role": 0.1667,
+   "mission": 0.1894,
    "like": [
-    "Education Analytics",
-    "NYU",
-    "ICF"
+    "ICF",
+    "Mathematica"
    ],
+   "directory_only": false,
    "excluded": null,
    "why": "top score",
    "postings": 1,
@@ -162,16 +64,41 @@
    ]
   },
   {
+   "key": "savvaslearningcompany",
+   "name": "Savvas Learning Company",
+   "score": 0.1393,
+   "role": 0.1499,
+   "mission": 0.1286,
+   "like": [
+    "Overdeck Family Foundation",
+    "Pearson",
+    "McGraw Hill"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Curriculum Specialist (K-12 Literacy & Humanities)",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-literacy-humanities-82039"
+    }
+   ]
+  },
+  {
    "key": "lmi",
    "name": "LMI",
-   "score": 0.5427,
-   "role": 0.5985,
-   "mission": 0.487,
+   "score": 0.1376,
+   "role": 0.134,
+   "mission": 0.1413,
    "like": [
     "McGraw Hill",
     "Pearson",
-    "Kiddom"
+    "ICF"
    ],
+   "directory_only": false,
    "excluded": null,
    "why": "top score",
    "postings": 1,
@@ -185,92 +112,115 @@
    ]
   },
   {
-   "key": "ellucian",
-   "name": "Ellucian",
-   "score": 0.5371,
-   "role": 0.6129,
-   "mission": 0.4613,
+   "key": "theuniversityofarizona",
+   "name": "The University of Arizona",
+   "score": 0.1365,
+   "role": 0.1361,
+   "mission": 0.1369,
    "like": [
-    "Coursera",
-    "Udacity",
-    "Amplify"
+    "NYU",
+    "Mathematica",
+    "ICF"
    ],
-   "excluded": null,
-   "why": "top score",
-   "postings": 2,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Solutions Specialist - Student Success & Curriculum",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081"
-    },
-    {
-     "title": "FinOps Analyst -Remote - US",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/finops-analyst-remote-us-73053"
-    }
-   ]
-  },
-  {
-   "key": "relativity",
-   "name": "Relativity",
-   "score": 0.5353,
-   "role": 0.6004,
-   "mission": 0.4701,
-   "like": [
-    "McGraw Hill",
-    "Pearson",
-    "Kiddom"
-   ],
+   "directory_only": false,
    "excluded": null,
    "why": "top score",
    "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Instructional Design Specialist",
+     "title": "Market Analyst, Enrollment Management",
      "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-design-specialist-33073"
+     "url": "https://www.edtech.com/jobs/market-analyst-enrollment-management-19917"
     }
    ]
   },
   {
-   "key": "creatoriq",
-   "name": "CreatorIQ",
-   "score": 0.5221,
-   "role": 0.6289,
-   "mission": 0.4152,
+   "key": "publicconsultinggroup",
+   "name": "Public Consulting Group",
+   "score": 0.1314,
+   "role": 0.1557,
+   "mission": 0.1071,
    "like": [
-    "Pearson",
-    "Code.org",
-    "Kiddom"
+    "Mathematica",
+    "Recidiviz",
+    "ICF"
    ],
+   "directory_only": false,
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
+   "why": "top score",
    "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Instructional Designer, Customer Education & Enablement",
+     "title": "Training and Curriculum Specialist",
      "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-customer-education-enablement-20136"
+     "url": "https://www.edtech.com/jobs/training-and-curriculum-specialist-89112"
+    }
+   ]
+  },
+  {
+   "key": "venasolutions",
+   "name": "Vena Solutions",
+   "score": 0.1303,
+   "role": 0.1355,
+   "mission": 0.1252,
+   "like": [
+    "Recidiviz",
+    "ICF",
+    "McGraw Hill"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Designer",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-86897"
+    }
+   ]
+  },
+  {
+   "key": "centralreach",
+   "name": "CentralReach",
+   "score": 0.1301,
+   "role": 0.1558,
+   "mission": 0.1045,
+   "like": [
+    "Cambium Assessment",
+    "Cognia",
+    "McGraw Hill"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Designer I",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-i-72869"
     }
    ]
   },
   {
    "key": "stride",
    "name": "Stride",
-   "score": 0.4777,
-   "role": 0.5811,
-   "mission": 0.3743,
+   "score": 0.1291,
+   "role": 0.1463,
+   "mission": 0.112,
    "like": [
-    "Pearson",
+    "Code.org",
     "Panorama Education",
-    "McGraw Hill"
+    "Pearson"
    ],
+   "directory_only": false,
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
+   "why": "top score",
    "postings": 1,
    "readable": null,
    "examples": [
@@ -280,6 +230,140 @@
      "url": "https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-13948"
     }
    ]
+  },
+  {
+   "key": "environmentaldefensefund",
+   "name": "Environmental Defense Fund",
+   "score": 0.1152,
+   "role": 0.0929,
+   "mission": 0.1375,
+   "like": [
+    "Natural Resources Defense Council",
+    "Pacific Northwest National Laboratory"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Director, Data & Integration Services",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38229/"
+    }
+   ]
+  },
+  {
+   "key": "unitypointhealth",
+   "name": "UnityPoint Health",
+   "score": 0.124,
+   "role": 0.1163,
+   "mission": 0.1317,
+   "like": [
+    "Northwell Health",
+    "ICF",
+    "Pearson"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Epic Instructional Design Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/epic-instructional-design-analyst-12119"
+    }
+   ]
+  }
+ ],
+ "directory_suggestions": [
+  {
+   "key": "prometheus",
+   "name": "Prometheus",
+   "score": 0.1757,
+   "role": null,
+   "mission": 0.1757,
+   "like": [
+    "U.S. Digital Response",
+    "DataKind"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.joinprometheus.org/",
+   "place": "New York",
+   "about": "Prometheus provides technology and data services to nonprofit organizations by connecting them with student and professional volunteers. Our network of pro bono technologists from universities, boot camps, and corporations and staff of experienced technology professionals collaborate to deliver expe"
+  },
+  {
+   "key": "ainowinstitute",
+   "name": "AI Now Institute",
+   "score": 0.1529,
+   "role": null,
+   "mission": 0.1529,
+   "like": [
+    "Data & Society",
+    "Code.org"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://ainowinstitute.org/",
+   "place": "New York",
+   "about": "The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence. The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of"
+  },
+  {
+   "key": "wetheaction",
+   "name": "We the Action",
+   "score": 0.1409,
+   "role": null,
+   "mission": 0.1409,
+   "like": [
+    "DataKind",
+    "U.S. Digital Response"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://wetheaction.org/",
+   "place": "USA",
+   "about": "We The Action connects volunteer lawyers with nonprofit organizations. We The Action connects volunteer lawyers with nonprofit organizations. Help out Pro bono and volunteer"
+  },
+  {
+   "key": "newyorkcitycivicengagementcommissioncec",
+   "name": "New York City Civic Engagement Commission (CEC)",
+   "score": 0.136,
+   "role": null,
+   "mission": 0.136,
+   "like": [
+    "Protect Democracy",
+    "The Education Trust"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www1.nyc.gov/site/civicengagement/index.page",
+   "place": "New York",
+   "about": "The Civic Engagement Commission will enhance civic participation, promote civic trust, and strengthen democracy in New York City. The Civic Engagement Commission was established by the voters of New York city as part of an amendment to the City Charter adopted in 2018. The Civic Engagement Commissio"
+  },
+  {
+   "key": "techforpalestine",
+   "name": "Tech For Palestine",
+   "score": 0.1339,
+   "role": null,
+   "mission": 0.1339,
+   "like": [
+    "DataKind",
+    "U.S. Digital Response"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://techforpalestine.org/",
+   "place": "USA",
+   "about": "Harnessing Technology for a Free Palestine Tech for Palestine is a 501(c)(3) nonprofit operating a free incubator for pro-Palestine initiatives. We connect project leaders with:\n\n- One-on-one mentorship from experienced startup founders\n- A network of technically skilled volunteers via our Discord\n-"
   }
  ],
  "set_aside": 0,
