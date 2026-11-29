@@ -75,3 +75,23 @@ def update(profiles, jobs, orgs, today=None):
             del profiles[k]
     return profiles
 
+
+
+def with_directory(profiles, directory, orgs):
+    """A copy of the profiles with Civic Tech Field Guide organizations folded in, for ranking only (never saved).
+
+    A directory entry that matches a target or a job-board candidate adds its "about" text and website to that
+    profile; any other entry becomes a candidate with no postings."""
+    targets = list(feed.target_orgs(orgs))
+    merged = {k: {**p, "postings": dict(p["postings"])} for k, p in profiles.items()}
+    for name, entry in directory.items():
+        listed = feed.listed_org(name, targets)
+        k = feed.key(listed["name"] if listed else name)
+        if k not in merged:
+            merged[k] = {"name": listed["name"] if listed else name, "kind": "target" if listed else "candidate",
+                         "postings": {}}
+            if listed:
+                merged[k]["category"] = listed.get("category")
+        merged[k].update(about=entry["about"], website=entry["website"], place=entry.get("place"),
+                         directory=True)
+    return merged
