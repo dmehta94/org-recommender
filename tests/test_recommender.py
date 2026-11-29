@@ -121,7 +121,8 @@ def test_ctfg_keeps_active_us_organizations_dev_could_work_for():
             _ctfg_row("A Tool", types=("Tool or platform",)),
             _ctfg_row("Startup", org=("For-profit business / social enterprise / B Corp",)),
             _ctfg_row("Dormant", status="inactive"),
-            _ctfg_row("No Site", url=None)]
+            _ctfg_row("No Site", url=None),
+            _ctfg_row("New York City Civic Engagement Commission", org=("Government / public sector",))]
     found = ctfg.employers(rows)
     assert list(found) == ["Keep Me"]
     assert found["Keep Me"]["place"] == "New York" and "Civic data" in found["Keep Me"]["about"]
@@ -148,3 +149,10 @@ def test_directory_entries_join_targets_or_become_candidates_without_postings():
     assert [x["name"] for x in picks][0] == "Data Justice Lab"
     assert "Sneaker Club" not in [x["name"] for x in picks]           # Chicago: not somewhere Dev can work
     assert "Data Justice Lab" not in [x["name"] for x in run.pick(rows, merged)]  # kept out of the job-board list
+
+
+def test_ctfg_about_drops_repeated_descriptions():
+    from recommender import ctfg
+    row = _ctfg_row("Repeats", desc="Connects volunteers with nonprofits.")
+    row["raw_data"]["Longer description"] = "Connects volunteers with nonprofits. Since 2017."
+    assert ctfg.about(row) == "Connects volunteers with nonprofits. Since 2017. Civic data"

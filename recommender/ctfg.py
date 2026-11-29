@@ -9,6 +9,7 @@ Those organizations have no postings, so they are ranked on the mission view alo
 the job-board candidates (run.py), each with its website.
 """
 import json
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -52,14 +53,25 @@ def is_employer(row):
             and (row.get("status") or "").lower() == "active"
             and "Organization" in (row.get("projectTypes") or [])
             and bool(types & ORG_TYPES)
-            and bool(row.get("url")))
+            and bool(row.get("url"))
+            and not ("Government / public sector" in types and _NY_AGENCY.search(row.get("title") or "")))
 
 
 def about(row):
+    """The entry's descriptions and categories, each distinct passage once (descriptions are often repeated)."""
     raw = row.get("raw_data") or {}
     parts = [row.get("description") or raw.get("1-liner") or "", raw.get("Longer description") or "",
              row.get("introduction") or "", " ".join(row.get("categories") or [])]
-    return " ".join(p.strip() for p in parts if p and p.strip())[:ABOUT_CHARS]
+    kept = []
+    for p in (p.strip() for p in parts if p):
+        if not p or any(p in k for k in kept):
+            continue
+        kept = [k for k in kept if k not in p] + [p]  # a longer passage replaces one it contains
+    return " ".join(kept)[:ABOUT_CHARS]
+
+
+# New York City and State agencies are already collected through NYC Jobs and StateJobsNY.
+_NY_AGENCY = re.compile(r"\b(new york city|nyc|new york state|nys)\b", re.I)
 
 
 def employers(rows):
