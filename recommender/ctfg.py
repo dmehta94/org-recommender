@@ -25,6 +25,7 @@ ORG_TYPES = {"Non-profit / charity / foundation", "Government / public sector", 
              "Think tanks", "Advocacy organization"}
 US = "United States"
 ABOUT_CHARS = 1500
+FILTER_VERSION = 2       # bump when is_employer or about changes, so the cache is rebuilt
 
 
 def fetch_all():
@@ -91,7 +92,8 @@ def load(refresh=None, path=None):
     A failed fetch keeps the old copy."""
     path = Path(path or DATA / "ctfg_directory.json")
     cached = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
-    fresh = cached and datetime.fromisoformat(cached["fetched_at"]) > datetime.now(timezone.utc) - timedelta(days=REFRESH_DAYS)
+    fresh = (cached and cached.get("filter_version") == FILTER_VERSION
+             and datetime.fromisoformat(cached["fetched_at"]) > datetime.now(timezone.utc) - timedelta(days=REFRESH_DAYS))
     if cached and fresh and not refresh:
         return cached["employers"]
     try:
@@ -101,6 +103,7 @@ def load(refresh=None, path=None):
         return cached["employers"] if cached else {}
     found = employers(rows)
     path.write_text(json.dumps({"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                "filter_version": FILTER_VERSION,
                                 "source": "Civic Tech Field Guide (civictech.guide), CC BY 4.0",
                                 "projects_read": len(rows), "employers": found}, indent=1, ensure_ascii=False) + "\n",
                     encoding="utf-8")
