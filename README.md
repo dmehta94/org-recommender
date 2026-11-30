@@ -5,12 +5,14 @@ Suggests employers that resemble the organizations already in [jobs-feed](https:
 ## What it does
 
 1. **Collects candidate employers.** These come from jobs-feed postings whose employer isn't in `orgs.csv` (Edtech.com, City & State, NYN Jobs and the other boards), plus a dozen searches of Tech Jobs for Good. Agency feeds (NYC Jobs, StateJobsNY, USAJOBS) are left out because the collector already reads them.
+   City & State and NYN Jobs rarely add candidates. Their RSS feeds list only the newest dozen or so postings, and jobs-feed keeps only those with data or research titles in places Dev can work, so most days none get through (since October, only the NYC Independent Budget Office has). That's expected, not a bug.
+   Tech Jobs for Good's search cards carry only a short snippet, so each card's posting page is read for its full description, capped like every other source. Descriptions are cached by URL in `data/tjfg_details.json`, so a daily run reads only new cards (at most 150, a second apart). A card whose page can't be read keeps its card text and is tried again the next day.
    It also reads the [Civic Tech Field Guide](https://civictech.guide) directory, through its public API (no key; data under CC BY 4.0), once a week. It keeps active US organizations (nonprofits, government, research groups, think tanks, advocacy groups) and caches them in `data/ctfg_directory.json`. A directory entry that matches a target or a job-board candidate adds its description to that employer's mission view. Any other entry becomes a candidate with no postings: it's ranked on the mission view alone and reported in its own list, with its website.
 2. **Keeps a running profile** of each employer's postings in `data/profiles.json` for 180 days, so a target organization with nothing open today still has text to compare against.
 3. **Represents each employer two ways.** Each view is the mean of its postings' TF-IDF vectors, or sentence-embedding vectors on Sundays.
-   - **Role view:** the full postings, which mostly describe the work.
+   - **Role view:** the full postings whose titles look like Dev's work. That's jobs-feed's own title rule (data, research, analyst, evaluation, policy and similar, minus senior, sales, clinical and software-engineering titles), without its curriculum and instructional-design titles, plus GIS and spatial work. Targets and candidates are filtered the same way. An employer with no such postings has no role view and is scored on the mission view alone.
    - **Mission view:** the opening of each posting plus impact-area tags, which mostly describe the employer.
-4. **Scores each candidate.** A view's score is the mean cosine similarity to the candidate's 3 nearest targets, minus half its similarity to the nearest employer Dev turned down. The final score mixes the two views.
+4. **Scores each candidate.** A view's score is the mean cosine similarity to the candidate's 3 nearest targets, minus half its similarity to the nearest employer Dev turned down for its work. The final score mixes the two views.
 5. **Applies the hard lines:**
    - policing, corrections, intelligence and military employers
    - defense contractors
@@ -27,8 +29,9 @@ Suggests employers that resemble the organizations already in [jobs-feed](https:
 
 ## Labels
 
-`labels.csv` holds one row per decision: `employer,label,date,note`, where label is `yes` or `no`.
-- **No:** the employer leaves the suggestions and pushes similar ones down.
+`labels.csv` holds one row per decision: `employer,label,date,note,reason`, where label is `yes` or `no`. A no's reason is `work` (not his kind of work or employer) or `hard_line` (ideology, national security, finance, charter schools, policing, or another hard line). A yes leaves reason blank.
+- **Work no:** the employer leaves the suggestions and pushes similar ones down.
+- **Hard-line no:** the employer leaves the suggestions but doesn't push similar ones down, since the reason is the employer, not its work. Hard-line no's are also left out when the labels choose the role/mission weight.
 - **Yes:** the employer counts as a target until it's added to jobs-feed's `orgs.csv`.
 
 ## Unanswered suggestions
