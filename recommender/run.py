@@ -22,12 +22,14 @@ SNOOZE_WEEKS = 8         # ...sets the employer aside for this many weeks (not c
 
 
 def load_labels(path=ROOT / "labels.csv"):
-    """{employer key: {"name", "label": "yes"|"no", "date", "note"}} from Dev's decisions."""
+    """{employer key: {"name", "label": "yes"|"no", "date", "note", "reason"}} from Dev's decisions. reason is "work"
+    or "hard_line" on a no; a no without one counts as "work"."""
     if not Path(path).exists():
         return {}
     with open(path, newline="", encoding="utf-8") as f:
         return {feed.key(r["employer"]): {"name": r["employer"], "label": r["label"].strip().lower(),
-                                          "date": r.get("date"), "note": r.get("note")}
+                                          "date": r.get("date"), "note": r.get("note"),
+                                          "reason": (r.get("reason") or "").strip().lower() or None}
                 for r in csv.DictReader(f) if r.get("employer")}
 
 
@@ -96,12 +98,21 @@ def pick(rows, profiles):
     ok = [r for r in rows if not r["excluded"] and not r["directory_only"] and workable_from_here(profiles[r["key"]])]
     chosen = [describe(r, profiles[r["key"]], "top score") for r in ok[:TOP]]
     rest = ok[TOP:TOP + EXPLORE_FROM]
+    rest = [r for r in rest if r["role"] is not None]  # disagreement needs both views
     if rest:
-        by_role = {r["key"]: i for i, r in enumerate(sorted(ok, key=lambda r: -r["role"]))}
-        by_mission = {r["key"]: i for i, r in enumerate(sorted(ok, key=lambda r: -r["mission"]))}
+        both = [r for r in ok if r["role"] is not None]
+        by_role = {r["key"]: i for i, r in enumerate(sorted(both, key=lambda r: -r["role"]))}
+        by_mission = {r["key"]: i for i, r in enumerate(sorted(both, key=lambda r: -r["mission"]))}
         rest.sort(key=lambda r: -abs(by_role[r["key"]] - by_mission[r["key"]]))
         chosen += [describe(r, profiles[r["key"]], "views disagree: a label here teaches the weight")
                    for r in rest[:EXPLORE]]
+    # Employers scored on mission alone can't disagree with themselves; fill any explore slot left by score.
+    picked = {c["key"] for c in chosen}
+    for r in ok[TOP:]:
+        if len(chosen) >= TOP + EXPLORE:
+            break
+        if r["key"] not in picked:
+            chosen.append(describe(r, profiles[r["key"]], "top score"))
     return chosen
 
 
@@ -139,8 +150,10 @@ def main():
     jobs = feed.load_jobs()
     if os.environ.get("OFFLINE") != "1":
         try:
-            board = tjfg.fetch()
-            print(f"Tech Jobs for Good: {len(board)} postings")
+            details = tjfg.load_cache()
+            board = tjfg.fetch(cache=details, today=date.today().isoformat())
+            tjfg.save_cache(details, date.today().isoformat())
+            print(f"Tech Jobs for Good: {len(board)} postings, {sum(j['url'] in details for j in board)} with full text")
             jobs += board
         except Exception as exc:  # one board failing shouldn't stop the run
             print(f"Tech Jobs for Good failed: {exc}")

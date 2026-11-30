@@ -10,9 +10,10 @@ if str(FEED) not in sys.path:
     sys.path.insert(0, str(FEED))
 
 from collector import screen as feed_screen  # noqa: E402  (the collector's own hard filters)
+from collector.fit import CURRICULUM  # noqa: E402,F401  (the collector's own title rules)
 from collector.collect import _listed_org as listed_org, _norm_key  # noqa: E402,F401
 from collector.sources import detect_in_html  # noqa: E402
-from collector.text import location_is_ok  # noqa: E402,F401
+from collector.text import location_is_ok, title_is_relevant  # noqa: E402,F401
 
 # orgs.csv rows that are boards listing many employers, not employers Dev chose.
 BOARD_PLATFORMS = {"statejobsny", "cuny_rss", "jobboard_rss", "nys_ag"}

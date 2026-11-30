@@ -89,7 +89,7 @@ def test_labels_and_location_filter(tmp_path):
     f = tmp_path / "labels.csv"
     f.write_text("employer,label,date,note\nPew Research Center,No,2026-03-21,cut\n")
     assert run.load_labels(f) == {"pewresearchcenter": {"name": "Pew Research Center", "label": "no",
-                                                        "date": "2026-03-21", "note": "cut"}}
+                                                        "date": "2026-03-21", "note": "cut", "reason": None}}
     far = {"postings": {"u": {"location": "St. Louis, MO"}}}
     near = {"postings": {"u": {"location": "St. Louis, MO"}, "v": {"location": "Remote (US)"}}}
     assert not run.workable_from_here(far) and run.workable_from_here(near)
@@ -156,3 +156,105 @@ def test_ctfg_about_drops_repeated_descriptions():
     row = _ctfg_row("Repeats", desc="Connects volunteers with nonprofits.")
     row["raw_data"]["Longer description"] = "Connects volunteers with nonprofits. Since 2017."
     assert ctfg.about(row) == "Connects volunteers with nonprofits. Since 2017. Civic data"
+
+
+# ---------- Tech Jobs for Good posting pages ----------
+
+def test_tjfg_posting_page_gives_the_full_description():
+    text = tjfg.parse_detail((FIXTURES / "tjfg_posting.html").read_text())
+    assert text.startswith("About Zipline") and "AI tooling engineer on the Autonomy team" in text
+    assert "Related Jobs" not in text and "Report an Issue" not in text   # only the description block
+    assert len(text) <= corpus.TEXT_CHARS
+    assert tjfg.parse_detail("<html><body>This job is closed.</body></html>") is None
+
+
+def _card(url="https://techjobsforgood.com/jobs/1/"):
+    return {"org": "Pure Earth", "title": "Data Scientist", "location": "Remote", "salary_text": "$90K",
+            "impact_areas": ["Health"], "description": "Health. A short card snippet.", "url": url}
+
+
+def test_tjfg_details_fall_back_to_the_card_and_cache_by_url():
+    from collector.http import FetchError
+
+    def broken(url):
+        raise FetchError("404 Not Found")
+    cache = {}
+    [job] = tjfg.add_details([_card()], cache, "2026-11-30", get=broken, pause=0)
+    assert job["description"] == "Health. A short card snippet." and cache == {}   # kept, retried next run
+
+    [job] = tjfg.add_details([_card()], cache, "2026-11-30", get=lambda u: "<p>no description block</p>", pause=0)
+    assert job["description"] == "Health. A short card snippet." and cache == {}
+
+    page = '<div itemprop="description" class="f5"><div><p>Full posting about pollution data.</p></div></div>'
+    calls = []
+    [job] = tjfg.add_details([_card()], cache, "2026-11-30", get=lambda u: calls.append(u) or page, pause=0)
+    assert job["description"] == "Health. Full posting about pollution data."
+    assert (job["salary_text"], job["location"], job["impact_areas"]) == ("$90K", "Remote", ["Health"])
+    [job] = tjfg.add_details([_card()], cache, "2026-12-01", get=lambda u: calls.append(u) or page, pause=0)
+    assert len(calls) == 1 and cache[job["url"]]["last_seen"] == "2026-12-01"      # second run reads the cache
+
+
+def test_tjfg_detail_reads_are_capped_per_run(tmp_path):
+    cards = [_card(f"https://techjobsforgood.com/jobs/{i}/") for i in range(5)]
+    page = '<div itemprop="description"><p>Full text.</p></div>'
+    cache = {}
+    tjfg.add_details(cards, cache, "2026-11-30", get=lambda u: page, pause=0, max_new=2)
+    assert len(cache) == 2
+    cache["https://old/"] = {"text": "x", "last_seen": "2026-01-01"}
+    f = tmp_path / "details.json"
+    tjfg.save_cache(cache, "2026-11-30", f)
+    assert "https://old/" not in tjfg.load_cache(f) and len(tjfg.load_cache(f)) == 2
+
+
+# ---------- role view from relevant postings ----------
+
+def test_role_view_keeps_only_titles_that_look_like_the_work():
+    for t in ("Data Analyst", "Senior Policy Analyst", "GIS Specialist", "Housing Budget and Policy Analyst",
+              "Research Associate", "Monitoring, Evaluation, and Learning (MEL) Manager"):
+        assert rank.relevant_title(t), t
+    for t in ("Instructional Designer", "Curriculum Analyst", "Curriculum Specialist, K-12 Math",
+              "Data Center Mechanical Engineer", "Senior Software Engineer", "Account Executive", None):
+        assert not rank.relevant_title(t), t
+
+
+def test_employer_with_no_relevant_postings_is_scored_on_mission_alone():
+    p = _profiles()
+    for n in range(2):
+        p.setdefault("lessonco", {"name": "Lesson Co", "kind": "candidate", "postings": {}})["postings"][f"u{n}"] = {
+            "title": "Instructional Designer", "text": "criminal justice data sentencing policy reform lessons"}
+    space = rank.Space(p, rank.Tfidf)
+    assert not space.has("role", "lessonco") and space.has("mission", "lessonco")
+    assert space.has("role", "recidiviz")
+    row = next(r for r in rank.rank(p, space, {}, 0.5) if r["name"] == "Lesson Co")
+    assert row["role"] is None and row["score"] == row["mission"]
+
+
+def test_pick_fills_explore_slots_when_candidates_lack_a_role_view():
+    rows = [{"key": f"k{i}", "name": f"Org {i}", "score": 1 - i / 100, "role": None, "mission": 1 - i / 100,
+             "like": [], "directory_only": False, "excluded": None} for i in range(12)]
+    profiles = {r["key"]: {"name": r["name"], "postings": {"u": {"title": "t", "location": "Remote"}}} for r in rows}
+    picks = run.pick(rows, profiles)
+    assert len(picks) == run.TOP + run.EXPLORE and all(p["why"] == "top score" for p in picks)
+
+
+# ---------- hard-line no's ----------
+
+def test_hard_line_no_stays_out_but_does_not_push_lookalikes_down(tmp_path):
+    f = tmp_path / "labels.csv"
+    f.write_text("employer,label,date,note,reason\nVera,no,2026-11-30,ideology,hard_line\n"
+                 "Mathematica,no,2026-11-30,not my work,work\nPure Earth,yes,2026-11-30,,\n")
+    labels = run.load_labels(f)
+    assert labels["vera"]["reason"] == "hard_line" and labels["pureearth"]["reason"] is None
+    p = _profiles()
+    for k in ("vera", "mathematica"):
+        p[k]["kind"] = "candidate"
+    space = rank.Space(p, rank.Tfidf)
+    targets, negatives, pool = rank.split(p, labels, space)
+    assert negatives == ["mathematica"]                      # only the work no feeds the penalty
+    assert "vera" not in pool and "mathematica" not in pool  # both stay out of the suggestions
+    as_hard_line = next(r for r in rank.rank(p, space, labels, 0.5) if r["name"] == "Measures")
+    unlabeled_vera = {k: v for k, v in labels.items() if k != "vera"}
+    without = next(r for r in rank.rank(p, space, unlabeled_vera, 0.5) if r["name"] == "Measures")
+    as_work = {**labels, "vera": {**labels["vera"], "reason": "work"}}
+    pushed = next(r for r in rank.rank(p, space, as_work, 0.5) if r["name"] == "Measures")
+    assert as_hard_line["score"] == without["score"] > pushed["score"]

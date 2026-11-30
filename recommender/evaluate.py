@@ -42,7 +42,8 @@ def auc(pos, neg):
 def label_auc(profiles, space, labels, w_role):
     """AUC of the mixed score on Dev's yes/no labels, scoring each labeled employer against the orgs.csv targets."""
     targets = [k for k in space.keys if profiles[k].get("kind") == "target"]
-    labeled = [(k, v["label"]) for k, v in labels.items() if k in space.index and k not in targets]
+    labeled = [(k, v["label"]) for k, v in labels.items() if k in space.index and k not in targets
+               and v.get("reason") != "hard_line"]  # a hard-line no says nothing about resemblance
     if len(labeled) < MIN_LABELS:
         return None
     s = {k: space.score(k, targets, [], w_role)[0] for k, _ in labeled}

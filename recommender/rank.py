@@ -1,10 +1,14 @@
 """Scoring candidate employers by how much they resemble the target organizations.
 
 Two views of each employer, both built from its postings:
-  - role:    the full postings, which mostly describe the work (titles weighted double);
+  - role:    the full postings whose titles look like Dev's work (data, research, analyst, evaluation, policy,
+             GIS...), which mostly describe the work (titles weighted double). An employer with no such postings
+             has no role vector and is scored on the mission view alone;
   - mission: the first LEAD_CHARS of each posting plus any impact-area tags, which mostly describe the employer.
 Each employer is the mean of its postings' unit vectors in a view. A candidate's view score is the mean cosine
-similarity to its K nearest targets, minus PENALTY times its similarity to the nearest employer Dev turned down.
+similarity to its K nearest targets, minus PENALTY times its similarity to the nearest employer Dev turned down for
+its work (a "work" no). Employers turned down on a hard line stay out of the suggestions but don't push down
+employers that resemble them.
 The final score mixes the two views with weight W_ROLE (role) and 1 - W_ROLE (mission); evaluate.py sets W_ROLE
 from Dev's labels once there are enough of them.
 """
@@ -18,6 +22,11 @@ from . import feed
 K = 3
 PENALTY = 0.5
 LEAD_CHARS = 600
+# Titles that read as Dev's work, for the role view: the collector's own keep rule (data, research, analyst,
+# evaluation, policy...; senior, sales, clinical and software-engineering titles left out), minus its curriculum and
+# instructional-design titles, plus GIS and spatial work. "Data center" facilities roles aren't data work.
+ROLE_EXTRA = re.compile(r"\b(gis|geospatial|spatial)\b", re.I)
+ROLE_DROP = re.compile(r"\bdata cent(?:er|re)s?\b", re.I)
 VIEWS = ("role", "mission")
 EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 
@@ -42,12 +51,20 @@ def excluded(name):
     return None
 
 
+def relevant_title(title):
+    """Whether a posting's title looks like Dev's kind of work (curriculum and instructional design don't count)."""
+    title = title or ""
+    return bool((feed.title_is_relevant(title) or ROLE_EXTRA.search(title))
+                and not feed.CURRICULUM.search(title) and not ROLE_DROP.search(title))
+
+
 def documents(prof, view):
-    """One text per posting. The mission view also takes the employer's own "about" text (from the Civic Tech
-    Field Guide directory) when there is one, so directory organizations with no postings can still be compared."""
+    """One text per posting. The role view keeps only postings with relevant titles. The mission view takes every
+    posting, plus the employer's own "about" text (from the Civic Tech Field Guide directory) when there is one, so
+    directory organizations with no postings can still be compared."""
     posts = prof["postings"].values()
     if view == "role":
-        return [f"{p['title']}. {p['title']}. {p.get('text', '')}" for p in posts]
+        return [f"{p['title']}. {p['title']}. {p.get('text', '')}" for p in posts if relevant_title(p.get("title"))]
     docs = [" ".join(p.get("impact_areas") or []) + " " + (p.get("text") or "")[:LEAD_CHARS] for p in posts]
     return docs + ([prof["about"]] if prof.get("about") else [])
 
@@ -145,8 +162,9 @@ class Space:
 def split(profiles, labels, space):
     yes = {k for k, v in labels.items() if v["label"] == "yes"}
     no = {k for k, v in labels.items() if v["label"] == "no"}
+    work_no = {k for k in no if labels[k].get("reason") != "hard_line"}
     targets = [k for k in space.keys if profiles[k].get("kind") == "target" or k in yes]
-    negatives = [k for k in space.keys if k in no]
+    negatives = [k for k in space.keys if k in work_no]  # only "work" no's push lookalikes down
     pool = [k for k in space.keys if profiles[k].get("kind") == "candidate" and k not in yes and k not in no]
     return targets, negatives, pool
 
