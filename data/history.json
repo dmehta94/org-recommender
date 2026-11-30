@@ -2,17 +2,33 @@
  "ainowinstitute": [
   "2026-W48"
  ],
+ "centerfornewstechnologyinnovation": [
+  "2026-W49"
+ ],
  "centralreach": [
   "2026-W48"
  ],
  "creatoriq": [
   "2026-W48"
  ],
+ "dosomethingorg": [
+  "2026-W49"
+ ],
  "ellucian": [
-  "2026-W48"
+  "2026-W48",
+  "2026-W49"
+ ],
+ "emeritus": [
+  "2026-W49"
  ],
  "environmentaldefensefund": [
   "2026-W48"
+ ],
+ "equalpublicbenefitcorp": [
+  "2026-W49"
+ ],
+ "flatironhealth": [
+  "2026-W49"
  ],
  "inotiv": [
   "2026-W48"
@@ -29,11 +45,23 @@
  "medlineindustrieslp": [
   "2026-W48"
  ],
+ "nationalassociationofmedicaiddirectors": [
+  "2026-W49"
+ ],
  "newyorkcitycivicengagementcommissioncec": [
   "2026-W48"
  ],
+ "newyorkcityindependentbudgetoffice": [
+  "2026-W49"
+ ],
+ "newyorklawyersforthepublicinterest": [
+  "2026-W49"
+ ],
  "nyupublicsafetylab": [
   "2026-W48"
+ ],
+ "probononet": [
+  "2026-W49"
  ],
  "prometheus": [
   "2026-W48"
@@ -44,6 +72,9 @@
  "publicconsultinggroup": [
   "2026-W48"
  ],
+ "pureearth": [
+  "2026-W49"
+ ],
  "relativity": [
   "2026-W48"
  ],
@@ -53,8 +84,12 @@
  "stride": [
   "2026-W48"
  ],
+ "syracuseuniversity": [
+  "2026-W49"
+ ],
  "techforpalestine": [
-  "2026-W48"
+  "2026-W48",
+  "2026-W49"
  ],
  "theuniversityofarizona": [
   "2026-W48"
@@ -62,10 +97,16 @@
  "unitypointhealth": [
   "2026-W48"
  ],
+ "universityofpittsburgh": [
+  "2026-W49"
+ ],
  "venasolutions": [
   "2026-W48"
  ],
  "wetheaction": [
   "2026-W48"
+ ],
+ "zocdoc": [
+  "2026-W49"
  ]
 }

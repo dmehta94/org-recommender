@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-29T19:11:02+00:00",
+ "generated_at": "2026-11-30T19:46:16+00:00",
  "model": "tfidf",
- "targets": 59,
- "candidates": 51,
+ "targets": 70,
+ "candidates": 46,
  "directory_organizations": 455,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.328,
-    "recall_at_10": 0.621,
-    "targets": 58,
-    "pool": 51
+    "mrr": 0.4,
+    "recall_at_10": 0.71,
+    "targets": 69,
+    "pool": 42
    }
   ],
   "labels": [
@@ -41,134 +41,125 @@
  },
  "suggestions": [
   {
-   "key": "libertyuniversity",
-   "name": "Liberty University",
-   "score": 0.178,
-   "role": 0.1667,
-   "mission": 0.1893,
+   "key": "nationalassociationofmedicaiddirectors",
+   "name": "National Association of Medicaid Directors",
+   "score": 0.1373,
+   "role": 0.1482,
+   "mission": 0.1264,
    "like": [
-    "ICF",
+    "Abt Global",
+    "Mathematica",
+    "Brown University"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Senior Policy Analyst – State Programming (Term Limited)",
+     "location": "Washington, DC",
+     "url": "https://techjobsforgood.com/jobs/37775/"
+    }
+   ]
+  },
+  {
+   "key": "equalpublicbenefitcorp",
+   "name": "eQual Public Benefit Corp.",
+   "score": 0.1246,
+   "role": 0.1474,
+   "mission": 0.1017,
+   "like": [
+    "Prometheus",
+    "Skylight",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Full Stack Software & Data Engineer",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/37413/"
+    }
+   ]
+  },
+  {
+   "key": "newyorkcityindependentbudgetoffice",
+   "name": "New York City Independent Budget Office",
+   "score": 0.1158,
+   "role": 0.1202,
+   "mission": 0.1114,
+   "like": [
+    "The Education Trust",
+    "Recidiviz",
     "Mathematica"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "top score",
-   "postings": 1,
+   "postings": 2,
    "readable": null,
    "examples": [
     {
-     "title": "Business Data Analyst I",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/business-data-analyst-i-19264"
+     "title": "Housing Budget and Policy Analyst",
+     "location": "New York City",
+     "url": "https://jobs.cityandstateny.com/jobs/650858364-housing-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
+    },
+    {
+     "title": "Public Safety Budget and Policy Analyst",
+     "location": "New York City",
+     "url": "https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
     }
    ]
   },
   {
-   "key": "savvaslearningcompany",
-   "name": "Savvas Learning Company",
-   "score": 0.1393,
-   "role": 0.1499,
-   "mission": 0.1287,
-   "like": [
-    "Overdeck Family Foundation",
-    "Pearson",
-    "McGraw Hill"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Curriculum Specialist (K-12 Literacy & Humanities)",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/curriculum-specialist-k-12-literacy-humanities-82039"
-    }
-   ]
-  },
-  {
-   "key": "lmi",
-   "name": "LMI",
-   "score": 0.1377,
-   "role": 0.134,
-   "mission": 0.1414,
-   "like": [
-    "McGraw Hill",
-    "Pearson",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Atlassian Instructional Designer Level III",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/atlassian-instructional-designer-level-iii-80668"
-    }
-   ]
-  },
-  {
-   "key": "theuniversityofarizona",
-   "name": "The University of Arizona",
-   "score": 0.1364,
-   "role": 0.1361,
-   "mission": 0.1367,
-   "like": [
-    "NYU",
-    "Mathematica",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Market Analyst, Enrollment Management",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/market-analyst-enrollment-management-19917"
-    }
-   ]
-  },
-  {
-   "key": "publicconsultinggroup",
-   "name": "Public Consulting Group",
-   "score": 0.1314,
-   "role": 0.1557,
-   "mission": 0.107,
+   "key": "flatironhealth",
+   "name": "Flatiron Health",
+   "score": 0.108,
+   "role": 0.157,
+   "mission": 0.0591,
    "like": [
     "Mathematica",
-    "Recidiviz",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Training and Curriculum Specialist",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/training-and-curriculum-specialist-89112"
-    }
-   ]
-  },
-  {
-   "key": "venasolutions",
-   "name": "Vena Solutions",
-   "score": 0.1304,
-   "role": 0.1355,
-   "mission": 0.1253,
-   "like": [
-    "Recidiviz",
     "ICF",
-    "McGraw Hill"
+    "Figma"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 3,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Senior Software Engineer",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/38050/"
+    },
+    {
+     "title": "Lead Product Manager (Clinical Workflows)",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/38049/"
+    },
+    {
+     "title": "Senior Product Designer, Global Evidence",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/38051/"
+    }
+   ]
+  },
+  {
+   "key": "emeritus",
+   "name": "Emeritus",
+   "score": 0.1058,
+   "role": null,
+   "mission": 0.1058,
+   "like": [
+    "CentralReach",
+    "Public Consulting Group"
    ],
    "directory_only": false,
    "excluded": null,
@@ -178,45 +169,49 @@
    "examples": [
     {
      "title": "Instructional Designer",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-86897"
+     "location": "Remote (Boston, MA)",
+     "url": "https://www.edtech.com/jobs/instructional-designer-79630"
     }
    ]
   },
   {
-   "key": "centralreach",
-   "name": "CentralReach",
-   "score": 0.1301,
-   "role": 0.1558,
-   "mission": 0.1044,
+   "key": "ellucian",
+   "name": "Ellucian",
+   "score": 0.1039,
+   "role": 0.1471,
+   "mission": 0.0607,
    "like": [
-    "Cambium Assessment",
-    "Cognia",
+    "Panorama Education",
+    "Code.org",
     "McGraw Hill"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "top score",
-   "postings": 1,
+   "postings": 2,
    "readable": null,
    "examples": [
     {
-     "title": "Instructional Designer I",
+     "title": "Solutions Specialist - Student Success & Curriculum",
      "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-i-72869"
+     "url": "https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081"
+    },
+    {
+     "title": "FinOps Analyst -Remote - US",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/finops-analyst-remote-us-73053"
     }
    ]
   },
   {
-   "key": "stride",
-   "name": "Stride",
-   "score": 0.129,
-   "role": 0.1463,
-   "mission": 0.1117,
+   "key": "universityofpittsburgh",
+   "name": "University of Pittsburgh",
+   "score": 0.0965,
+   "role": null,
+   "mission": 0.0965,
    "like": [
-    "Code.org",
-    "Panorama Education",
-    "Pearson"
+    "University of Pennsylvania",
+    "Cognia"
    ],
    "directory_only": false,
    "excluded": null,
@@ -225,145 +220,184 @@
    "readable": null,
    "examples": [
     {
-     "title": "Curriculum Quality Assurance Specialist - Contractor",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-13948"
+     "title": "Online Instructional Designer",
+     "location": "Remote (Pittsburgh, PA)",
+     "url": "https://www.edtech.com/jobs/online-instructional-designer-72338"
     }
    ]
   },
   {
-   "key": "environmentaldefensefund",
-   "name": "Environmental Defense Fund",
-   "score": 0.1152,
-   "role": 0.0929,
-   "mission": 0.1374,
+   "key": "zocdoc",
+   "name": "Zocdoc",
+   "score": 0.0958,
+   "role": 0.1514,
+   "mission": 0.0401,
    "like": [
-    "Natural Resources Defense Council",
-    "Pacific Northwest National Laboratory"
+    "American Institutes for Research",
+    "CentralReach",
+    "ICF"
    ],
    "directory_only": false,
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
+   "why": "top score",
+   "postings": 3,
    "readable": null,
    "examples": [
     {
-     "title": "Director, Data & Integration Services",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38229/"
+     "title": "Data Scientist",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/37925/"
+    },
+    {
+     "title": "Director, Marketing Data Science",
+     "location": "New York, NY/Silicon Valley, CA/Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/37926/"
+    },
+    {
+     "title": "Senior Product Manager",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/37922/"
     }
    ]
   },
   {
-   "key": "unitypointhealth",
-   "name": "UnityPoint Health",
-   "score": 0.1239,
-   "role": 0.1163,
-   "mission": 0.1316,
+   "key": "pureearth",
+   "name": "Pure Earth",
+   "score": 0.0455,
+   "role": 0.0436,
+   "mission": 0.0474,
    "like": [
-    "Northwell Health",
-    "ICF",
-    "Pearson"
+    "Arnold Ventures",
+    "UnityPoint Health",
+    "McGraw Hill"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "views disagree: a label here teaches the weight",
+   "postings": 2,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Data Scientist",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/37348/"
+    },
+    {
+     "title": "Monitoring, Evaluation, and Learning (MEL) Manager",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/37349/"
+    }
+   ]
+  },
+  {
+   "key": "syracuseuniversity",
+   "name": "Syracuse University",
+   "score": 0.0941,
+   "role": null,
+   "mission": 0.0941,
+   "like": [
+    "UnityPoint Health",
+    "Arnold Ventures"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
    "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Epic Instructional Design Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/epic-instructional-design-analyst-12119"
+     "title": "Instructional Design Specialist - Emerging Technologies",
+     "location": "New York, NY",
+     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
     }
    ]
   }
  ],
  "directory_suggestions": [
   {
-   "key": "prometheus",
-   "name": "Prometheus",
-   "score": 0.1979,
+   "key": "probononet",
+   "name": "Pro Bono Net",
+   "score": 0.3143,
    "role": null,
-   "mission": 0.1979,
+   "mission": 0.3143,
    "like": [
-    "U.S. Digital Response",
+    "We the Action",
+    "Prometheus"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.probono.net/network/",
+   "place": "New York",
+   "about": "Volunteer lawyers and legal aid advocates increasing access to justice From connecting attorneys to those most in need, to creating legal tools to help individuals advocate for themselves, we make the law work for the many and not the few. Legal tech Pro bono and volunteer Resource matching and shar"
+  },
+  {
+   "key": "newyorklawyersforthepublicinterest",
+   "name": "New York Lawyers for the Public Interest",
+   "score": 0.283,
+   "role": null,
+   "mission": 0.283,
+   "like": [
+    "We the Action",
+    "Legal Advocates for Safe Science and Technology (LASST)"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.nylpi.org/",
+   "place": "New York",
+   "about": "Our committed staff of lawyers, community organizers, policy experts, and other advocates combine forces with 80 member firms, 900 pro bono attorneys, and thousands of community members. Legal tech Pro bono and volunteer"
+  },
+  {
+   "key": "dosomethingorg",
+   "name": "DoSomething.org",
+   "score": 0.2395,
+   "role": null,
+   "mission": 0.2395,
+   "like": [
+    "We the Action",
     "DataKind"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://www.joinprometheus.org/",
+   "website": "https://www.dosomething.org/",
    "place": "New York",
-   "about": "Prometheus provides technology and data services to nonprofit organizations by connecting them with student and professional volunteers. Our network of pro bono technologists from universities, boot camps, and corporations and staff of experienced technology professionals collaborate to deliver expe"
+   "about": "Largest organization for social change volunteers and community service, with 6,000,000 members and counting. Advocacy tech Campaign tools Pro bono and volunteer The Tech"
   },
   {
-   "key": "wetheaction",
-   "name": "We the Action",
-   "score": 0.1973,
+   "key": "centerfornewstechnologyinnovation",
+   "name": "Center for News, Technology & Innovation",
+   "score": 0.2095,
    "role": null,
-   "mission": 0.1973,
-   "like": [
-    "DataKind",
-    "U.S. Digital Response"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://wetheaction.org/",
-   "place": "USA",
-   "about": "We The Action connects volunteer lawyers with nonprofit organizations. Help out Pro bono and volunteer"
-  },
-  {
-   "key": "legaladvocatesforsafescienceandtechnologylasst",
-   "name": "Legal Advocates for Safe Science and Technology (LASST)",
-   "score": 0.1815,
-   "role": null,
-   "mission": 0.1815,
-   "like": [
-    "Protect Democracy",
-    "DataKind"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://lasst.org/",
-   "place": "New York",
-   "about": "Legal Advocates for Safe Science and Technology is dedicated to using legal advocacy to make advances in science and technology safer for people and the planet. Join us in shaping a safer future.  Learn More Advocacy tech Legal tech Peer networks Pro bono and volunteer Strategic litigation The Tech"
-  },
-  {
-   "key": "ainowinstitute",
-   "name": "AI Now Institute",
-   "score": 0.1743,
-   "role": null,
-   "mission": 0.1743,
+   "mission": 0.2095,
    "like": [
     "Data & Society",
-    "Code.org"
+    "AI Now Institute"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://ainowinstitute.org/",
-   "place": "New York",
-   "about": "The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence. Artificial Intelligence (AI) Civil society research outfits Emerging tech Learn about civic tech Peer-reviewed research Research and poli"
+   "website": "https://innovating.news/",
+   "place": "USA",
+   "about": "The Center for News, Technology & Innovation will provide issue primers with research and legislative activity from around the world and host deliberative discussions among thought leaders in journalism, technology, and policy. Civil society research outfits Deliberation Journalism Media Research an"
   },
   {
-   "key": "nyupublicsafetylab",
-   "name": "NYU Public Safety Lab",
-   "score": 0.1698,
+   "key": "techforpalestine",
+   "name": "Tech For Palestine",
+   "score": 0.1957,
    "role": null,
-   "mission": 0.1698,
+   "mission": 0.1957,
    "like": [
-    "DataKind",
-    "Data & Society"
+    "We the Action",
+    "Prometheus"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://publicsafetylab.org/",
-   "place": "New York",
-   "about": "Using data + social science to support communities' efforts to improve equity and efficiency in public safety outcomes Academia Data science for social good Open justice Research and policy centers"
+   "website": "https://techforpalestine.org/",
+   "place": "USA",
+   "about": "Harnessing Technology for a Free Palestine Tech for Palestine is a 501(c)(3) nonprofit operating a free incubator for pro-Palestine initiatives. We connect project leaders with:\n\n- One-on-one mentorship from experienced startup founders\n- A network of technically skilled volunteers via our Discord\n-"
   }
  ],
  "set_aside": 0,

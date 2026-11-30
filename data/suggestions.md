@@ -1,40 +1,51 @@
-# Employer suggestions (2026-11-29)
+# Employer suggestions (2026-11-30)
 
-51 job-board candidates and 455 directory organizations compared with 59 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.328). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 0.
+46 job-board candidates and 455 directory organizations compared with 70 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.4). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 0.
 
-1. **Liberty University**: score 0.178 (role 0.1667, mission 0.1893), 1 postings. Most like ICF, Mathematica.
-   - [Business Data Analyst I](https://www.edtech.com/jobs/business-data-analyst-i-19264) (Remote)
-2. **Savvas Learning Company**: score 0.1393 (role 0.1499, mission 0.1287), 1 postings. Most like Overdeck Family Foundation, Pearson, McGraw Hill.
-   - [Curriculum Specialist (K-12 Literacy & Humanities)](https://www.edtech.com/jobs/curriculum-specialist-k-12-literacy-humanities-82039) (Remote)
-3. **LMI**: score 0.1377 (role 0.134, mission 0.1414), 1 postings. Most like McGraw Hill, Pearson, ICF.
-   - [Atlassian Instructional Designer Level III](https://www.edtech.com/jobs/atlassian-instructional-designer-level-iii-80668) (Remote)
-4. **The University of Arizona**: score 0.1364 (role 0.1361, mission 0.1367), 1 postings. Most like NYU, Mathematica, ICF.
-   - [Market Analyst, Enrollment Management](https://www.edtech.com/jobs/market-analyst-enrollment-management-19917) (Remote)
-5. **Public Consulting Group**: score 0.1314 (role 0.1557, mission 0.107), 1 postings. Most like Mathematica, Recidiviz, ICF.
-   - [Training and Curriculum Specialist](https://www.edtech.com/jobs/training-and-curriculum-specialist-89112) (Remote)
-6. **Vena Solutions**: score 0.1304 (role 0.1355, mission 0.1253), 1 postings. Most like Recidiviz, ICF, McGraw Hill.
-   - [Instructional Designer](https://www.edtech.com/jobs/instructional-designer-86897) (Remote)
-7. **CentralReach**: score 0.1301 (role 0.1558, mission 0.1044), 1 postings. Most like Cambium Assessment, Cognia, McGraw Hill.
-   - [Instructional Designer I](https://www.edtech.com/jobs/instructional-designer-i-72869) (Remote)
-8. **Stride**: score 0.129 (role 0.1463, mission 0.1117), 1 postings. Most like Code.org, Panorama Education, Pearson.
-   - [Curriculum Quality Assurance Specialist - Contractor](https://www.edtech.com/jobs/curriculum-quality-assurance-specialist-contractor-13948) (Remote)
-9. **Environmental Defense Fund**: score 0.1152 (role 0.0929, mission 0.1374), 1 postings. Most like Natural Resources Defense Council, Pacific Northwest National Laboratory. *views disagree: a label here teaches the weight*
-   - [Director, Data & Integration Services](https://techjobsforgood.com/jobs/38229/) (Remote (US))
-10. **UnityPoint Health**: score 0.1239 (role 0.1163, mission 0.1316), 1 postings. Most like Northwell Health, ICF, Pearson. *views disagree: a label here teaches the weight*
-   - [Epic Instructional Design Analyst](https://www.edtech.com/jobs/epic-instructional-design-analyst-12119) (Remote)
+1. **National Association of Medicaid Directors**: score 0.1373 (role 0.1482, mission 0.1264), 1 postings. Most like Abt Global, Mathematica, Brown University.
+   - [Senior Policy Analyst – State Programming (Term Limited)](https://techjobsforgood.com/jobs/37775/) (Washington, DC)
+2. **eQual Public Benefit Corp.**: score 0.1246 (role 0.1474, mission 0.1017), 1 postings. Most like Prometheus, Skylight, ICF.
+   - [Full Stack Software & Data Engineer](https://techjobsforgood.com/jobs/37413/) (Remote (US))
+3. **New York City Independent Budget Office**: score 0.1158 (role 0.1202, mission 0.1114), 2 postings. Most like The Education Trust, Recidiviz, Mathematica.
+   - [Housing Budget and Policy Analyst](https://jobs.cityandstateny.com/jobs/650858364-housing-budget-and-policy-analyst-at-new-york-city-independent-budget-office) (New York City)
+   - [Public Safety Budget and Policy Analyst](https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office) (New York City)
+4. **Flatiron Health**: score 0.108 (role 0.157, mission 0.0591), 3 postings. Most like Mathematica, ICF, Figma.
+   - [Senior Software Engineer](https://techjobsforgood.com/jobs/38050/) (New York, NY)
+   - [Lead Product Manager (Clinical Workflows)](https://techjobsforgood.com/jobs/38049/) (New York, NY)
+   - [Senior Product Designer, Global Evidence](https://techjobsforgood.com/jobs/38051/) (New York, NY)
+5. **Emeritus**: score 0.1058 (role None, mission 0.1058), 1 postings. Most like CentralReach, Public Consulting Group.
+   - [Instructional Designer](https://www.edtech.com/jobs/instructional-designer-79630) (Remote (Boston, MA))
+6. **Ellucian**: score 0.1039 (role 0.1471, mission 0.0607), 2 postings. Most like Panorama Education, Code.org, McGraw Hill.
+   - [Solutions Specialist - Student Success & Curriculum](https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081) (Remote)
+   - [FinOps Analyst -Remote - US](https://www.edtech.com/jobs/finops-analyst-remote-us-73053) (Remote)
+7. **University of Pittsburgh**: score 0.0965 (role None, mission 0.0965), 1 postings. Most like University of Pennsylvania, Cognia.
+   - [Online Instructional Designer](https://www.edtech.com/jobs/online-instructional-designer-72338) (Remote (Pittsburgh, PA))
+8. **Zocdoc**: score 0.0958 (role 0.1514, mission 0.0401), 3 postings. Most like American Institutes for Research, CentralReach, ICF.
+   - [Data Scientist](https://techjobsforgood.com/jobs/37925/) (New York, NY)
+   - [Director, Marketing Data Science](https://techjobsforgood.com/jobs/37926/) (New York, NY/Silicon Valley, CA/Remote (US))
+   - [Senior Product Manager](https://techjobsforgood.com/jobs/37922/) (New York, NY)
+9. **Pure Earth**: score 0.0455 (role 0.0436, mission 0.0474), 2 postings. Most like Arnold Ventures, UnityPoint Health, McGraw Hill. *views disagree: a label here teaches the weight*
+   - [Data Scientist](https://techjobsforgood.com/jobs/37348/) (New York, NY)
+   - [Monitoring, Evaluation, and Learning (MEL) Manager](https://techjobsforgood.com/jobs/37349/) (New York, NY)
+10. **Syracuse University**: score 0.0941 (role None, mission 0.0941), 1 postings. Most like UnityPoint Health, Arnold Ventures.
+   - [Instructional Design Specialist - Emerging Technologies](https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547) (New York, NY)
 
 ## From the Civic Tech Field Guide directory (no postings yet)
 
-1. **[Prometheus](https://www.joinprometheus.org/)** (New York): mission score 0.1979. Most like U.S. Digital Response, DataKind.
-   - Prometheus provides technology and data services to nonprofit organizations by connecting them with student and professional volunteers. Our network of pro bono technologists from universities, boot camps, and corporations and staff of experienced technology professionals collaborate to deliver expe
-2. **[We the Action](https://wetheaction.org/)** (USA): mission score 0.1973. Most like DataKind, U.S. Digital Response.
-   - We The Action connects volunteer lawyers with nonprofit organizations. Help out Pro bono and volunteer
-3. **[Legal Advocates for Safe Science and Technology (LASST)](https://lasst.org/)** (New York): mission score 0.1815. Most like Protect Democracy, DataKind.
-   - Legal Advocates for Safe Science and Technology is dedicated to using legal advocacy to make advances in science and technology safer for people and the planet. Join us in shaping a safer future.  Learn More Advocacy tech Legal tech Peer networks Pro bono and volunteer Strategic litigation The Tech
-4. **[AI Now Institute](https://ainowinstitute.org/)** (New York): mission score 0.1743. Most like Data & Society, Code.org.
-   - The AI Now Institute at New York University is an interdisciplinary research center dedicated to understanding the social implications of artificial intelligence. Artificial Intelligence (AI) Civil society research outfits Emerging tech Learn about civic tech Peer-reviewed research Research and poli
-5. **[NYU Public Safety Lab](https://publicsafetylab.org/)** (New York): mission score 0.1698. Most like DataKind, Data & Society.
-   - Using data + social science to support communities' efforts to improve equity and efficiency in public safety outcomes Academia Data science for social good Open justice Research and policy centers
+1. **[Pro Bono Net](https://www.probono.net/network/)** (New York): mission score 0.3143. Most like We the Action, Prometheus.
+   - Volunteer lawyers and legal aid advocates increasing access to justice From connecting attorneys to those most in need, to creating legal tools to help individuals advocate for themselves, we make the law work for the many and not the few. Legal tech Pro bono and volunteer Resource matching and shar
+2. **[New York Lawyers for the Public Interest](https://www.nylpi.org/)** (New York): mission score 0.283. Most like We the Action, Legal Advocates for Safe Science and Technology (LASST).
+   - Our committed staff of lawyers, community organizers, policy experts, and other advocates combine forces with 80 member firms, 900 pro bono attorneys, and thousands of community members. Legal tech Pro bono and volunteer
+3. **[DoSomething.org](https://www.dosomething.org/)** (New York): mission score 0.2395. Most like We the Action, DataKind.
+   - Largest organization for social change volunteers and community service, with 6,000,000 members and counting. Advocacy tech Campaign tools Pro bono and volunteer The Tech
+4. **[Center for News, Technology & Innovation](https://innovating.news/)** (USA): mission score 0.2095. Most like Data & Society, AI Now Institute.
+   - The Center for News, Technology & Innovation will provide issue primers with research and legislative activity from around the world and host deliberative discussions among thought leaders in journalism, technology, and policy. Civil society research outfits Deliberation Journalism Media Research an
+5. **[Tech For Palestine](https://techforpalestine.org/)** (USA): mission score 0.1957. Most like We the Action, Prometheus.
+   - Harnessing Technology for a Free Palestine Tech for Palestine is a 501(c)(3) nonprofit operating a free incubator for pro-Palestine initiatives. We connect project leaders with:
+
+- One-on-one mentorship from experienced startup founders
+- A network of technically skilled volunteers via our Discord
+-
 
 Directory data: Civic Tech Field Guide (civictech.guide), CC BY 4.0.
 
