@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-30T19:46:16+00:00",
+ "generated_at": "2026-12-02T03:41:30+00:00",
  "model": "tfidf",
- "targets": 70,
- "candidates": 46,
+ "targets": 75,
+ "candidates": 49,
  "directory_organizations": 455,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.4,
-    "recall_at_10": 0.71,
-    "targets": 69,
-    "pool": 42
+    "mrr": 0.381,
+    "recall_at_10": 0.712,
+    "targets": 73,
+    "pool": 45
    }
   ],
   "labels": [
@@ -41,11 +41,35 @@
  },
  "suggestions": [
   {
+   "key": "cambiumlearninggroup",
+   "name": "Cambium Learning Group",
+   "score": 0.1505,
+   "role": 0.1836,
+   "mission": 0.1174,
+   "like": [
+    "Cambium Assessment",
+    "Pearson",
+    "Cognia"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Psychometrician",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/psychometrician-43497"
+    }
+   ]
+  },
+  {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.1373,
-   "role": 0.1482,
-   "mission": 0.1264,
+   "score": 0.1338,
+   "role": 0.1434,
+   "mission": 0.1242,
    "like": [
     "Abt Global",
     "Mathematica",
@@ -67,9 +91,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1246,
-   "role": 0.1474,
-   "mission": 0.1017,
+   "score": 0.1235,
+   "role": 0.1469,
+   "mission": 0.1001,
    "like": [
     "Prometheus",
     "Skylight",
@@ -91,12 +115,12 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1158,
-   "role": 0.1202,
-   "mission": 0.1114,
+   "score": 0.1105,
+   "role": 0.1151,
+   "mission": 0.106,
    "like": [
     "The Education Trust",
-    "Recidiviz",
+    "ICF",
     "Mathematica"
    ],
    "directory_only": false,
@@ -120,9 +144,9 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.108,
-   "role": 0.157,
-   "mission": 0.0591,
+   "score": 0.105,
+   "role": 0.1527,
+   "mission": 0.0572,
    "like": [
     "Mathematica",
     "ICF",
@@ -152,34 +176,11 @@
    ]
   },
   {
-   "key": "emeritus",
-   "name": "Emeritus",
-   "score": 0.1058,
-   "role": null,
-   "mission": 0.1058,
-   "like": [
-    "CentralReach",
-    "Public Consulting Group"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Designer",
-     "location": "Remote (Boston, MA)",
-     "url": "https://www.edtech.com/jobs/instructional-designer-79630"
-    }
-   ]
-  },
-  {
    "key": "ellucian",
    "name": "Ellucian",
-   "score": 0.1039,
-   "role": 0.1471,
-   "mission": 0.0607,
+   "score": 0.103,
+   "role": 0.1442,
+   "mission": 0.0617,
    "like": [
     "Panorama Education",
     "Code.org",
@@ -206,9 +207,9 @@
   {
    "key": "universityofpittsburgh",
    "name": "University of Pittsburgh",
-   "score": 0.0965,
+   "score": 0.096,
    "role": null,
-   "mission": 0.0965,
+   "mission": 0.096,
    "like": [
     "University of Pennsylvania",
     "Cognia"
@@ -229,12 +230,12 @@
   {
    "key": "zocdoc",
    "name": "Zocdoc",
-   "score": 0.0958,
-   "role": 0.1514,
-   "mission": 0.0401,
+   "score": 0.09,
+   "role": 0.1449,
+   "mission": 0.0351,
    "like": [
     "American Institutes for Research",
-    "CentralReach",
+    "NYU",
     "ICF"
    ],
    "directory_only": false,
@@ -263,9 +264,9 @@
   {
    "key": "pureearth",
    "name": "Pure Earth",
-   "score": 0.0455,
-   "role": 0.0436,
-   "mission": 0.0474,
+   "score": 0.0456,
+   "role": 0.0441,
+   "mission": 0.0471,
    "like": [
     "Arnold Ventures",
     "UnityPoint Health",
@@ -290,25 +291,26 @@
    ]
   },
   {
-   "key": "syracuseuniversity",
-   "name": "Syracuse University",
-   "score": 0.0941,
-   "role": null,
-   "mission": 0.0941,
+   "key": "absorbsoftware",
+   "name": "Absorb Software",
+   "score": 0.0867,
+   "role": 0.1324,
+   "mission": 0.0409,
    "like": [
-    "UnityPoint Health",
-    "Arnold Ventures"
+    "Environmental Defense Fund",
+    "ICF",
+    "Panorama Education"
    ],
    "directory_only": false,
    "excluded": null,
-   "why": "top score",
+   "why": "views disagree: a label here teaches the weight",
    "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Instructional Design Specialist - Emerging Technologies",
-     "location": "New York, NY",
-     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
+     "title": "Billing Operations Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
     }
    ]
   }
@@ -317,9 +319,9 @@
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.3143,
+   "score": 0.3144,
    "role": null,
-   "mission": 0.3143,
+   "mission": 0.3144,
    "like": [
     "We the Action",
     "Prometheus"
@@ -334,9 +336,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.283,
+   "score": 0.2844,
    "role": null,
-   "mission": 0.283,
+   "mission": 0.2844,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -351,9 +353,9 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.2395,
+   "score": 0.2416,
    "role": null,
-   "mission": 0.2395,
+   "mission": 0.2416,
    "like": [
     "We the Action",
     "DataKind"
@@ -368,9 +370,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.2095,
+   "score": 0.2191,
    "role": null,
-   "mission": 0.2095,
+   "mission": 0.2191,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -385,9 +387,9 @@
   {
    "key": "techforpalestine",
    "name": "Tech For Palestine",
-   "score": 0.1957,
+   "score": 0.1956,
    "role": null,
-   "mission": 0.1957,
+   "mission": 0.1956,
    "like": [
     "We the Action",
     "Prometheus"
