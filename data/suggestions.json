@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-03T08:22:04+00:00",
+ "generated_at": "2026-12-04T15:26:05+00:00",
  "model": "tfidf",
  "targets": 78,
- "candidates": 53,
+ "candidates": 61,
  "directory_organizations": 455,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.36,
-    "recall_at_10": 0.711,
-    "targets": 76,
-    "pool": 49
+    "mrr": 0.345,
+    "recall_at_10": 0.653,
+    "targets": 75,
+    "pool": 57
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "cambiumlearninggroup",
    "name": "Cambium Learning Group",
-   "score": 0.1455,
-   "role": 0.1821,
-   "mission": 0.1089,
+   "score": 0.1431,
+   "role": 0.1792,
+   "mission": 0.107,
    "like": [
     "Cambium Assessment",
     "Pearson",
@@ -67,9 +67,9 @@
   {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.1338,
-   "role": 0.1417,
-   "mission": 0.1259,
+   "score": 0.135,
+   "role": 0.1418,
+   "mission": 0.1283,
    "like": [
     "Mathematica",
     "Abt Global",
@@ -91,9 +91,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1298,
-   "role": 0.1593,
-   "mission": 0.1002,
+   "score": 0.1292,
+   "role": 0.158,
+   "mission": 0.1004,
    "like": [
     "Prometheus",
     "Skylight",
@@ -115,12 +115,12 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.11,
-   "role": 0.1147,
-   "mission": 0.1052,
+   "score": 0.1127,
+   "role": 0.1184,
+   "mission": 0.107,
    "like": [
     "The Education Trust",
-    "ICF",
+    "Recidiviz",
     "Mathematica"
    ],
    "directory_only": false,
@@ -144,12 +144,12 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.1077,
+   "score": 0.1061,
    "role": 0.1511,
-   "mission": 0.0644,
+   "mission": 0.0611,
    "like": [
     "Education Analytics",
-    "Mathematica",
+    "ICF",
     "Figma"
    ],
    "directory_only": false,
@@ -176,11 +176,35 @@
    ]
   },
   {
+   "key": "southernnewhampshireuniversity",
+   "name": "Southern New Hampshire University",
+   "score": 0.1027,
+   "role": 0.1166,
+   "mission": 0.0888,
+   "like": [
+    "Cognia",
+    "Savvas Learning Company",
+    "Curriculum Associates"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Learning Insights and Impact Consultant",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/learning-insights-and-impact-consultant-22127"
+    }
+   ]
+  },
+  {
    "key": "ellucian",
    "name": "Ellucian",
-   "score": 0.1023,
-   "role": 0.1447,
-   "mission": 0.0599,
+   "score": 0.1018,
+   "role": 0.1439,
+   "mission": 0.0598,
    "like": [
     "Panorama Education",
     "Curriculum Associates",
@@ -207,9 +231,9 @@
   {
    "key": "universityofpittsburgh",
    "name": "University of Pittsburgh",
-   "score": 0.0972,
+   "score": 0.0975,
    "role": null,
-   "mission": 0.0972,
+   "mission": 0.0975,
    "like": [
     "University of Pennsylvania",
     "Cognia"
@@ -230,8 +254,8 @@
   {
    "key": "zocdoc",
    "name": "Zocdoc",
-   "score": 0.0956,
-   "role": 0.1438,
+   "score": 0.0947,
+   "role": 0.142,
    "mission": 0.0473,
    "like": [
     "Via",
@@ -240,7 +264,7 @@
    ],
    "directory_only": false,
    "excluded": null,
-   "why": "top score",
+   "why": "views disagree: a label here teaches the weight",
    "postings": 3,
    "readable": null,
    "examples": [
@@ -264,9 +288,9 @@
   {
    "key": "absorbsoftware",
    "name": "Absorb Software",
-   "score": 0.0882,
-   "role": 0.1325,
-   "mission": 0.0439,
+   "score": 0.0899,
+   "role": 0.139,
+   "mission": 0.0407,
    "like": [
     "Environmental Defense Fund",
     "ICF",
@@ -284,44 +308,15 @@
      "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
     }
    ]
-  },
-  {
-   "key": "pureearth",
-   "name": "Pure Earth",
-   "score": 0.0458,
-   "role": 0.0449,
-   "mission": 0.0466,
-   "like": [
-    "Arnold Ventures",
-    "UnityPoint Health",
-    "Blue Rose Research"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 2,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Data Scientist",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/37348/"
-    },
-    {
-     "title": "Monitoring, Evaluation, and Learning (MEL) Manager",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/37349/"
-    }
-   ]
   }
  ],
  "directory_suggestions": [
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.3157,
+   "score": 0.3168,
    "role": null,
-   "mission": 0.3157,
+   "mission": 0.3168,
    "like": [
     "We the Action",
     "Prometheus"
@@ -336,9 +331,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.2858,
+   "score": 0.2865,
    "role": null,
-   "mission": 0.2858,
+   "mission": 0.2865,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -353,9 +348,9 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.2424,
+   "score": 0.2428,
    "role": null,
-   "mission": 0.2424,
+   "mission": 0.2428,
    "like": [
     "We the Action",
     "DataKind"
@@ -370,9 +365,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.2163,
+   "score": 0.2168,
    "role": null,
-   "mission": 0.2163,
+   "mission": 0.2168,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -387,9 +382,9 @@
   {
    "key": "techforpalestine",
    "name": "Tech For Palestine",
-   "score": 0.1964,
+   "score": 0.1968,
    "role": null,
-   "mission": 0.1964,
+   "mission": 0.1968,
    "like": [
     "We the Action",
     "Prometheus"
