@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-04T15:26:05+00:00",
+ "generated_at": "2026-12-05T15:57:52+00:00",
  "model": "tfidf",
- "targets": 78,
+ "targets": 79,
  "candidates": 61,
  "directory_organizations": 455,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.345,
-    "recall_at_10": 0.653,
-    "targets": 75,
+    "mrr": 0.343,
+    "recall_at_10": 0.645,
+    "targets": 76,
     "pool": 57
    }
   ],
@@ -43,9 +43,9 @@
   {
    "key": "cambiumlearninggroup",
    "name": "Cambium Learning Group",
-   "score": 0.1431,
-   "role": 0.1792,
-   "mission": 0.107,
+   "score": 0.1429,
+   "role": 0.1786,
+   "mission": 0.1071,
    "like": [
     "Cambium Assessment",
     "Pearson",
@@ -67,9 +67,9 @@
   {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.135,
-   "role": 0.1418,
-   "mission": 0.1283,
+   "score": 0.1318,
+   "role": 0.1391,
+   "mission": 0.1246,
    "like": [
     "Mathematica",
     "Abt Global",
@@ -91,9 +91,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1292,
-   "role": 0.158,
-   "mission": 0.1004,
+   "score": 0.1284,
+   "role": 0.1576,
+   "mission": 0.0993,
    "like": [
     "Prometheus",
     "Skylight",
@@ -115,9 +115,9 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1127,
-   "role": 0.1184,
-   "mission": 0.107,
+   "score": 0.1119,
+   "role": 0.1165,
+   "mission": 0.1073,
    "like": [
     "The Education Trust",
     "Recidiviz",
@@ -144,9 +144,9 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.1061,
-   "role": 0.1511,
-   "mission": 0.0611,
+   "score": 0.1048,
+   "role": 0.1486,
+   "mission": 0.061,
    "like": [
     "Education Analytics",
     "ICF",
@@ -178,9 +178,9 @@
   {
    "key": "southernnewhampshireuniversity",
    "name": "Southern New Hampshire University",
-   "score": 0.1027,
-   "role": 0.1166,
-   "mission": 0.0888,
+   "score": 0.1026,
+   "role": 0.1165,
+   "mission": 0.0887,
    "like": [
     "Cognia",
     "Savvas Learning Company",
@@ -202,9 +202,9 @@
   {
    "key": "ellucian",
    "name": "Ellucian",
-   "score": 0.1018,
-   "role": 0.1439,
-   "mission": 0.0598,
+   "score": 0.1009,
+   "role": 0.1417,
+   "mission": 0.0601,
    "like": [
     "Panorama Education",
     "Curriculum Associates",
@@ -231,9 +231,9 @@
   {
    "key": "universityofpittsburgh",
    "name": "University of Pittsburgh",
-   "score": 0.0975,
+   "score": 0.098,
    "role": null,
-   "mission": 0.0975,
+   "mission": 0.098,
    "like": [
     "University of Pennsylvania",
     "Cognia"
@@ -252,11 +252,35 @@
    ]
   },
   {
+   "key": "absorbsoftware",
+   "name": "Absorb Software",
+   "score": 0.0883,
+   "role": 0.1356,
+   "mission": 0.041,
+   "like": [
+    "Environmental Defense Fund",
+    "ICF",
+    "Panorama Education"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Billing Operations Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
+    }
+   ]
+  },
+  {
    "key": "zocdoc",
    "name": "Zocdoc",
-   "score": 0.0947,
-   "role": 0.142,
-   "mission": 0.0473,
+   "score": 0.0942,
+   "role": 0.1386,
+   "mission": 0.0499,
    "like": [
     "Via",
     "American Institutes for Research",
@@ -284,39 +308,15 @@
      "url": "https://techjobsforgood.com/jobs/37922/"
     }
    ]
-  },
-  {
-   "key": "absorbsoftware",
-   "name": "Absorb Software",
-   "score": 0.0899,
-   "role": 0.139,
-   "mission": 0.0407,
-   "like": [
-    "Environmental Defense Fund",
-    "ICF",
-    "Panorama Education"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Billing Operations Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
-    }
-   ]
   }
  ],
  "directory_suggestions": [
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.3168,
+   "score": 0.3173,
    "role": null,
-   "mission": 0.3168,
+   "mission": 0.3173,
    "like": [
     "We the Action",
     "Prometheus"
@@ -331,9 +331,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.2865,
+   "score": 0.287,
    "role": null,
-   "mission": 0.2865,
+   "mission": 0.287,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -348,9 +348,9 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.2428,
+   "score": 0.2432,
    "role": null,
-   "mission": 0.2428,
+   "mission": 0.2432,
    "like": [
     "We the Action",
     "DataKind"
@@ -365,9 +365,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.2168,
+   "score": 0.217,
    "role": null,
-   "mission": 0.2168,
+   "mission": 0.217,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -382,9 +382,9 @@
   {
    "key": "techforpalestine",
    "name": "Tech For Palestine",
-   "score": 0.1968,
+   "score": 0.1973,
    "role": null,
-   "mission": 0.1968,
+   "mission": 0.1973,
    "like": [
     "We the Action",
     "Prometheus"
