@@ -1,4 +1,4 @@
-# Employer suggestions (2026-12-05)
+# Employer suggestions (2026-12-06)
 
 61 job-board candidates and 455 directory organizations compared with 79 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.343). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 0.
 
