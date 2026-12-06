@@ -1,6 +1,6 @@
 # Employer suggestions (2026-12-06)
 
-61 job-board candidates and 455 directory organizations compared with 79 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.343). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 0.
+61 job-board candidates and 455 directory organizations compared with 79 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.343, embed MRR 0.275). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 0.
 
 1. **Cambium Learning Group**: score 0.1429 (role 0.1786, mission 0.1071), 1 postings. Most like Cambium Assessment, Pearson, Cognia.
    - [Psychometrician](https://www.edtech.com/jobs/psychometrician-43497) (Remote)
