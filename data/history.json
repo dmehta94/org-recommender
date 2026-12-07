@@ -1,15 +1,21 @@
 {
  "absorbsoftware": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
+ ],
+ "acluofthedistrictofcolumbia": [
+  "2026-W50"
  ],
  "ainowinstitute": [
   "2026-W48"
  ],
  "cambiumlearninggroup": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "centerfornewstechnologyinnovation": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "centralreach": [
   "2026-W48"
@@ -17,8 +23,12 @@
  "creatoriq": [
   "2026-W48"
  ],
+ "dataforblacklives": [
+  "2026-W50"
+ ],
  "dosomethingorg": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "ellucian": [
   "2026-W48",
@@ -31,10 +41,15 @@
   "2026-W48"
  ],
  "equalpublicbenefitcorp": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "flatironhealth": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
+ ],
+ "georgewashingtonuniversity": [
+  "2026-W50"
  ],
  "inotiv": [
   "2026-W48"
@@ -52,22 +67,26 @@
   "2026-W48"
  ],
  "nationalassociationofmedicaiddirectors": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "newyorkcitycivicengagementcommissioncec": [
   "2026-W48"
  ],
  "newyorkcityindependentbudgetoffice": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "newyorklawyersforthepublicinterest": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "nyupublicsafetylab": [
   "2026-W48"
  ],
  "probononet": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "prometheus": [
   "2026-W48"
@@ -88,7 +107,8 @@
   "2026-W48"
  ],
  "southernnewhampshireuniversity": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
  "stride": [
   "2026-W48"
@@ -116,6 +136,7 @@
   "2026-W48"
  ],
  "zocdoc": [
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ]
 }

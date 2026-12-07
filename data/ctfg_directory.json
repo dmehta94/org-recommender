@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-11-29T19:11:00+00:00",
+ "fetched_at": "2026-12-07T20:18:30+00:00",
  "filter_version": 2,
  "source": "Civic Tech Field Guide (civictech.guide), CC BY 4.0",
- "projects_read": 13522,
+ "projects_read": 13556,
  "employers": {
   "Digital Credentials Commons": {
    "website": "https://digitalcredentials.mit.edu/",
@@ -1247,18 +1247,6 @@
    ],
    "org_type": "Academic / research organization",
    "slug": "craig-newmark-graduate-school-of-journalism-at-cuny"
-  },
-  "The San Diego Foundation": {
-   "website": "https://www.sdfoundation.org/",
-   "place": "San Diego",
-   "about": "The San Diego Foundation is a community resource that improves San Diegans’ quality of life by creating equity and ensuring opportunities in the region. Funders & donors Get funding The People",
-   "categories": [
-    "Funders & donors",
-    "Get funding",
-    "The People"
-   ],
-   "org_type": "Non-profit / charity / foundation",
-   "slug": "the-san-diego-foundation"
   },
   "Center for Tech and Civic Life": {
    "website": "https://www.techandciviclife.org/",
@@ -2525,6 +2513,22 @@
    ],
    "org_type": "Non-profit / charity / foundation",
    "slug": "own-your-data-foundation"
+  },
+  "IssueVoter": {
+   "website": "https://issuevoter.org",
+   "place": "USA",
+   "about": "Giving everyone a voice in our democracy IssueVoter alerts you to the important bills before Congress votes on the issues you care about. Each bill re research comes with a plain-language summary, points from both sides, and links to further reading. Then, you can send your opinion directly to your members of Congress in one click.\n\nYour personalized scorecard shows how often your representative and senators vote your way. Before IssueVoter, researching legislation could take hours. Now it takes minutes to understand a bill and send your opinion.\n\nIssueVoter is free for every voter. Your gift keeps it that way.\n\nAs a nonprofit, IssueVoter depends on supporters like you. \n\nEvery gift helps more Americans be heard before Congress votes. Communicating with the government Engagement tech Matching views to votes Parliamentary and legislative tech The Tech Voter assistance tech Voting and elections",
+   "categories": [
+    "Communicating with the government",
+    "Engagement tech",
+    "Matching views to votes",
+    "Parliamentary and legislative tech",
+    "The Tech",
+    "Voter assistance tech",
+    "Voting and elections"
+   ],
+   "org_type": "Non-profit / charity / foundation",
+   "slug": "issuevoter"
   },
   "Global Cyber Alliance (GCA)": {
    "website": "https://globalcyberalliance.org/",
@@ -4550,7 +4554,7 @@
   },
   "Internews": {
    "website": "https://www.internews.org/",
-   "place": "Washington, Washington",
+   "place": "Washington",
    "about": "Internews, an international nonprofit organization, empowers people worldwide with the trustworthy, high-quality news and information they need to make informed decisions, participate in their communities, and hold power to account. Hyperlocal news and citizen media Media Media and social media analysis The Tech",
    "categories": [
     "Hyperlocal news and citizen media",
@@ -5692,6 +5696,28 @@
    ],
    "org_type": "Non-profit / charity / foundation",
    "slug": "game-for-america"
+  },
+  "Center for the Study of Organized Hate (CSOH)": {
+   "website": "https://www.csohate.org/",
+   "place": "Washington",
+   "about": "CSOH is a nonprofit, nonpartisan think tank based in Washington, D.C. dedicated to understanding, preventing, and combating multifaceted phenomena of organized hate. The Center for the Study of Organized Hate (CSOH) advances research and informs policies that combat hate, violence, extremism, radicalization and online harms. Our research, strategic partnerships, policy engagement, and work with communities are guided by a vision of a more inclusive and resilient society free from all forms of hate and extremism. Every year CSOH brings researchers, technologists, policymakers, journalists and advocates together. Academia Adjacent Fields Civil society research outfits Ethical tech and responsible tech Fight disinformation Learn about civic tech Media Media and social media analysis Research and policy centers The People The Tech Think tanks Trust & Safety",
+   "categories": [
+    "Academia",
+    "Adjacent Fields",
+    "Civil society research outfits",
+    "Ethical tech and responsible tech",
+    "Fight disinformation",
+    "Learn about civic tech",
+    "Media",
+    "Media and social media analysis",
+    "Research and policy centers",
+    "The People",
+    "The Tech",
+    "Think tanks",
+    "Trust & Safety"
+   ],
+   "org_type": "Non-profit / charity / foundation",
+   "slug": "center-for-the-study-of-organized-hate-csoh"
   }
  }
 }

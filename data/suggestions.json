@@ -1,24 +1,17 @@
 {
- "generated_at": "2026-12-06T16:38:33+00:00",
+ "generated_at": "2026-12-07T20:18:33+00:00",
  "model": "tfidf",
- "targets": 79,
- "candidates": 61,
- "directory_organizations": 455,
+ "targets": 82,
+ "candidates": 64,
+ "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.343,
-    "recall_at_10": 0.645,
-    "targets": 76,
-    "pool": 57
-   },
-   {
-    "model": "embed",
-    "mrr": 0.275,
-    "recall_at_10": 0.618,
-    "targets": 76,
-    "pool": 57
+    "mrr": 0.321,
+    "recall_at_10": 0.62,
+    "targets": 79,
+    "pool": 60
    }
   ],
   "labels": [
@@ -48,11 +41,34 @@
  },
  "suggestions": [
   {
+   "key": "acluofthedistrictofcolumbia",
+   "name": "ACLU of the District of Columbia",
+   "score": 0.1496,
+   "role": null,
+   "mission": 0.1496,
+   "like": [
+    "ACLU",
+    "Education Analytics"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Digital Communications Strategist",
+     "location": "Washington, DC",
+     "url": "https://techjobsforgood.com/jobs/37415/"
+    }
+   ]
+  },
+  {
    "key": "cambiumlearninggroup",
    "name": "Cambium Learning Group",
-   "score": 0.1429,
-   "role": 0.1786,
-   "mission": 0.1071,
+   "score": 0.1413,
+   "role": 0.1748,
+   "mission": 0.1077,
    "like": [
     "Cambium Assessment",
     "Pearson",
@@ -74,9 +90,9 @@
   {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.1318,
-   "role": 0.1391,
-   "mission": 0.1246,
+   "score": 0.1302,
+   "role": 0.1357,
+   "mission": 0.1247,
    "like": [
     "Mathematica",
     "Abt Global",
@@ -98,9 +114,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1284,
-   "role": 0.1576,
-   "mission": 0.0993,
+   "score": 0.1269,
+   "role": 0.1554,
+   "mission": 0.0983,
    "like": [
     "Prometheus",
     "Skylight",
@@ -122,9 +138,9 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1119,
-   "role": 0.1165,
-   "mission": 0.1073,
+   "score": 0.1107,
+   "role": 0.1149,
+   "mission": 0.1065,
    "like": [
     "The Education Trust",
     "Recidiviz",
@@ -151,9 +167,9 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.1048,
-   "role": 0.1486,
-   "mission": 0.061,
+   "score": 0.1028,
+   "role": 0.146,
+   "mission": 0.0597,
    "like": [
     "Education Analytics",
     "ICF",
@@ -185,13 +201,13 @@
   {
    "key": "southernnewhampshireuniversity",
    "name": "Southern New Hampshire University",
-   "score": 0.1026,
-   "role": 0.1165,
-   "mission": 0.0887,
+   "score": 0.1007,
+   "role": 0.1123,
+   "mission": 0.0892,
    "like": [
     "Cognia",
     "Savvas Learning Company",
-    "Curriculum Associates"
+    "ICF"
    ],
    "directory_only": false,
    "excluded": null,
@@ -207,95 +223,19 @@
    ]
   },
   {
-   "key": "ellucian",
-   "name": "Ellucian",
-   "score": 0.1009,
-   "role": 0.1417,
-   "mission": 0.0601,
-   "like": [
-    "Panorama Education",
-    "Curriculum Associates",
-    "McGraw Hill"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 2,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Solutions Specialist - Student Success & Curriculum",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/solutions-specialist-student-success-curriculum-94081"
-    },
-    {
-     "title": "FinOps Analyst -Remote - US",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/finops-analyst-remote-us-73053"
-    }
-   ]
-  },
-  {
-   "key": "universityofpittsburgh",
-   "name": "University of Pittsburgh",
-   "score": 0.098,
-   "role": null,
-   "mission": 0.098,
-   "like": [
-    "University of Pennsylvania",
-    "Cognia"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Online Instructional Designer",
-     "location": "Remote (Pittsburgh, PA)",
-     "url": "https://www.edtech.com/jobs/online-instructional-designer-72338"
-    }
-   ]
-  },
-  {
-   "key": "absorbsoftware",
-   "name": "Absorb Software",
-   "score": 0.0883,
-   "role": 0.1356,
-   "mission": 0.041,
-   "like": [
-    "Environmental Defense Fund",
-    "ICF",
-    "Panorama Education"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Billing Operations Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
-    }
-   ]
-  },
-  {
    "key": "zocdoc",
    "name": "Zocdoc",
-   "score": 0.0942,
-   "role": 0.1386,
-   "mission": 0.0499,
+   "score": 0.0996,
+   "role": 0.1373,
+   "mission": 0.0619,
    "like": [
+    "Headway",
     "Via",
-    "American Institutes for Research",
     "ICF"
    ],
    "directory_only": false,
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
+   "why": "top score",
    "postings": 3,
    "readable": null,
    "examples": [
@@ -315,15 +255,63 @@
      "url": "https://techjobsforgood.com/jobs/37922/"
     }
    ]
+  },
+  {
+   "key": "absorbsoftware",
+   "name": "Absorb Software",
+   "score": 0.0881,
+   "role": 0.1332,
+   "mission": 0.0429,
+   "like": [
+    "Environmental Defense Fund",
+    "ICF",
+    "Panorama Education"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Billing Operations Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
+    }
+   ]
+  },
+  {
+   "key": "georgewashingtonuniversity",
+   "name": "George Washington University",
+   "score": 0.0971,
+   "role": 0.1234,
+   "mission": 0.0707,
+   "like": [
+    "Arnold Ventures",
+    "Northwell Health",
+    "Stanford University"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Metadata & Assessment Specialist",
+     "location": "Washington, DC",
+     "url": "https://www.edtech.com/jobs/metadata-assessment-specialist-71394"
+    }
+   ]
   }
  ],
  "directory_suggestions": [
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.3173,
+   "score": 0.3178,
    "role": null,
-   "mission": 0.3173,
+   "mission": 0.3178,
    "like": [
     "We the Action",
     "Prometheus"
@@ -338,9 +326,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.287,
+   "score": 0.2882,
    "role": null,
-   "mission": 0.287,
+   "mission": 0.2882,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -355,9 +343,9 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.2432,
+   "score": 0.2457,
    "role": null,
-   "mission": 0.2432,
+   "mission": 0.2457,
    "like": [
     "We the Action",
     "DataKind"
@@ -372,9 +360,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.217,
+   "score": 0.2111,
    "role": null,
-   "mission": 0.217,
+   "mission": 0.2111,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -387,24 +375,24 @@
    "about": "The Center for News, Technology & Innovation will provide issue primers with research and legislative activity from around the world and host deliberative discussions among thought leaders in journalism, technology, and policy. Civil society research outfits Deliberation Journalism Media Research an"
   },
   {
-   "key": "techforpalestine",
-   "name": "Tech For Palestine",
-   "score": 0.1973,
+   "key": "dataforblacklives",
+   "name": "Data for Black Lives",
+   "score": 0.1822,
    "role": null,
-   "mission": 0.1973,
+   "mission": 0.1822,
    "like": [
-    "We the Action",
-    "Prometheus"
+    "DataKind",
+    "NYU Public Safety Lab"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://techforpalestine.org/",
+   "website": "http://d4bl.org/",
    "place": "USA",
-   "about": "Harnessing Technology for a Free Palestine Tech for Palestine is a 501(c)(3) nonprofit operating a free incubator for pro-Palestine initiatives. We connect project leaders with:\n\n- One-on-one mentorship from experienced startup founders\n- A network of technically skilled volunteers via our Discord\n-"
+   "about": "Data as protest. Data as accountability. Data as collective action. Data for Black Lives is a movement of activists, organizers, and mathematicians committed to the mission of using data science to create concrete and measurable change in the lives of Black people. Since the advent of computing, big"
   }
  ],
- "set_aside": 0,
+ "set_aside": 2,
  "excluded": [
   {
    "name": "Booz Allen Hamilton",
