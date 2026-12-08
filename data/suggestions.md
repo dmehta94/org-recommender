@@ -1,44 +1,45 @@
-# Employer suggestions (2026-12-07)
+# Employer suggestions (2026-12-08)
 
-64 job-board candidates and 456 directory organizations compared with 82 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.321). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 2.
+68 job-board candidates and 456 directory organizations compared with 82 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.318). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 2.
 
-1. **ACLU of the District of Columbia**: score 0.1496 (role None, mission 0.1496), 1 postings. Most like ACLU, Education Analytics.
+1. **ACLU of the District of Columbia**: score 0.1502 (role None, mission 0.1502), 1 postings. Most like ACLU, Education Analytics.
    - [Digital Communications Strategist](https://techjobsforgood.com/jobs/37415/) (Washington, DC)
-2. **Cambium Learning Group**: score 0.1413 (role 0.1748, mission 0.1077), 1 postings. Most like Cambium Assessment, Pearson, Cognia.
+2. **Cambium Learning Group**: score 0.139 (role 0.1722, mission 0.1059), 1 postings. Most like Cambium Assessment, Pearson, Cognia.
    - [Psychometrician](https://www.edtech.com/jobs/psychometrician-43497) (Remote)
-3. **National Association of Medicaid Directors**: score 0.1302 (role 0.1357, mission 0.1247), 1 postings. Most like Mathematica, Abt Global, Brown University.
+3. **National Association of Medicaid Directors**: score 0.131 (role 0.1346, mission 0.1275), 1 postings. Most like Mathematica, Abt Global, Brown University.
    - [Senior Policy Analyst – State Programming (Term Limited)](https://techjobsforgood.com/jobs/37775/) (Washington, DC)
-4. **eQual Public Benefit Corp.**: score 0.1269 (role 0.1554, mission 0.0983), 1 postings. Most like Prometheus, Skylight, ICF.
+4. **eQual Public Benefit Corp.**: score 0.1267 (role 0.1548, mission 0.0986), 1 postings. Most like Prometheus, Skylight, ICF.
    - [Full Stack Software & Data Engineer](https://techjobsforgood.com/jobs/37413/) (Remote (US))
-5. **New York City Independent Budget Office**: score 0.1107 (role 0.1149, mission 0.1065), 2 postings. Most like The Education Trust, Recidiviz, Mathematica.
+5. **New York City Independent Budget Office**: score 0.1101 (role 0.1133, mission 0.1068), 2 postings. Most like The Education Trust, Recidiviz, Mathematica.
    - [Housing Budget and Policy Analyst](https://jobs.cityandstateny.com/jobs/650858364-housing-budget-and-policy-analyst-at-new-york-city-independent-budget-office) (New York City)
    - [Public Safety Budget and Policy Analyst](https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office) (New York City)
-6. **Flatiron Health**: score 0.1028 (role 0.146, mission 0.0597), 3 postings. Most like Education Analytics, ICF, Figma.
+6. **Flatiron Health**: score 0.1025 (role 0.1454, mission 0.0596), 3 postings. Most like Education Analytics, ICF, Figma.
    - [Senior Software Engineer](https://techjobsforgood.com/jobs/38050/) (New York, NY)
    - [Lead Product Manager (Clinical Workflows)](https://techjobsforgood.com/jobs/38049/) (New York, NY)
    - [Senior Product Designer, Global Evidence](https://techjobsforgood.com/jobs/38051/) (New York, NY)
-7. **Southern New Hampshire University**: score 0.1007 (role 0.1123, mission 0.0892), 1 postings. Most like Cognia, Savvas Learning Company, ICF.
+7. **Southern New Hampshire University**: score 0.1004 (role 0.1118, mission 0.089), 1 postings. Most like Cognia, Savvas Learning Company, ICF.
    - [Learning Insights and Impact Consultant](https://www.edtech.com/jobs/learning-insights-and-impact-consultant-22127) (Remote)
-8. **Zocdoc**: score 0.0996 (role 0.1373, mission 0.0619), 3 postings. Most like Headway, Via, ICF.
+8. **Zocdoc**: score 0.0995 (role 0.1373, mission 0.0617), 3 postings. Most like Headway, Via, ICF.
    - [Data Scientist](https://techjobsforgood.com/jobs/37925/) (New York, NY)
    - [Director, Marketing Data Science](https://techjobsforgood.com/jobs/37926/) (New York, NY/Silicon Valley, CA/Remote (US))
    - [Senior Product Manager](https://techjobsforgood.com/jobs/37922/) (New York, NY)
-9. **Absorb Software**: score 0.0881 (role 0.1332, mission 0.0429), 1 postings. Most like Environmental Defense Fund, ICF, Panorama Education. *views disagree: a label here teaches the weight*
+9. **Absorb Software**: score 0.0873 (role 0.1332, mission 0.0413), 1 postings. Most like Environmental Defense Fund, ICF, Panorama Education. *views disagree: a label here teaches the weight*
    - [Billing Operations Analyst](https://www.edtech.com/jobs/billing-operations-analyst-15673) (Remote)
-10. **George Washington University**: score 0.0971 (role 0.1234, mission 0.0707), 1 postings. Most like Arnold Ventures, Northwell Health, Stanford University. *views disagree: a label here teaches the weight*
-   - [Metadata & Assessment Specialist](https://www.edtech.com/jobs/metadata-assessment-specialist-71394) (Washington, DC)
+10. **Pure Earth**: score 0.0447 (role 0.0436, mission 0.0457), 2 postings. Most like Arnold Ventures, Harvard University, Blue Rose Research. *views disagree: a label here teaches the weight*
+   - [Data Scientist](https://techjobsforgood.com/jobs/37348/) (New York, NY)
+   - [Monitoring, Evaluation, and Learning (MEL) Manager](https://techjobsforgood.com/jobs/37349/) (New York, NY)
 
 ## From the Civic Tech Field Guide directory (no postings yet)
 
-1. **[Pro Bono Net](https://www.probono.net/network/)** (New York): mission score 0.3178. Most like We the Action, Prometheus.
+1. **[Pro Bono Net](https://www.probono.net/network/)** (New York): mission score 0.318. Most like We the Action, Prometheus.
    - Volunteer lawyers and legal aid advocates increasing access to justice From connecting attorneys to those most in need, to creating legal tools to help individuals advocate for themselves, we make the law work for the many and not the few. Legal tech Pro bono and volunteer Resource matching and shar
-2. **[New York Lawyers for the Public Interest](https://www.nylpi.org/)** (New York): mission score 0.2882. Most like We the Action, Legal Advocates for Safe Science and Technology (LASST).
+2. **[New York Lawyers for the Public Interest](https://www.nylpi.org/)** (New York): mission score 0.2884. Most like We the Action, Legal Advocates for Safe Science and Technology (LASST).
    - Our committed staff of lawyers, community organizers, policy experts, and other advocates combine forces with 80 member firms, 900 pro bono attorneys, and thousands of community members. Legal tech Pro bono and volunteer
-3. **[DoSomething.org](https://www.dosomething.org/)** (New York): mission score 0.2457. Most like We the Action, DataKind.
+3. **[DoSomething.org](https://www.dosomething.org/)** (New York): mission score 0.246. Most like We the Action, DataKind.
    - Largest organization for social change volunteers and community service, with 6,000,000 members and counting. Advocacy tech Campaign tools Pro bono and volunteer The Tech
-4. **[Center for News, Technology & Innovation](https://innovating.news/)** (USA): mission score 0.2111. Most like Data & Society, AI Now Institute.
+4. **[Center for News, Technology & Innovation](https://innovating.news/)** (USA): mission score 0.2113. Most like Data & Society, AI Now Institute.
    - The Center for News, Technology & Innovation will provide issue primers with research and legislative activity from around the world and host deliberative discussions among thought leaders in journalism, technology, and policy. Civil society research outfits Deliberation Journalism Media Research an
-5. **[Data for Black Lives](http://d4bl.org/)** (USA): mission score 0.1822. Most like DataKind, NYU Public Safety Lab.
+5. **[Data for Black Lives](http://d4bl.org/)** (USA): mission score 0.1811. Most like DataKind, NYU Public Safety Lab.
    - Data as protest. Data as accountability. Data as collective action. Data for Black Lives is a movement of activists, organizers, and mathematicians committed to the mission of using data science to create concrete and measurable change in the lives of Black people. Since the advent of computing, big
 
 Directory data: Civic Tech Field Guide (civictech.guide), CC BY 4.0.
