@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-08T19:08:41+00:00",
+ "generated_at": "2026-12-09T21:48:32+00:00",
  "model": "tfidf",
- "targets": 82,
- "candidates": 68,
+ "targets": 84,
+ "candidates": 70,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.318,
-    "recall_at_10": 0.608,
-    "targets": 79,
-    "pool": 64
+    "mrr": 0.316,
+    "recall_at_10": 0.593,
+    "targets": 81,
+    "pool": 66
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.1502,
+   "score": 0.147,
    "role": null,
-   "mission": 0.1502,
+   "mission": 0.147,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -66,9 +66,9 @@
   {
    "key": "cambiumlearninggroup",
    "name": "Cambium Learning Group",
-   "score": 0.139,
-   "role": 0.1722,
-   "mission": 0.1059,
+   "score": 0.1447,
+   "role": 0.1784,
+   "mission": 0.111,
    "like": [
     "Cambium Assessment",
     "Pearson",
@@ -90,12 +90,12 @@
   {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.131,
-   "role": 0.1346,
-   "mission": 0.1275,
+   "score": 0.1369,
+   "role": 0.137,
+   "mission": 0.1368,
    "like": [
-    "Mathematica",
     "Abt Global",
+    "Mathematica",
     "Brown University"
    ],
    "directory_only": false,
@@ -114,9 +114,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1267,
-   "role": 0.1548,
-   "mission": 0.0986,
+   "score": 0.1242,
+   "role": 0.1508,
+   "mission": 0.0976,
    "like": [
     "Prometheus",
     "Skylight",
@@ -138,9 +138,9 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1101,
-   "role": 0.1133,
-   "mission": 0.1068,
+   "score": 0.1084,
+   "role": 0.1127,
+   "mission": 0.1041,
    "like": [
     "The Education Trust",
     "Recidiviz",
@@ -167,9 +167,9 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.1025,
-   "role": 0.1454,
-   "mission": 0.0596,
+   "score": 0.1023,
+   "role": 0.143,
+   "mission": 0.0617,
    "like": [
     "Education Analytics",
     "ICF",
@@ -199,35 +199,11 @@
    ]
   },
   {
-   "key": "southernnewhampshireuniversity",
-   "name": "Southern New Hampshire University",
-   "score": 0.1004,
-   "role": 0.1118,
-   "mission": 0.089,
-   "like": [
-    "Cognia",
-    "Savvas Learning Company",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Learning Insights and Impact Consultant",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/learning-insights-and-impact-consultant-22127"
-    }
-   ]
-  },
-  {
    "key": "zocdoc",
    "name": "Zocdoc",
-   "score": 0.0995,
-   "role": 0.1373,
-   "mission": 0.0617,
+   "score": 0.0964,
+   "role": 0.1314,
+   "mission": 0.0614,
    "like": [
     "Headway",
     "Via",
@@ -257,15 +233,39 @@
    ]
   },
   {
+   "key": "southernnewhampshireuniversity",
+   "name": "Southern New Hampshire University",
+   "score": 0.0952,
+   "role": 0.1051,
+   "mission": 0.0853,
+   "like": [
+    "Cognia",
+    "Savvas Learning Company",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Learning Insights and Impact Consultant",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/learning-insights-and-impact-consultant-22127"
+    }
+   ]
+  },
+  {
    "key": "absorbsoftware",
    "name": "Absorb Software",
-   "score": 0.0873,
-   "role": 0.1332,
-   "mission": 0.0413,
+   "score": 0.0854,
+   "role": 0.1302,
+   "mission": 0.0407,
    "like": [
     "Environmental Defense Fund",
     "ICF",
-    "Panorama Education"
+    "Reuters"
    ],
    "directory_only": false,
    "excluded": null,
@@ -283,8 +283,8 @@
   {
    "key": "pureearth",
    "name": "Pure Earth",
-   "score": 0.0447,
-   "role": 0.0436,
+   "score": 0.0436,
+   "role": 0.0414,
    "mission": 0.0457,
    "like": [
     "Arnold Ventures",
@@ -314,9 +314,9 @@
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.318,
+   "score": 0.313,
    "role": null,
-   "mission": 0.318,
+   "mission": 0.313,
    "like": [
     "We the Action",
     "Prometheus"
@@ -331,9 +331,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.2884,
+   "score": 0.2891,
    "role": null,
-   "mission": 0.2884,
+   "mission": 0.2891,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -348,9 +348,9 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.246,
+   "score": 0.2471,
    "role": null,
-   "mission": 0.246,
+   "mission": 0.2471,
    "like": [
     "We the Action",
     "DataKind"
@@ -365,9 +365,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.2113,
+   "score": 0.2121,
    "role": null,
-   "mission": 0.2113,
+   "mission": 0.2121,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -382,9 +382,9 @@
   {
    "key": "dataforblacklives",
    "name": "Data for Black Lives",
-   "score": 0.1811,
+   "score": 0.181,
    "role": null,
-   "mission": 0.1811,
+   "mission": 0.181,
    "like": [
     "DataKind",
     "NYU Public Safety Lab"
@@ -399,6 +399,10 @@
  ],
  "set_aside": 2,
  "excluded": [
+  {
+   "name": "CACI International Inc",
+   "excluded": "defense contractor"
+  },
   {
    "name": "Booz Allen Hamilton",
    "excluded": "defense contractor"
