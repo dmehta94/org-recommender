@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-09T21:48:32+00:00",
+ "generated_at": "2026-12-10T23:37:24+00:00",
  "model": "tfidf",
  "targets": 84,
- "candidates": 70,
+ "candidates": 74,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.316,
-    "recall_at_10": 0.593,
+    "mrr": 0.315,
+    "recall_at_10": 0.543,
     "targets": 81,
-    "pool": 66
+    "pool": 70
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.147,
+   "score": 0.1466,
    "role": null,
-   "mission": 0.147,
+   "mission": 0.1466,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -66,9 +66,9 @@
   {
    "key": "cambiumlearninggroup",
    "name": "Cambium Learning Group",
-   "score": 0.1447,
+   "score": 0.1449,
    "role": 0.1784,
-   "mission": 0.111,
+   "mission": 0.1113,
    "like": [
     "Cambium Assessment",
     "Pearson",
@@ -90,12 +90,12 @@
   {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.1369,
-   "role": 0.137,
-   "mission": 0.1368,
+   "score": 0.1264,
+   "role": 0.1303,
+   "mission": 0.1224,
    "like": [
-    "Abt Global",
     "Mathematica",
+    "Vanderbilt University",
     "Brown University"
    ],
    "directory_only": false,
@@ -114,9 +114,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1242,
-   "role": 0.1508,
-   "mission": 0.0976,
+   "score": 0.1257,
+   "role": 0.1527,
+   "mission": 0.0988,
    "like": [
     "Prometheus",
     "Skylight",
@@ -136,11 +136,57 @@
    ]
   },
   {
+   "key": "standforchildrenleadershipcenter",
+   "name": "Stand for Children Leadership Center",
+   "score": 0.1136,
+   "role": null,
+   "mission": 0.1136,
+   "like": [
+    "Education Analytics",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Director of Data Solutions & Analytics, Center for High School Success (CHSS)",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38570/"
+    }
+   ]
+  },
+  {
+   "key": "teachingstrategies",
+   "name": "Teaching Strategies",
+   "score": 0.1117,
+   "role": null,
+   "mission": 0.1117,
+   "like": [
+    "Overdeck Family Foundation",
+    "Mathematica"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Associate Instructional Designer and Technical Writer (Remote)",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/associate-instructional-designer-and-technical-writer-remote-44893"
+    }
+   ]
+  },
+  {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1084,
-   "role": 0.1127,
-   "mission": 0.1041,
+   "score": 0.1081,
+   "role": 0.1131,
+   "mission": 0.1031,
    "like": [
     "The Education Trust",
     "Recidiviz",
@@ -165,83 +211,14 @@
    ]
   },
   {
-   "key": "flatironhealth",
-   "name": "Flatiron Health",
-   "score": 0.1023,
-   "role": 0.143,
-   "mission": 0.0617,
+   "key": "collectivehealth",
+   "name": "Collective Health",
+   "score": 0.1064,
+   "role": null,
+   "mission": 0.1064,
    "like": [
-    "Education Analytics",
-    "ICF",
-    "Figma"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 3,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Software Engineer",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38050/"
-    },
-    {
-     "title": "Lead Product Manager (Clinical Workflows)",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38049/"
-    },
-    {
-     "title": "Senior Product Designer, Global Evidence",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38051/"
-    }
-   ]
-  },
-  {
-   "key": "zocdoc",
-   "name": "Zocdoc",
-   "score": 0.0964,
-   "role": 0.1314,
-   "mission": 0.0614,
-   "like": [
-    "Headway",
-    "Via",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 3,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Data Scientist",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/37925/"
-    },
-    {
-     "title": "Director, Marketing Data Science",
-     "location": "New York, NY/Silicon Valley, CA/Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/37926/"
-    },
-    {
-     "title": "Senior Product Manager",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/37922/"
-    }
-   ]
-  },
-  {
-   "key": "southernnewhampshireuniversity",
-   "name": "Southern New Hampshire University",
-   "score": 0.0952,
-   "role": 0.1051,
-   "mission": 0.0853,
-   "like": [
-    "Cognia",
-    "Savvas Learning Company",
-    "ICF"
+    "Newsela",
+    "Reuters"
    ],
    "directory_only": false,
    "excluded": null,
@@ -250,18 +227,18 @@
    "readable": null,
    "examples": [
     {
-     "title": "Learning Insights and Impact Consultant",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/learning-insights-and-impact-consultant-22127"
+     "title": "Senior Product Marketing Manager",
+     "location": "San Francisco, CA/Lehi, UT/Plano, TX/Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38534/"
     }
    ]
   },
   {
    "key": "absorbsoftware",
    "name": "Absorb Software",
-   "score": 0.0854,
-   "role": 0.1302,
-   "mission": 0.0407,
+   "score": 0.0851,
+   "role": 0.1308,
+   "mission": 0.0393,
    "like": [
     "Environmental Defense Fund",
     "ICF",
@@ -281,31 +258,36 @@
    ]
   },
   {
-   "key": "pureearth",
-   "name": "Pure Earth",
-   "score": 0.0436,
-   "role": 0.0414,
-   "mission": 0.0457,
+   "key": "flatironhealth",
+   "name": "Flatiron Health",
+   "score": 0.1015,
+   "role": 0.1417,
+   "mission": 0.0613,
    "like": [
-    "Arnold Ventures",
-    "Harvard University",
-    "Blue Rose Research"
+    "ICF",
+    "Education Analytics",
+    "Figma"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "views disagree: a label here teaches the weight",
-   "postings": 2,
+   "postings": 3,
    "readable": null,
    "examples": [
     {
-     "title": "Data Scientist",
+     "title": "Senior Software Engineer",
      "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/37348/"
+     "url": "https://techjobsforgood.com/jobs/38050/"
     },
     {
-     "title": "Monitoring, Evaluation, and Learning (MEL) Manager",
+     "title": "Lead Product Manager (Clinical Workflows)",
      "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/37349/"
+     "url": "https://techjobsforgood.com/jobs/38049/"
+    },
+    {
+     "title": "Senior Product Designer, Global Evidence",
+     "location": "New York, NY",
+     "url": "https://techjobsforgood.com/jobs/38051/"
     }
    ]
   }
@@ -314,9 +296,9 @@
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.313,
+   "score": 0.314,
    "role": null,
-   "mission": 0.313,
+   "mission": 0.314,
    "like": [
     "We the Action",
     "Prometheus"
@@ -331,9 +313,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.2891,
+   "score": 0.2907,
    "role": null,
-   "mission": 0.2891,
+   "mission": 0.2907,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -348,12 +330,12 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.2471,
+   "score": 0.2485,
    "role": null,
-   "mission": 0.2471,
+   "mission": 0.2485,
    "like": [
     "We the Action",
-    "DataKind"
+    "Prometheus"
    ],
    "directory_only": true,
    "excluded": null,
@@ -365,9 +347,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.2121,
+   "score": 0.2123,
    "role": null,
-   "mission": 0.2121,
+   "mission": 0.2123,
    "like": [
     "Data & Society",
     "AI Now Institute"
