@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-10T23:37:24+00:00",
+ "generated_at": "2026-12-11T23:58:13+00:00",
  "model": "tfidf",
  "targets": 84,
- "candidates": 74,
+ "candidates": 82,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.315,
-    "recall_at_10": 0.543,
+    "mrr": 0.309,
+    "recall_at_10": 0.506,
     "targets": 81,
-    "pool": 70
+    "pool": 78
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.1466,
+   "score": 0.1447,
    "role": null,
-   "mission": 0.1466,
+   "mission": 0.1447,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -66,9 +66,9 @@
   {
    "key": "cambiumlearninggroup",
    "name": "Cambium Learning Group",
-   "score": 0.1449,
-   "role": 0.1784,
-   "mission": 0.1113,
+   "score": 0.138,
+   "role": 0.1696,
+   "mission": 0.1065,
    "like": [
     "Cambium Assessment",
     "Pearson",
@@ -90,9 +90,9 @@
   {
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
-   "score": 0.1264,
-   "role": 0.1303,
-   "mission": 0.1224,
+   "score": 0.1275,
+   "role": 0.1324,
+   "mission": 0.1226,
    "like": [
     "Mathematica",
     "Vanderbilt University",
@@ -114,9 +114,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1257,
-   "role": 0.1527,
-   "mission": 0.0988,
+   "score": 0.1234,
+   "role": 0.1505,
+   "mission": 0.0963,
    "like": [
     "Prometheus",
     "Skylight",
@@ -136,11 +136,35 @@
    ]
   },
   {
+   "key": "officeofthenewyorkstateattorneygeneral",
+   "name": "Office of the New York State Attorney General",
+   "score": 0.1166,
+   "role": 0.1228,
+   "mission": 0.1103,
+   "like": [
+    "J-PAL North America",
+    "ACLU",
+    "Mathematica"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Technologist: Evaluate Current & Emerging Technologies(6474)",
+     "location": "New York City",
+     "url": "https://techjobsforgood.com/jobs/38642/"
+    }
+   ]
+  },
+  {
    "key": "standforchildrenleadershipcenter",
    "name": "Stand for Children Leadership Center",
-   "score": 0.1136,
+   "score": 0.1126,
    "role": null,
-   "mission": 0.1136,
+   "mission": 0.1126,
    "like": [
     "Education Analytics",
     "ICF"
@@ -161,9 +185,9 @@
   {
    "key": "teachingstrategies",
    "name": "Teaching Strategies",
-   "score": 0.1117,
+   "score": 0.111,
    "role": null,
-   "mission": 0.1117,
+   "mission": 0.111,
    "like": [
     "Overdeck Family Foundation",
     "Mathematica"
@@ -184,9 +208,9 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1081,
-   "role": 0.1131,
-   "mission": 0.1031,
+   "score": 0.1075,
+   "role": 0.1134,
+   "mission": 0.1015,
    "like": [
     "The Education Trust",
     "Recidiviz",
@@ -211,34 +235,11 @@
    ]
   },
   {
-   "key": "collectivehealth",
-   "name": "Collective Health",
-   "score": 0.1064,
-   "role": null,
-   "mission": 0.1064,
-   "like": [
-    "Newsela",
-    "Reuters"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Product Marketing Manager",
-     "location": "San Francisco, CA/Lehi, UT/Plano, TX/Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38534/"
-    }
-   ]
-  },
-  {
    "key": "absorbsoftware",
    "name": "Absorb Software",
-   "score": 0.0851,
-   "role": 0.1308,
-   "mission": 0.0393,
+   "score": 0.0856,
+   "role": 0.1305,
+   "mission": 0.0408,
    "like": [
     "Environmental Defense Fund",
     "ICF",
@@ -260,12 +261,12 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.1015,
-   "role": 0.1417,
-   "mission": 0.0613,
+   "score": 0.1019,
+   "role": 0.1429,
+   "mission": 0.0609,
    "like": [
     "ICF",
-    "Education Analytics",
+    "Mathematica",
     "Figma"
    ],
    "directory_only": false,
@@ -296,9 +297,9 @@
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.314,
+   "score": 0.3143,
    "role": null,
-   "mission": 0.314,
+   "mission": 0.3143,
    "like": [
     "We the Action",
     "Prometheus"
@@ -313,9 +314,9 @@
   {
    "key": "newyorklawyersforthepublicinterest",
    "name": "New York Lawyers for the Public Interest",
-   "score": 0.2907,
+   "score": 0.2915,
    "role": null,
-   "mission": 0.2907,
+   "mission": 0.2915,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -330,9 +331,9 @@
   {
    "key": "dosomethingorg",
    "name": "DoSomething.org",
-   "score": 0.2485,
+   "score": 0.2482,
    "role": null,
-   "mission": 0.2485,
+   "mission": 0.2482,
    "like": [
     "We the Action",
     "Prometheus"
@@ -347,9 +348,9 @@
   {
    "key": "centerfornewstechnologyinnovation",
    "name": "Center for News, Technology & Innovation",
-   "score": 0.2123,
+   "score": 0.2115,
    "role": null,
-   "mission": 0.2123,
+   "mission": 0.2115,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -364,9 +365,9 @@
   {
    "key": "dataforblacklives",
    "name": "Data for Black Lives",
-   "score": 0.181,
+   "score": 0.1797,
    "role": null,
-   "mission": 0.181,
+   "mission": 0.1797,
    "like": [
     "DataKind",
     "NYU Public Safety Lab"
@@ -381,6 +382,14 @@
  ],
  "set_aside": 2,
  "excluded": [
+  {
+   "name": "Success Academy Charter Schools",
+   "excluded": "charter or private school"
+  },
+  {
+   "name": "Ascend Learning",
+   "excluded": "charter or private school"
+  },
   {
    "name": "CACI International Inc",
    "excluded": "defense contractor"
