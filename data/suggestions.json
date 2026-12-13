@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:46:44+00:00",
+ "generated_at": "2026-12-13T22:21:40+00:00",
  "model": "tfidf",
  "targets": 85,
  "candidates": 82,
@@ -43,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.145,
+   "score": 0.1449,
    "role": null,
-   "mission": 0.145,
+   "mission": 0.1449,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -91,8 +91,8 @@
    "key": "nationalassociationofmedicaiddirectors",
    "name": "National Association of Medicaid Directors",
    "score": 0.1275,
-   "role": 0.1323,
-   "mission": 0.1226,
+   "role": 0.1324,
+   "mission": 0.1227,
    "like": [
     "Mathematica",
     "Vanderbilt University",
@@ -114,9 +114,9 @@
   {
    "key": "equalpublicbenefitcorp",
    "name": "eQual Public Benefit Corp.",
-   "score": 0.1228,
+   "score": 0.1227,
    "role": 0.1497,
-   "mission": 0.0959,
+   "mission": 0.0957,
    "like": [
     "Prometheus",
     "Skylight",
@@ -138,9 +138,9 @@
   {
    "key": "officeofthenewyorkstateattorneygeneral",
    "name": "Office of the New York State Attorney General",
-   "score": 0.1167,
+   "score": 0.117,
    "role": 0.1228,
-   "mission": 0.1105,
+   "mission": 0.1111,
    "like": [
     "J-PAL North America",
     "ACLU",
@@ -162,9 +162,9 @@
   {
    "key": "standforchildrenleadershipcenter",
    "name": "Stand for Children Leadership Center",
-   "score": 0.1128,
+   "score": 0.1134,
    "role": null,
-   "mission": 0.1128,
+   "mission": 0.1134,
    "like": [
     "Education Analytics",
     "ICF"
@@ -208,7 +208,7 @@
   {
    "key": "newyorkcityindependentbudgetoffice",
    "name": "New York City Independent Budget Office",
-   "score": 0.1074,
+   "score": 0.1075,
    "role": 0.1134,
    "mission": 0.1015,
    "like": [
@@ -237,9 +237,9 @@
   {
    "key": "absorbsoftware",
    "name": "Absorb Software",
-   "score": 0.0859,
+   "score": 0.0858,
    "role": 0.1304,
-   "mission": 0.0414,
+   "mission": 0.0412,
    "like": [
     "Environmental Defense Fund",
     "ICF",
@@ -261,12 +261,12 @@
   {
    "key": "flatironhealth",
    "name": "Flatiron Health",
-   "score": 0.1019,
-   "role": 0.1427,
-   "mission": 0.0612,
+   "score": 0.1024,
+   "role": 0.1431,
+   "mission": 0.0618,
    "like": [
     "ICF",
-    "Mathematica",
+    "Education Analytics",
     "Figma"
    ],
    "directory_only": false,
@@ -297,9 +297,9 @@
   {
    "key": "probononet",
    "name": "Pro Bono Net",
-   "score": 0.3144,
+   "score": 0.3145,
    "role": null,
-   "mission": 0.3144,
+   "mission": 0.3145,
    "like": [
     "We the Action",
     "Prometheus"
@@ -365,9 +365,9 @@
   {
    "key": "dataforblacklives",
    "name": "Data for Black Lives",
-   "score": 0.1797,
+   "score": 0.1796,
    "role": null,
-   "mission": 0.1797,
+   "mission": 0.1796,
    "like": [
     "DataKind",
     "NYU Public Safety Lab"
