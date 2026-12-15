@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-07T20:18:30+00:00",
+ "fetched_at": "2026-12-15T02:54:15+00:00",
  "filter_version": 2,
  "source": "Civic Tech Field Guide (civictech.guide), CC BY 4.0",
- "projects_read": 13556,
+ "projects_read": 13642,
  "employers": {
   "Digital Credentials Commons": {
    "website": "https://digitalcredentials.mit.edu/",
@@ -727,11 +727,12 @@
   "NYU Public Safety Lab": {
    "website": "https://publicsafetylab.org/",
    "place": "New York",
-   "about": "Using data + social science to support communities' efforts to improve equity and efficiency in public safety outcomes Academia Data science for social good Open justice Research and policy centers",
+   "about": "Using data + social science to support communities' efforts to improve equity and efficiency in public safety outcomes Academia Data science for social good Open justice Public Safety and Law Enforcement Research and policy centers",
    "categories": [
     "Academia",
     "Data science for social good",
     "Open justice",
+    "Public Safety and Law Enforcement",
     "Research and policy centers"
    ],
    "org_type": "Academic / research organization",
@@ -4682,7 +4683,7 @@
   },
   "TechSoup": {
    "website": "https://www.techsoup.org/",
-   "place": "San Francisco",
+   "place": "San Francisco, San Francisco",
    "about": "TechSoup equips changemakers with transformative technology solutions and skills they need to improve lives globally and locally. Adjacent Fields Civic tech catalogs Emerging Tech report orgs Learn about civic tech Nonprofit tech Tech for public challenges",
    "categories": [
     "Adjacent Fields",

@@ -1,24 +1,17 @@
 {
- "generated_at": "2026-12-13T23:11:41+00:00",
+ "generated_at": "2026-12-15T02:54:21+00:00",
  "model": "tfidf",
- "targets": 85,
- "candidates": 82,
+ "targets": 86,
+ "candidates": 85,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.308,
+    "mrr": 0.282,
     "recall_at_10": 0.524,
-    "targets": 82,
-    "pool": 78
-   },
-   {
-    "model": "embed",
-    "mrr": 0.294,
-    "recall_at_10": 0.549,
-    "targets": 82,
-    "pool": 78
+    "targets": 84,
+    "pool": 81
    }
   ],
   "labels": [
@@ -50,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.1449,
+   "score": 0.1395,
    "role": null,
-   "mission": 0.1449,
+   "mission": 0.1395,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -71,15 +64,15 @@
    ]
   },
   {
-   "key": "cambiumlearninggroup",
-   "name": "Cambium Learning Group",
-   "score": 0.1381,
-   "role": 0.1695,
-   "mission": 0.1067,
+   "key": "nycindependentbudgetoffice",
+   "name": "NYC Independent Budget Office",
+   "score": 0.1307,
+   "role": 0.1511,
+   "mission": 0.1104,
    "like": [
-    "Cambium Assessment",
-    "Pearson",
-    "Cognia"
+    "J-PAL North America",
+    "ICF",
+    "NYU"
    ],
    "directory_only": false,
    "excluded": null,
@@ -88,66 +81,18 @@
    "readable": null,
    "examples": [
     {
-     "title": "Psychometrician",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/psychometrician-43497"
-    }
-   ]
-  },
-  {
-   "key": "nationalassociationofmedicaiddirectors",
-   "name": "National Association of Medicaid Directors",
-   "score": 0.1275,
-   "role": 0.1324,
-   "mission": 0.1227,
-   "like": [
-    "Mathematica",
-    "Vanderbilt University",
-    "Brown University"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Policy Analyst – State Programming (Term Limited)",
-     "location": "Washington, DC",
-     "url": "https://techjobsforgood.com/jobs/37775/"
-    }
-   ]
-  },
-  {
-   "key": "equalpublicbenefitcorp",
-   "name": "eQual Public Benefit Corp.",
-   "score": 0.1227,
-   "role": 0.1497,
-   "mission": 0.0957,
-   "like": [
-    "Prometheus",
-    "Skylight",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Full Stack Software & Data Engineer",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/37413/"
+     "title": "Data Manager",
+     "location": "New York, New York, USA",
+     "url": "https://jobs.cityandstateny.com/jobs/659764454-data-manager-at-nyc-independent-budget-office"
     }
    ]
   },
   {
    "key": "officeofthenewyorkstateattorneygeneral",
    "name": "Office of the New York State Attorney General",
-   "score": 0.117,
-   "role": 0.1228,
-   "mission": 0.1111,
+   "score": 0.1167,
+   "role": 0.1237,
+   "mission": 0.1097,
    "like": [
     "J-PAL North America",
     "ACLU",
@@ -160,7 +105,7 @@
    "readable": null,
    "examples": [
     {
-     "title": "Technologist: Evaluate Current & Emerging Technologies(6474)",
+     "title": "Technologist: Evaluate Current & Emerging Technologies (6474)",
      "location": "New York, NY",
      "url": "https://techjobsforgood.com/jobs/38642/"
     }
@@ -169,9 +114,9 @@
   {
    "key": "standforchildrenleadershipcenter",
    "name": "Stand for Children Leadership Center",
-   "score": 0.1134,
+   "score": 0.1147,
    "role": null,
-   "mission": 0.1134,
+   "mission": 0.1147,
    "like": [
     "Education Analytics",
     "ICF"
@@ -192,9 +137,9 @@
   {
    "key": "teachingstrategies",
    "name": "Teaching Strategies",
-   "score": 0.1112,
+   "score": 0.1134,
    "role": null,
-   "mission": 0.1112,
+   "mission": 0.1134,
    "like": [
     "Overdeck Family Foundation",
     "Mathematica"
@@ -213,44 +158,113 @@
    ]
   },
   {
-   "key": "newyorkcityindependentbudgetoffice",
-   "name": "New York City Independent Budget Office",
-   "score": 0.1075,
-   "role": 0.1134,
-   "mission": 0.1015,
+   "key": "collectivehealth",
+   "name": "Collective Health",
+   "score": 0.1016,
+   "role": null,
+   "mission": 0.1016,
    "like": [
-    "The Education Trust",
-    "Recidiviz",
-    "Mathematica"
+    "Newsela",
+    "NYU"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "top score",
-   "postings": 2,
+   "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Housing Budget and Policy Analyst",
-     "location": "New York City",
-     "url": "https://jobs.cityandstateny.com/jobs/650858364-housing-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
-    },
-    {
-     "title": "Public Safety Budget and Policy Analyst",
-     "location": "New York City",
-     "url": "https://jobs.cityandstateny.com/jobs/650856151-public-safety-budget-and-policy-analyst-at-new-york-city-independent-budget-office"
+     "title": "Senior Product Marketing Manager",
+     "location": "San Francisco, CA/Lehi, UT/Plano, TX/Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38534/"
     }
    ]
   },
   {
-   "key": "absorbsoftware",
-   "name": "Absorb Software",
-   "score": 0.0858,
-   "role": 0.1304,
-   "mission": 0.0412,
+   "key": "coleridge",
+   "name": "Coleridge",
+   "score": 0.0936,
+   "role": null,
+   "mission": 0.0936,
    "like": [
-    "Environmental Defense Fund",
+    "NYU",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "VP Products and Services",
+     "location": "Remote (US) / Washington, DC (preferred)",
+     "url": "https://techjobsforgood.com/jobs/38613/"
+    }
+   ]
+  },
+  {
+   "key": "georgewashingtonuniversity",
+   "name": "George Washington University",
+   "score": 0.0926,
+   "role": 0.1173,
+   "mission": 0.0678,
+   "like": [
+    "Arnold Ventures",
+    "Northwell Health",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Metadata & Assessment Specialist",
+     "location": "Washington, DC",
+     "url": "https://www.edtech.com/jobs/metadata-assessment-specialist-71394"
+    }
+   ]
+  },
+  {
+   "key": "foundationforcaliforniacommunitycolleges",
+   "name": "Foundation for California Community Colleges",
+   "score": 0.0739,
+   "role": 0.0951,
+   "mission": 0.0526,
+   "like": [
+    "Child Trends",
     "ICF",
-    "Reuters"
+    "Code for America"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 2,
+   "readable": null,
+   "examples": [
+    {
+     "title": "C2C Forward Fellow, Data Infrastructure – Security Engineer",
+     "location": "Remote (CA only)",
+     "url": "https://techjobsforgood.com/jobs/38643/"
+    },
+    {
+     "title": "C2C Forward Fellow, Data Infrastructure - Security Architect",
+     "location": "Remote (CA only)",
+     "url": "https://techjobsforgood.com/jobs/38646/"
+    }
+   ]
+  },
+  {
+   "key": "joviafinancialcreditunion",
+   "name": "Jovia Financial Credit Union",
+   "score": 0.0746,
+   "role": 0.1072,
+   "mission": 0.042,
+   "like": [
+    "McGraw Hill",
+    "ICF"
    ],
    "directory_only": false,
    "excluded": null,
@@ -259,122 +273,37 @@
    "readable": null,
    "examples": [
     {
-     "title": "Billing Operations Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/billing-operations-analyst-15673"
-    }
-   ]
-  },
-  {
-   "key": "flatironhealth",
-   "name": "Flatiron Health",
-   "score": 0.1024,
-   "role": 0.1431,
-   "mission": 0.0618,
-   "like": [
-    "ICF",
-    "Education Analytics",
-    "Figma"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 3,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Software Engineer",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38050/"
-    },
-    {
-     "title": "Lead Product Manager (Clinical Workflows)",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38049/"
-    },
-    {
-     "title": "Senior Product Designer, Global Evidence",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38051/"
+     "title": "Learning Operations Analyst",
+     "location": "Westbury, NY",
+     "url": "https://www.edtech.com/jobs/learning-operations-analyst-45832"
     }
    ]
   }
  ],
  "directory_suggestions": [
   {
-   "key": "probononet",
-   "name": "Pro Bono Net",
-   "score": 0.3145,
+   "key": "techies4reproductivejusticet4rj",
+   "name": "Techies 4 Reproductive Justice (T4RJ)",
+   "score": 0.1763,
    "role": null,
-   "mission": 0.3145,
+   "mission": 0.1763,
    "like": [
-    "We the Action",
-    "Prometheus"
+    "Prometheus",
+    "We the Action"
    ],
    "directory_only": true,
    "excluded": null,
    "why": "Civic Tech Field Guide directory",
-   "website": "https://www.probono.net/network/",
-   "place": "New York",
-   "about": "Volunteer lawyers and legal aid advocates increasing access to justice From connecting attorneys to those most in need, to creating legal tools to help individuals advocate for themselves, we make the law work for the many and not the few. Legal tech Pro bono and volunteer Resource matching and shar"
-  },
-  {
-   "key": "newyorklawyersforthepublicinterest",
-   "name": "New York Lawyers for the Public Interest",
-   "score": 0.2916,
-   "role": null,
-   "mission": 0.2916,
-   "like": [
-    "We the Action",
-    "Legal Advocates for Safe Science and Technology (LASST)"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.nylpi.org/",
-   "place": "New York",
-   "about": "Our committed staff of lawyers, community organizers, policy experts, and other advocates combine forces with 80 member firms, 900 pro bono attorneys, and thousands of community members. Legal tech Pro bono and volunteer"
-  },
-  {
-   "key": "dosomethingorg",
-   "name": "DoSomething.org",
-   "score": 0.2483,
-   "role": null,
-   "mission": 0.2483,
-   "like": [
-    "We the Action",
-    "Prometheus"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.dosomething.org/",
-   "place": "New York",
-   "about": "Largest organization for social change volunteers and community service, with 6,000,000 members and counting. Advocacy tech Campaign tools Pro bono and volunteer The Tech"
-  },
-  {
-   "key": "centerfornewstechnologyinnovation",
-   "name": "Center for News, Technology & Innovation",
-   "score": 0.2116,
-   "role": null,
-   "mission": 0.2116,
-   "like": [
-    "Data & Society",
-    "AI Now Institute"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://innovating.news/",
+   "website": "https://techies4rj.org/",
    "place": "USA",
-   "about": "The Center for News, Technology & Innovation will provide issue primers with research and legislative activity from around the world and host deliberative discussions among thought leaders in journalism, technology, and policy. Civil society research outfits Deliberation Journalism Media Research an"
+   "about": "A hub of technologists dedicated to building technology for Reproductive Justice Techies for Reproductive Justice is a coalition space for reproductive justice-minded technologists to convene to build connection, trust, tech literacy, and capacity within the abortion access movement and across value"
   },
   {
    "key": "dataforblacklives",
    "name": "Data for Black Lives",
-   "score": 0.1796,
+   "score": 0.1726,
    "role": null,
-   "mission": 0.1796,
+   "mission": 0.1726,
    "like": [
     "DataKind",
     "NYU Public Safety Lab"
@@ -385,9 +314,60 @@
    "website": "http://d4bl.org/",
    "place": "USA",
    "about": "Data as protest. Data as accountability. Data as collective action. Data for Black Lives is a movement of activists, organizers, and mathematicians committed to the mission of using data science to create concrete and measurable change in the lives of Black people. Since the advent of computing, big"
+  },
+  {
+   "key": "manhattaninstituteforpolicyresearch",
+   "name": "Manhattan Institute for Policy Research",
+   "score": 0.1697,
+   "role": null,
+   "mission": 0.1697,
+   "like": [
+    "AI Now Institute",
+    "Data & Society"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.manhattan-institute.org/",
+   "place": "New York",
+   "about": "Manhattan Institute works to keep America and its great cities prosperous, safe, and free. Learn about civic tech Research and policy centers The People"
+  },
+  {
+   "key": "projectliberty",
+   "name": "Project Liberty",
+   "score": 0.1696,
+   "role": null,
+   "mission": 0.1696,
+   "like": [
+    "Data & Society",
+    "AI Now Institute"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.projectliberty.io/",
+   "place": "New York",
+   "about": "Project Liberty is advancing responsible development of the internet, designed and governed for the common good. Project Liberty is an initiative that aims to build solutions to help people take back control of their digital lives by reclaiming a voice, choice, and stake in a better internet. It is "
+  },
+  {
+   "key": "socialscienceresearchcouncilssrc",
+   "name": "Social Science Research Council (SSRC)",
+   "score": 0.1644,
+   "role": null,
+   "mission": 0.1644,
+   "like": [
+    "NYU Public Safety Lab",
+    "Data & Society"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.ssrc.org/",
+   "place": "Brooklyn",
+   "about": "100 years of social and behavioral science in the public interest Academia Research and policy centers"
   }
  ],
- "set_aside": 2,
+ "set_aside": 15,
  "excluded": [
   {
    "name": "Success Academy Charter Schools",

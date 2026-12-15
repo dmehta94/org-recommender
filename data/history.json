@@ -4,7 +4,8 @@
   "2026-W50"
  ],
  "acluofthedistrictofcolumbia": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "ainowinstitute": [
   "2026-W48"
@@ -20,14 +21,19 @@
  "centralreach": [
   "2026-W48"
  ],
+ "coleridge": [
+  "2026-W51"
+ ],
  "collectivehealth": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "creatoriq": [
   "2026-W48"
  ],
  "dataforblacklives": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "dosomethingorg": [
   "2026-W49",
@@ -51,11 +57,18 @@
   "2026-W49",
   "2026-W50"
  ],
+ "foundationforcaliforniacommunitycolleges": [
+  "2026-W51"
+ ],
  "georgewashingtonuniversity": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "inotiv": [
   "2026-W48"
+ ],
+ "joviafinancialcreditunion": [
+  "2026-W51"
  ],
  "legaladvocatesforsafescienceandtechnologylasst": [
   "2026-W48"
@@ -65,6 +78,9 @@
  ],
  "lmi": [
   "2026-W48"
+ ],
+ "manhattaninstituteforpolicyresearch": [
+  "2026-W51"
  ],
  "medlineindustrieslp": [
   "2026-W48"
@@ -84,15 +100,22 @@
   "2026-W49",
   "2026-W50"
  ],
+ "nycindependentbudgetoffice": [
+  "2026-W51"
+ ],
  "nyupublicsafetylab": [
   "2026-W48"
  ],
  "officeofthenewyorkstateattorneygeneral": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "probononet": [
   "2026-W49",
   "2026-W50"
+ ],
+ "projectliberty": [
+  "2026-W51"
  ],
  "prometheus": [
   "2026-W48"
@@ -113,12 +136,16 @@
  "savvaslearningcompany": [
   "2026-W48"
  ],
+ "socialscienceresearchcouncilssrc": [
+  "2026-W51"
+ ],
  "southernnewhampshireuniversity": [
   "2026-W49",
   "2026-W50"
  ],
  "standforchildrenleadershipcenter": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "stride": [
   "2026-W48"
@@ -127,11 +154,15 @@
   "2026-W49"
  ],
  "teachingstrategies": [
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
  "techforpalestine": [
   "2026-W48",
   "2026-W49"
+ ],
+ "techies4reproductivejusticet4rj": [
+  "2026-W51"
  ],
  "theuniversityofarizona": [
   "2026-W48"
