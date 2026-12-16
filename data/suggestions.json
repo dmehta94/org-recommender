@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-15T02:54:21+00:00",
+ "generated_at": "2026-12-16T02:41:03+00:00",
  "model": "tfidf",
  "targets": 86,
- "candidates": 85,
+ "candidates": 92,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.282,
-    "recall_at_10": 0.524,
-    "targets": 84,
-    "pool": 81
+    "mrr": 0.275,
+    "recall_at_10": 0.482,
+    "targets": 85,
+    "pool": 88
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.1395,
+   "score": 0.139,
    "role": null,
-   "mission": 0.1395,
+   "mission": 0.139,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -66,12 +66,12 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1307,
-   "role": 0.1511,
-   "mission": 0.1104,
+   "score": 0.1286,
+   "role": 0.1487,
+   "mission": 0.1085,
    "like": [
-    "J-PAL North America",
     "ICF",
+    "J-PAL North America",
     "NYU"
    ],
    "directory_only": false,
@@ -90,9 +90,9 @@
   {
    "key": "officeofthenewyorkstateattorneygeneral",
    "name": "Office of the New York State Attorney General",
-   "score": 0.1167,
-   "role": 0.1237,
-   "mission": 0.1097,
+   "score": 0.1255,
+   "role": 0.123,
+   "mission": 0.1281,
    "like": [
     "J-PAL North America",
     "ACLU",
@@ -114,9 +114,9 @@
   {
    "key": "standforchildrenleadershipcenter",
    "name": "Stand for Children Leadership Center",
-   "score": 0.1147,
+   "score": 0.1144,
    "role": null,
-   "mission": 0.1147,
+   "mission": 0.1144,
    "like": [
     "Education Analytics",
     "ICF"
@@ -135,11 +135,34 @@
    ]
   },
   {
+   "key": "kansasstateuniversity",
+   "name": "Kansas State University",
+   "score": 0.1125,
+   "role": 0.1084,
+   "mission": 0.1166,
+   "like": [
+    "The University of Arizona",
+    "NYU"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Admissions Evaluator I",
+     "location": "Manhattan, KS",
+     "url": "https://www.edtech.com/jobs/admissions-evaluator-i-1942"
+    }
+   ]
+  },
+  {
    "key": "teachingstrategies",
    "name": "Teaching Strategies",
-   "score": 0.1134,
+   "score": 0.1121,
    "role": null,
-   "mission": 0.1134,
+   "mission": 0.1121,
    "like": [
     "Overdeck Family Foundation",
     "Mathematica"
@@ -160,9 +183,9 @@
   {
    "key": "collectivehealth",
    "name": "Collective Health",
-   "score": 0.1016,
+   "score": 0.1,
    "role": null,
-   "mission": 0.1016,
+   "mission": 0.1,
    "like": [
     "Newsela",
     "NYU"
@@ -181,58 +204,40 @@
    ]
   },
   {
-   "key": "coleridge",
-   "name": "Coleridge",
-   "score": 0.0936,
-   "role": null,
-   "mission": 0.0936,
+   "key": "instructure",
+   "name": "Instructure",
+   "score": 0.0973,
+   "role": 0.1332,
+   "mission": 0.0615,
    "like": [
-    "NYU",
-    "ICF"
+    "Cognia",
+    "ICF",
+    "McGraw Hill"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "top score",
-   "postings": 1,
+   "postings": 2,
    "readable": null,
    "examples": [
     {
-     "title": "VP Products and Services",
-     "location": "Remote (US) / Washington, DC (preferred)",
-     "url": "https://techjobsforgood.com/jobs/38613/"
-    }
-   ]
-  },
-  {
-   "key": "georgewashingtonuniversity",
-   "name": "George Washington University",
-   "score": 0.0926,
-   "role": 0.1173,
-   "mission": 0.0678,
-   "like": [
-    "Arnold Ventures",
-    "Northwell Health",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
+     "title": "Customer Service Operations Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541"
+    },
     {
-     "title": "Metadata & Assessment Specialist",
-     "location": "Washington, DC",
-     "url": "https://www.edtech.com/jobs/metadata-assessment-specialist-71394"
+     "title": "HRIS Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/hris-analyst-66053"
     }
    ]
   },
   {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0739,
-   "role": 0.0951,
-   "mission": 0.0526,
+   "score": 0.0733,
+   "role": 0.0945,
+   "mission": 0.0521,
    "like": [
     "Child Trends",
     "ICF",
@@ -257,13 +262,14 @@
    ]
   },
   {
-   "key": "joviafinancialcreditunion",
-   "name": "Jovia Financial Credit Union",
-   "score": 0.0746,
-   "role": 0.1072,
-   "mission": 0.042,
+   "key": "georgewashingtonuniversity",
+   "name": "George Washington University",
+   "score": 0.0898,
+   "role": 0.1182,
+   "mission": 0.0613,
    "like": [
-    "McGraw Hill",
+    "Arnold Ventures",
+    "Reuters",
     "ICF"
    ],
    "directory_only": false,
@@ -273,9 +279,9 @@
    "readable": null,
    "examples": [
     {
-     "title": "Learning Operations Analyst",
-     "location": "Westbury, NY",
-     "url": "https://www.edtech.com/jobs/learning-operations-analyst-45832"
+     "title": "Metadata & Assessment Specialist",
+     "location": "Washington, DC",
+     "url": "https://www.edtech.com/jobs/metadata-assessment-specialist-71394"
     }
    ]
   }
@@ -284,9 +290,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1763,
+   "score": 0.1764,
    "role": null,
-   "mission": 0.1763,
+   "mission": 0.1764,
    "like": [
     "Prometheus",
     "We the Action"
@@ -316,28 +322,11 @@
    "about": "Data as protest. Data as accountability. Data as collective action. Data for Black Lives is a movement of activists, organizers, and mathematicians committed to the mission of using data science to create concrete and measurable change in the lives of Black people. Since the advent of computing, big"
   },
   {
-   "key": "manhattaninstituteforpolicyresearch",
-   "name": "Manhattan Institute for Policy Research",
+   "key": "projectliberty",
+   "name": "Project Liberty",
    "score": 0.1697,
    "role": null,
    "mission": 0.1697,
-   "like": [
-    "AI Now Institute",
-    "Data & Society"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.manhattan-institute.org/",
-   "place": "New York",
-   "about": "Manhattan Institute works to keep America and its great cities prosperous, safe, and free. Learn about civic tech Research and policy centers The People"
-  },
-  {
-   "key": "projectliberty",
-   "name": "Project Liberty",
-   "score": 0.1696,
-   "role": null,
-   "mission": 0.1696,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -350,11 +339,28 @@
    "about": "Project Liberty is advancing responsible development of the internet, designed and governed for the common good. Project Liberty is an initiative that aims to build solutions to help people take back control of their digital lives by reclaiming a voice, choice, and stake in a better internet. It is "
   },
   {
+   "key": "manhattaninstituteforpolicyresearch",
+   "name": "Manhattan Institute for Policy Research",
+   "score": 0.1692,
+   "role": null,
+   "mission": 0.1692,
+   "like": [
+    "AI Now Institute",
+    "Data & Society"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.manhattan-institute.org/",
+   "place": "New York",
+   "about": "Manhattan Institute works to keep America and its great cities prosperous, safe, and free. Learn about civic tech Research and policy centers The People"
+  },
+  {
    "key": "socialscienceresearchcouncilssrc",
    "name": "Social Science Research Council (SSRC)",
-   "score": 0.1644,
+   "score": 0.1645,
    "role": null,
-   "mission": 0.1644,
+   "mission": 0.1645,
    "like": [
     "NYU Public Safety Lab",
     "Data & Society"
