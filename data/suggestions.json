@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:41:03+00:00",
+ "generated_at": "2026-12-16T17:38:26+00:00",
  "model": "tfidf",
  "targets": 86,
  "candidates": 92,
@@ -8,8 +8,8 @@
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.275,
-    "recall_at_10": 0.482,
+    "mrr": 0.254,
+    "recall_at_10": 0.459,
     "targets": 85,
     "pool": 88
    }
@@ -66,8 +66,8 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1286,
-   "role": 0.1487,
+   "score": 0.1285,
+   "role": 0.1486,
    "mission": 0.1085,
    "like": [
     "ICF",
@@ -90,8 +90,8 @@
   {
    "key": "officeofthenewyorkstateattorneygeneral",
    "name": "Office of the New York State Attorney General",
-   "score": 0.1255,
-   "role": 0.123,
+   "score": 0.1254,
+   "role": 0.1226,
    "mission": 0.1281,
    "like": [
     "J-PAL North America",
@@ -139,7 +139,7 @@
    "name": "Kansas State University",
    "score": 0.1125,
    "role": 0.1084,
-   "mission": 0.1166,
+   "mission": 0.1165,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -206,9 +206,9 @@
   {
    "key": "instructure",
    "name": "Instructure",
-   "score": 0.0973,
-   "role": 0.1332,
-   "mission": 0.0615,
+   "score": 0.0972,
+   "role": 0.133,
+   "mission": 0.0613,
    "like": [
     "Cognia",
     "ICF",
@@ -264,8 +264,8 @@
   {
    "key": "georgewashingtonuniversity",
    "name": "George Washington University",
-   "score": 0.0898,
-   "role": 0.1182,
+   "score": 0.0896,
+   "role": 0.1178,
    "mission": 0.0613,
    "like": [
     "Arnold Ventures",
@@ -290,9 +290,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1764,
+   "score": 0.1765,
    "role": null,
-   "mission": 0.1764,
+   "mission": 0.1765,
    "like": [
     "Prometheus",
     "We the Action"
@@ -324,9 +324,9 @@
   {
    "key": "projectliberty",
    "name": "Project Liberty",
-   "score": 0.1697,
+   "score": 0.1698,
    "role": null,
-   "mission": 0.1697,
+   "mission": 0.1698,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -341,9 +341,9 @@
   {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1692,
+   "score": 0.1691,
    "role": null,
-   "mission": 0.1692,
+   "mission": 0.1691,
    "like": [
     "AI Now Institute",
     "Data & Society"
