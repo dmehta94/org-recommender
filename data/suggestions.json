@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-17T13:50:43+00:00",
+ "generated_at": "2026-12-18T13:27:20+00:00",
  "model": "tfidf",
- "targets": 87,
- "candidates": 94,
+ "targets": 89,
+ "candidates": 95,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
     "mrr": 0.26,
-    "recall_at_10": 0.442,
-    "targets": 86,
-    "pool": 90
+    "recall_at_10": 0.471,
+    "targets": 87,
+    "pool": 91
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.1394,
+   "score": 0.1396,
    "role": null,
-   "mission": 0.1394,
+   "mission": 0.1396,
    "like": [
     "ACLU",
     "Education Analytics"
@@ -66,9 +66,9 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1276,
-   "role": 0.1471,
-   "mission": 0.1082,
+   "score": 0.127,
+   "role": 0.1459,
+   "mission": 0.1081,
    "like": [
     "ICF",
     "J-PAL North America",
@@ -90,9 +90,9 @@
   {
    "key": "officeofthenewyorkstateattorneygeneral",
    "name": "Office of the New York State Attorney General",
-   "score": 0.1242,
-   "role": 0.1212,
-   "mission": 0.1273,
+   "score": 0.1243,
+   "role": 0.1211,
+   "mission": 0.1275,
    "like": [
     "J-PAL North America",
     "ACLU",
@@ -114,9 +114,9 @@
   {
    "key": "standforchildrenleadershipcenter",
    "name": "Stand for Children Leadership Center",
-   "score": 0.1147,
+   "score": 0.1139,
    "role": null,
-   "mission": 0.1147,
+   "mission": 0.1139,
    "like": [
     "Education Analytics",
     "ICF"
@@ -137,9 +137,9 @@
   {
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
-   "score": 0.1127,
-   "role": 0.1084,
-   "mission": 0.117,
+   "score": 0.1126,
+   "role": 0.1086,
+   "mission": 0.1165,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -160,9 +160,9 @@
   {
    "key": "teachingstrategies",
    "name": "Teaching Strategies",
-   "score": 0.1108,
+   "score": 0.1116,
    "role": null,
-   "mission": 0.1108,
+   "mission": 0.1116,
    "like": [
     "Overdeck Family Foundation",
     "Mathematica"
@@ -183,9 +183,9 @@
   {
    "key": "collectivehealth",
    "name": "Collective Health",
-   "score": 0.1005,
+   "score": 0.1006,
    "role": null,
-   "mission": 0.1005,
+   "mission": 0.1006,
    "like": [
     "Newsela",
     "NYU"
@@ -206,8 +206,8 @@
   {
    "key": "instructure",
    "name": "Instructure",
-   "score": 0.0965,
-   "role": 0.1318,
+   "score": 0.0966,
+   "role": 0.1319,
    "mission": 0.0612,
    "like": [
     "Cognia",
@@ -233,11 +233,35 @@
    ]
   },
   {
+   "key": "oregonhealthampscienceuniversity",
+   "name": "Oregon Health &amp; Science University",
+   "score": 0.0885,
+   "role": 0.1269,
+   "mission": 0.05,
+   "like": [
+    "Stanford University",
+    "Data & Society",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Research Data Analyst 2",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/research-data-analyst-2-98477"
+    }
+   ]
+  },
+  {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.073,
-   "role": 0.0941,
-   "mission": 0.0518,
+   "score": 0.0729,
+   "role": 0.094,
+   "mission": 0.0519,
    "like": [
     "Child Trends",
     "ICF",
@@ -260,38 +284,15 @@
      "url": "https://techjobsforgood.com/jobs/38646/"
     }
    ]
-  },
-  {
-   "key": "joviafinancialcreditunion",
-   "name": "Jovia Financial Credit Union",
-   "score": 0.0732,
-   "role": 0.1044,
-   "mission": 0.0419,
-   "like": [
-    "McGraw Hill",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Learning Operations Analyst",
-     "location": "Westbury, NY",
-     "url": "https://www.edtech.com/jobs/learning-operations-analyst-45832"
-    }
-   ]
   }
  ],
  "directory_suggestions": [
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1768,
+   "score": 0.1771,
    "role": null,
-   "mission": 0.1768,
+   "mission": 0.1771,
    "like": [
     "Prometheus",
     "We the Action"
@@ -306,9 +307,9 @@
   {
    "key": "dataforblacklives",
    "name": "Data for Black Lives",
-   "score": 0.1732,
+   "score": 0.1735,
    "role": null,
-   "mission": 0.1732,
+   "mission": 0.1735,
    "like": [
     "DataKind",
     "NYU Public Safety Lab"
@@ -323,9 +324,9 @@
   {
    "key": "projectliberty",
    "name": "Project Liberty",
-   "score": 0.1704,
+   "score": 0.1707,
    "role": null,
-   "mission": 0.1704,
+   "mission": 0.1707,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -340,9 +341,9 @@
   {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1696,
+   "score": 0.1693,
    "role": null,
-   "mission": 0.1696,
+   "mission": 0.1693,
    "like": [
     "AI Now Institute",
     "Data & Society"
