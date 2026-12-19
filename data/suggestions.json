@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-18T13:27:20+00:00",
+ "generated_at": "2026-12-19T12:50:09+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 95,
+ "candidates": 97,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.26,
-    "recall_at_10": 0.471,
+    "mrr": 0.264,
+    "recall_at_10": 0.391,
     "targets": 87,
-    "pool": 91
+    "pool": 93
    }
   ],
   "labels": [
@@ -43,12 +43,12 @@
   {
    "key": "acluofthedistrictofcolumbia",
    "name": "ACLU of the District of Columbia",
-   "score": 0.1396,
+   "score": 0.1353,
    "role": null,
-   "mission": 0.1396,
+   "mission": 0.1353,
    "like": [
     "ACLU",
-    "Education Analytics"
+    "Arnold Ventures"
    ],
    "directory_only": false,
    "excluded": null,
@@ -66,9 +66,9 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.127,
-   "role": 0.1459,
-   "mission": 0.1081,
+   "score": 0.1262,
+   "role": 0.1449,
+   "mission": 0.1075,
    "like": [
     "ICF",
     "J-PAL North America",
@@ -90,9 +90,9 @@
   {
    "key": "officeofthenewyorkstateattorneygeneral",
    "name": "Office of the New York State Attorney General",
-   "score": 0.1243,
-   "role": 0.1211,
-   "mission": 0.1275,
+   "score": 0.1241,
+   "role": 0.1205,
+   "mission": 0.1278,
    "like": [
     "J-PAL North America",
     "ACLU",
@@ -114,9 +114,9 @@
   {
    "key": "standforchildrenleadershipcenter",
    "name": "Stand for Children Leadership Center",
-   "score": 0.1139,
+   "score": 0.1219,
    "role": null,
-   "mission": 0.1139,
+   "mission": 0.1219,
    "like": [
     "Education Analytics",
     "ICF"
@@ -138,8 +138,8 @@
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
    "score": 0.1126,
-   "role": 0.1086,
-   "mission": 0.1165,
+   "role": 0.1082,
+   "mission": 0.117,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -160,9 +160,9 @@
   {
    "key": "teachingstrategies",
    "name": "Teaching Strategies",
-   "score": 0.1116,
+   "score": 0.1119,
    "role": null,
-   "mission": 0.1116,
+   "mission": 0.1119,
    "like": [
     "Overdeck Family Foundation",
     "Mathematica"
@@ -204,15 +204,14 @@
    ]
   },
   {
-   "key": "instructure",
-   "name": "Instructure",
-   "score": 0.0966,
-   "role": 0.1319,
-   "mission": 0.0612,
+   "key": "harmonylabs",
+   "name": "Harmony Labs",
+   "score": 0.0984,
+   "role": null,
+   "mission": 0.0984,
    "like": [
-    "Cognia",
-    "ICF",
-    "McGraw Hill"
+    "Education Analytics",
+    "ICF"
    ],
    "directory_only": false,
    "excluded": null,
@@ -221,26 +220,26 @@
    "readable": null,
    "examples": [
     {
-     "title": "Customer Service Operations Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541"
+     "title": "Senior Product Manager",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38806/"
     },
     {
-     "title": "HRIS Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/hris-analyst-66053"
+     "title": "Senior Software Engineer",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38807/"
     }
    ]
   },
   {
    "key": "oregonhealthampscienceuniversity",
    "name": "Oregon Health &amp; Science University",
-   "score": 0.0885,
-   "role": 0.1269,
-   "mission": 0.05,
+   "score": 0.0867,
+   "role": 0.1262,
+   "mission": 0.0471,
    "like": [
-    "Stanford University",
     "Data & Society",
+    "Stanford University",
     "ICF"
    ],
    "directory_only": false,
@@ -259,9 +258,9 @@
   {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0729,
-   "role": 0.094,
-   "mission": 0.0519,
+   "score": 0.0726,
+   "role": 0.0934,
+   "mission": 0.0517,
    "like": [
     "Child Trends",
     "ICF",
@@ -290,9 +289,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1771,
+   "score": 0.1777,
    "role": null,
-   "mission": 0.1771,
+   "mission": 0.1777,
    "like": [
     "Prometheus",
     "We the Action"
@@ -322,28 +321,11 @@
    "about": "Data as protest. Data as accountability. Data as collective action. Data for Black Lives is a movement of activists, organizers, and mathematicians committed to the mission of using data science to create concrete and measurable change in the lives of Black people. Since the advent of computing, big"
   },
   {
-   "key": "projectliberty",
-   "name": "Project Liberty",
-   "score": 0.1707,
-   "role": null,
-   "mission": 0.1707,
-   "like": [
-    "Data & Society",
-    "AI Now Institute"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.projectliberty.io/",
-   "place": "New York",
-   "about": "Project Liberty is advancing responsible development of the internet, designed and governed for the common good. Project Liberty is an initiative that aims to build solutions to help people take back control of their digital lives by reclaiming a voice, choice, and stake in a better internet. It is "
-  },
-  {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1693,
+   "score": 0.1704,
    "role": null,
-   "mission": 0.1693,
+   "mission": 0.1704,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -356,11 +338,28 @@
    "about": "Manhattan Institute works to keep America and its great cities prosperous, safe, and free. Learn about civic tech Research and policy centers The People"
   },
   {
+   "key": "projectliberty",
+   "name": "Project Liberty",
+   "score": 0.1687,
+   "role": null,
+   "mission": 0.1687,
+   "like": [
+    "Data & Society",
+    "AI Now Institute"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.projectliberty.io/",
+   "place": "New York",
+   "about": "Project Liberty is advancing responsible development of the internet, designed and governed for the common good. Project Liberty is an initiative that aims to build solutions to help people take back control of their digital lives by reclaiming a voice, choice, and stake in a better internet. It is "
+  },
+  {
    "key": "socialscienceresearchcouncilssrc",
    "name": "Social Science Research Council (SSRC)",
-   "score": 0.1646,
+   "score": 0.1649,
    "role": null,
-   "mission": 0.1646,
+   "mission": 0.1649,
    "like": [
     "NYU Public Safety Lab",
     "Data & Society"
