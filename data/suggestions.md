@@ -1,6 +1,6 @@
 # Employer suggestions (2026-12-20)
 
-97 job-board candidates and 456 directory organizations compared with 89 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.264). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 15.
+97 job-board candidates and 456 directory organizations compared with 89 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.264, embed MRR 0.261). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 15.
 
 1. **ACLU of the District of Columbia**: score 0.1353 (role None, mission 0.1353), 1 postings. Most like ACLU, Arnold Ventures.
    - [Digital Communications Strategist](https://techjobsforgood.com/jobs/37415/) (Washington, DC)

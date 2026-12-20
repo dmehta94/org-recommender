@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:55:08+00:00",
+ "generated_at": "2026-12-20T13:50:05+00:00",
  "model": "tfidf",
  "targets": 89,
  "candidates": 97,
@@ -10,6 +10,13 @@
     "model": "tfidf",
     "mrr": 0.264,
     "recall_at_10": 0.391,
+    "targets": 87,
+    "pool": 93
+   },
+   {
+    "model": "embed",
+    "mrr": 0.261,
+    "recall_at_10": 0.483,
     "targets": 87,
     "pool": 93
    }
