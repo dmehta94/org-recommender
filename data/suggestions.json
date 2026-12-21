@@ -1,24 +1,17 @@
 {
- "generated_at": "2026-12-20T13:50:05+00:00",
+ "generated_at": "2026-12-21T16:19:54+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 97,
+ "candidates": 99,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.264,
-    "recall_at_10": 0.391,
+    "mrr": 0.268,
+    "recall_at_10": 0.368,
     "targets": 87,
-    "pool": 93
-   },
-   {
-    "model": "embed",
-    "mrr": 0.261,
-    "recall_at_10": 0.483,
-    "targets": 87,
-    "pool": 93
+    "pool": 95
    }
   ],
   "labels": [
@@ -48,33 +41,10 @@
  },
  "suggestions": [
   {
-   "key": "acluofthedistrictofcolumbia",
-   "name": "ACLU of the District of Columbia",
-   "score": 0.1353,
-   "role": null,
-   "mission": 0.1353,
-   "like": [
-    "ACLU",
-    "Arnold Ventures"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Digital Communications Strategist",
-     "location": "Washington, DC",
-     "url": "https://techjobsforgood.com/jobs/37415/"
-    }
-   ]
-  },
-  {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1262,
-   "role": 0.1449,
+   "score": 0.1261,
+   "role": 0.1448,
    "mission": 0.1075,
    "like": [
     "ICF",
@@ -95,58 +65,11 @@
    ]
   },
   {
-   "key": "officeofthenewyorkstateattorneygeneral",
-   "name": "Office of the New York State Attorney General",
-   "score": 0.1241,
-   "role": 0.1205,
-   "mission": 0.1278,
-   "like": [
-    "J-PAL North America",
-    "ACLU",
-    "Mathematica"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Technologist: Evaluate Current & Emerging Technologies (6474)",
-     "location": "New York, NY",
-     "url": "https://techjobsforgood.com/jobs/38642/"
-    }
-   ]
-  },
-  {
-   "key": "standforchildrenleadershipcenter",
-   "name": "Stand for Children Leadership Center",
-   "score": 0.1219,
-   "role": null,
-   "mission": 0.1219,
-   "like": [
-    "Education Analytics",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Director of Data Solutions & Analytics, Center for High School Success (CHSS)",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38570/"
-    }
-   ]
-  },
-  {
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
-   "score": 0.1126,
+   "score": 0.1128,
    "role": 0.1082,
-   "mission": 0.117,
+   "mission": 0.1173,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -161,52 +84,6 @@
      "title": "Admissions Evaluator I",
      "location": "Manhattan, KS",
      "url": "https://www.edtech.com/jobs/admissions-evaluator-i-1942"
-    }
-   ]
-  },
-  {
-   "key": "teachingstrategies",
-   "name": "Teaching Strategies",
-   "score": 0.1119,
-   "role": null,
-   "mission": 0.1119,
-   "like": [
-    "Overdeck Family Foundation",
-    "Mathematica"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Associate Instructional Designer and Technical Writer (Remote)",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/associate-instructional-designer-and-technical-writer-remote-44893"
-    }
-   ]
-  },
-  {
-   "key": "collectivehealth",
-   "name": "Collective Health",
-   "score": 0.1006,
-   "role": null,
-   "mission": 0.1006,
-   "like": [
-    "Newsela",
-    "NYU"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Product Marketing Manager",
-     "location": "San Francisco, CA/Lehi, UT/Plano, TX/Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38534/"
     }
    ]
   },
@@ -239,11 +116,34 @@
    ]
   },
   {
+   "key": "coleridge",
+   "name": "Coleridge",
+   "score": 0.0927,
+   "role": null,
+   "mission": 0.0927,
+   "like": [
+    "NYU",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "VP Products and Services",
+     "location": "Remote (US) / Washington, DC (preferred)",
+     "url": "https://techjobsforgood.com/jobs/38613/"
+    }
+   ]
+  },
+  {
    "key": "oregonhealthampscienceuniversity",
    "name": "Oregon Health &amp; Science University",
    "score": 0.0867,
    "role": 0.1262,
-   "mission": 0.0471,
+   "mission": 0.0472,
    "like": [
     "Data & Society",
     "Stanford University",
@@ -251,7 +151,7 @@
    ],
    "directory_only": false,
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
+   "why": "top score",
    "postings": 1,
    "readable": null,
    "examples": [
@@ -263,11 +163,91 @@
    ]
   },
   {
+   "key": "instructure",
+   "name": "Instructure",
+   "score": 0.0831,
+   "role": 0.1196,
+   "mission": 0.0466,
+   "like": [
+    "Cognia",
+    "ICF",
+    "McGraw Hill"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 4,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Customer Service Operations Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541"
+    },
+    {
+     "title": "HRIS Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/hris-analyst-66053"
+    },
+    {
+     "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/ela-assessment-item-writereditor-contract-57353"
+    }
+   ]
+  },
+  {
+   "key": "parentstogetherfoundation",
+   "name": "ParentsTogether Foundation",
+   "score": 0.0829,
+   "role": null,
+   "mission": 0.0829,
+   "like": [
+    "MDRC",
+    "Via"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Director of Audience Growth/Product",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38127/"
+    }
+   ]
+  },
+  {
+   "key": "consumerreports",
+   "name": "Consumer Reports",
+   "score": 0.0772,
+   "role": null,
+   "mission": 0.0772,
+   "like": [
+    "Community Service Society of NY",
+    "ProPublica"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Senior Full Stack Python Engineer - AI Applications",
+     "location": "New York, NY/Remote, US",
+     "url": "https://techjobsforgood.com/jobs/38386/"
+    }
+   ]
+  },
+  {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0726,
+   "score": 0.0725,
    "role": 0.0934,
-   "mission": 0.0517,
+   "mission": 0.0516,
    "like": [
     "Child Trends",
     "ICF",
@@ -288,6 +268,29 @@
      "title": "C2C Forward Fellow, Data Infrastructure - Security Architect",
      "location": "Remote (CA only)",
      "url": "https://techjobsforgood.com/jobs/38646/"
+    }
+   ]
+  },
+  {
+   "key": "joviafinancialcreditunion",
+   "name": "Jovia Financial Credit Union",
+   "score": 0.0729,
+   "role": 0.1032,
+   "mission": 0.0426,
+   "like": [
+    "ICF",
+    "McGraw Hill"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "views disagree: a label here teaches the weight",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Learning Operations Analyst",
+     "location": "Westbury, NY",
+     "url": "https://www.edtech.com/jobs/learning-operations-analyst-45832"
     }
    ]
   }
@@ -311,28 +314,11 @@
    "about": "A hub of technologists dedicated to building technology for Reproductive Justice Techies for Reproductive Justice is a coalition space for reproductive justice-minded technologists to convene to build connection, trust, tech literacy, and capacity within the abortion access movement and across value"
   },
   {
-   "key": "dataforblacklives",
-   "name": "Data for Black Lives",
-   "score": 0.1735,
-   "role": null,
-   "mission": 0.1735,
-   "like": [
-    "DataKind",
-    "NYU Public Safety Lab"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "http://d4bl.org/",
-   "place": "USA",
-   "about": "Data as protest. Data as accountability. Data as collective action. Data for Black Lives is a movement of activists, organizers, and mathematicians committed to the mission of using data science to create concrete and measurable change in the lives of Black people. Since the advent of computing, big"
-  },
-  {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1704,
+   "score": 0.1706,
    "role": null,
-   "mission": 0.1704,
+   "mission": 0.1706,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -364,9 +350,9 @@
   {
    "key": "socialscienceresearchcouncilssrc",
    "name": "Social Science Research Council (SSRC)",
-   "score": 0.1649,
+   "score": 0.165,
    "role": null,
-   "mission": 0.1649,
+   "mission": 0.165,
    "like": [
     "NYU Public Safety Lab",
     "Data & Society"
@@ -377,9 +363,26 @@
    "website": "https://www.ssrc.org/",
    "place": "Brooklyn",
    "about": "100 years of social and behavioral science in the public interest Academia Research and policy centers"
+  },
+  {
+   "key": "reporterscommitteeforfreedomofthepress",
+   "name": "Reporters Committee for Freedom of the Press",
+   "score": 0.1623,
+   "role": null,
+   "mission": 0.1623,
+   "like": [
+    "We the Action",
+    "Legal Advocates for Safe Science and Technology (LASST)"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.rcfp.org/",
+   "place": "USA",
+   "about": "The Reporters Committee for Freedom of the Press provides free legal support and legal resources, including training, direct legal representation, and reporting guides, to protect First Amendment freedoms and the newsgathering rights of journalists both nationally and locally in the U.S. The Reporte"
   }
  ],
- "set_aside": 15,
+ "set_aside": 22,
  "excluded": [
   {
    "name": "Success Academy Charter Schools",
