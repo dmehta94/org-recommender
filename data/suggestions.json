@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-21T16:19:54+00:00",
+ "generated_at": "2026-12-22T14:42:06+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 99,
+ "candidates": 103,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.268,
+    "mrr": 0.271,
     "recall_at_10": 0.368,
     "targets": 87,
-    "pool": 95
+    "pool": 99
    }
   ],
   "labels": [
@@ -43,8 +43,8 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1261,
-   "role": 0.1448,
+   "score": 0.126,
+   "role": 0.1445,
    "mission": 0.1075,
    "like": [
     "ICF",
@@ -65,11 +65,34 @@
    ]
   },
   {
+   "key": "deloitte",
+   "name": "Deloitte",
+   "score": 0.1231,
+   "role": 0.1547,
+   "mission": 0.0916,
+   "like": [
+    "ICF",
+    "Mathematica"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Project - Analyst, AI Tool Adoption",
+     "location": "Washington, DC",
+     "url": "https://www.edtech.com/jobs/project-analyst-ai-tool-adoption-90871"
+    }
+   ]
+  },
+  {
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
-   "score": 0.1128,
-   "role": 0.1082,
-   "mission": 0.1173,
+   "score": 0.1104,
+   "role": 0.1075,
+   "mission": 0.1132,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -84,6 +107,35 @@
      "title": "Admissions Evaluator I",
      "location": "Manhattan, KS",
      "url": "https://www.edtech.com/jobs/admissions-evaluator-i-1942"
+    }
+   ]
+  },
+  {
+   "key": "californiastateuniversitylongbeach",
+   "name": "California State University - Long Beach",
+   "score": 0.1082,
+   "role": 0.1141,
+   "mission": 0.1024,
+   "like": [
+    "Vanderbilt University",
+    "FINRA",
+    "Northwell Health"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 2,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Admissions Analyst",
+     "location": "Long Beach, CA",
+     "url": "https://www.edtech.com/jobs/admissions-analyst-50011"
+    },
+    {
+     "title": "Curriculum Analyst",
+     "location": "Long Beach, CA",
+     "url": "https://www.edtech.com/jobs/curriculum-analyst-72011"
     }
    ]
   },
@@ -118,9 +170,9 @@
   {
    "key": "coleridge",
    "name": "Coleridge",
-   "score": 0.0927,
+   "score": 0.0932,
    "role": null,
-   "mission": 0.0927,
+   "mission": 0.0932,
    "like": [
     "NYU",
     "ICF"
@@ -141,8 +193,8 @@
   {
    "key": "oregonhealthampscienceuniversity",
    "name": "Oregon Health &amp; Science University",
-   "score": 0.0867,
-   "role": 0.1262,
+   "score": 0.0865,
+   "role": 0.1258,
    "mission": 0.0472,
    "like": [
     "Data & Society",
@@ -165,9 +217,9 @@
   {
    "key": "instructure",
    "name": "Instructure",
-   "score": 0.0831,
-   "role": 0.1196,
-   "mission": 0.0466,
+   "score": 0.0829,
+   "role": 0.1193,
+   "mission": 0.0464,
    "like": [
     "Cognia",
     "ICF",
@@ -197,56 +249,10 @@
    ]
   },
   {
-   "key": "parentstogetherfoundation",
-   "name": "ParentsTogether Foundation",
-   "score": 0.0829,
-   "role": null,
-   "mission": 0.0829,
-   "like": [
-    "MDRC",
-    "Via"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Director of Audience Growth/Product",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38127/"
-    }
-   ]
-  },
-  {
-   "key": "consumerreports",
-   "name": "Consumer Reports",
-   "score": 0.0772,
-   "role": null,
-   "mission": 0.0772,
-   "like": [
-    "Community Service Society of NY",
-    "ProPublica"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Full Stack Python Engineer - AI Applications",
-     "location": "New York, NY/Remote, US",
-     "url": "https://techjobsforgood.com/jobs/38386/"
-    }
-   ]
-  },
-  {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0725,
-   "role": 0.0934,
+   "score": 0.0723,
+   "role": 0.0929,
    "mission": 0.0516,
    "like": [
     "Child Trends",
@@ -274,12 +280,13 @@
   {
    "key": "joviafinancialcreditunion",
    "name": "Jovia Financial Credit Union",
-   "score": 0.0729,
-   "role": 0.1032,
-   "mission": 0.0426,
+   "score": 0.079,
+   "role": 0.1155,
+   "mission": 0.0425,
    "like": [
     "ICF",
-    "McGraw Hill"
+    "McGraw Hill",
+    "Newsela"
    ],
    "directory_only": false,
    "excluded": null,
@@ -299,9 +306,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1777,
+   "score": 0.1779,
    "role": null,
-   "mission": 0.1777,
+   "mission": 0.1779,
    "like": [
     "Prometheus",
     "We the Action"
@@ -316,9 +323,9 @@
   {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1706,
+   "score": 0.1708,
    "role": null,
-   "mission": 0.1706,
+   "mission": 0.1708,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -350,9 +357,9 @@
   {
    "key": "socialscienceresearchcouncilssrc",
    "name": "Social Science Research Council (SSRC)",
-   "score": 0.165,
+   "score": 0.1651,
    "role": null,
-   "mission": 0.165,
+   "mission": 0.1651,
    "like": [
     "NYU Public Safety Lab",
     "Data & Society"
@@ -367,9 +374,9 @@
   {
    "key": "reporterscommitteeforfreedomofthepress",
    "name": "Reporters Committee for Freedom of the Press",
-   "score": 0.1623,
+   "score": 0.1625,
    "role": null,
-   "mission": 0.1623,
+   "mission": 0.1625,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -399,6 +406,10 @@
   {
    "name": "Booz Allen Hamilton",
    "excluded": "defense contractor"
+  },
+  {
+   "name": "Amazon",
+   "excluded": "frontier AI or big-tech AI employer"
   }
  ]
 }

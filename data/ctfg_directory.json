@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-15T02:54:15+00:00",
+ "fetched_at": "2026-12-22T14:42:01+00:00",
  "filter_version": 2,
  "source": "Civic Tech Field Guide (civictech.guide), CC BY 4.0",
- "projects_read": 13642,
+ "projects_read": 13702,
  "employers": {
   "Digital Credentials Commons": {
    "website": "https://digitalcredentials.mit.edu/",
@@ -4683,7 +4683,7 @@
   },
   "TechSoup": {
    "website": "https://www.techsoup.org/",
-   "place": "San Francisco, San Francisco",
+   "place": "San Francisco",
    "about": "TechSoup equips changemakers with transformative technology solutions and skills they need to improve lives globally and locally. Adjacent Fields Civic tech catalogs Emerging Tech report orgs Learn about civic tech Nonprofit tech Tech for public challenges",
    "categories": [
     "Adjacent Fields",
