@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T14:42:06+00:00",
+ "generated_at": "2026-12-23T14:26:35+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 103,
+ "candidates": 105,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.271,
+    "mrr": 0.27,
     "recall_at_10": 0.368,
     "targets": 87,
-    "pool": 99
+    "pool": 101
    }
   ],
   "labels": [
@@ -43,8 +43,8 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.126,
-   "role": 0.1445,
+   "score": 0.1259,
+   "role": 0.1443,
    "mission": 0.1075,
    "like": [
     "ICF",
@@ -67,9 +67,9 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.1231,
-   "role": 0.1547,
-   "mission": 0.0916,
+   "score": 0.123,
+   "role": 0.1544,
+   "mission": 0.0915,
    "like": [
     "ICF",
     "Mathematica"
@@ -92,7 +92,7 @@
    "name": "Kansas State University",
    "score": 0.1104,
    "role": 0.1075,
-   "mission": 0.1132,
+   "mission": 0.1134,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -114,8 +114,8 @@
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
    "score": 0.1082,
-   "role": 0.1141,
-   "mission": 0.1024,
+   "role": 0.1137,
+   "mission": 0.1026,
    "like": [
     "Vanderbilt University",
     "FINRA",
@@ -170,9 +170,9 @@
   {
    "key": "coleridge",
    "name": "Coleridge",
-   "score": 0.0932,
+   "score": 0.0931,
    "role": null,
-   "mission": 0.0932,
+   "mission": 0.0931,
    "like": [
     "NYU",
     "ICF"
@@ -193,9 +193,9 @@
   {
    "key": "oregonhealthampscienceuniversity",
    "name": "Oregon Health &amp; Science University",
-   "score": 0.0865,
+   "score": 0.0864,
    "role": 0.1258,
-   "mission": 0.0472,
+   "mission": 0.047,
    "like": [
     "Data & Society",
     "Stanford University",
@@ -217,9 +217,9 @@
   {
    "key": "instructure",
    "name": "Instructure",
-   "score": 0.0829,
-   "role": 0.1193,
-   "mission": 0.0464,
+   "score": 0.0827,
+   "role": 0.1191,
+   "mission": 0.0463,
    "like": [
     "Cognia",
     "ICF",
@@ -251,9 +251,9 @@
   {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0723,
-   "role": 0.0929,
-   "mission": 0.0516,
+   "score": 0.0721,
+   "role": 0.0928,
+   "mission": 0.0514,
    "like": [
     "Child Trends",
     "ICF",
@@ -280,9 +280,9 @@
   {
    "key": "joviafinancialcreditunion",
    "name": "Jovia Financial Credit Union",
-   "score": 0.079,
-   "role": 0.1155,
-   "mission": 0.0425,
+   "score": 0.0787,
+   "role": 0.1153,
+   "mission": 0.0421,
    "like": [
     "ICF",
     "McGraw Hill",
@@ -306,9 +306,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1779,
+   "score": 0.178,
    "role": null,
-   "mission": 0.1779,
+   "mission": 0.178,
    "like": [
     "Prometheus",
     "We the Action"
@@ -323,9 +323,9 @@
   {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1708,
+   "score": 0.1707,
    "role": null,
-   "mission": 0.1708,
+   "mission": 0.1707,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -340,9 +340,9 @@
   {
    "key": "projectliberty",
    "name": "Project Liberty",
-   "score": 0.1687,
+   "score": 0.1688,
    "role": null,
-   "mission": 0.1687,
+   "mission": 0.1688,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -374,9 +374,9 @@
   {
    "key": "reporterscommitteeforfreedomofthepress",
    "name": "Reporters Committee for Freedom of the Press",
-   "score": 0.1625,
+   "score": 0.1629,
    "role": null,
-   "mission": 0.1625,
+   "mission": 0.1629,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
