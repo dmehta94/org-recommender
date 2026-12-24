@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:26:35+00:00",
+ "generated_at": "2026-12-24T14:27:29+00:00",
  "model": "tfidf",
  "targets": 89,
  "candidates": 105,
@@ -8,8 +8,8 @@
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.27,
-    "recall_at_10": 0.368,
+    "mrr": 0.281,
+    "recall_at_10": 0.345,
     "targets": 87,
     "pool": 101
    }
@@ -43,13 +43,13 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1259,
-   "role": 0.1443,
-   "mission": 0.1075,
+   "score": 0.1273,
+   "role": 0.1477,
+   "mission": 0.1069,
    "like": [
     "ICF",
     "J-PAL North America",
-    "NYU"
+    "Reuters"
    ],
    "directory_only": false,
    "excluded": null,
@@ -67,12 +67,13 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.123,
-   "role": 0.1544,
-   "mission": 0.0915,
+   "score": 0.1252,
+   "role": 0.1601,
+   "mission": 0.0903,
    "like": [
     "ICF",
-    "Mathematica"
+    "Mathematica",
+    "Reuters"
    ],
    "directory_only": false,
    "excluded": null,
@@ -91,8 +92,8 @@
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
    "score": 0.1104,
-   "role": 0.1075,
-   "mission": 0.1134,
+   "role": 0.1072,
+   "mission": 0.1135,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -113,12 +114,12 @@
   {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.1082,
-   "role": 0.1137,
-   "mission": 0.1026,
+   "score": 0.1061,
+   "role": 0.11,
+   "mission": 0.1022,
    "like": [
     "Vanderbilt University",
-    "FINRA",
+    "The University of Arizona",
     "Northwell Health"
    ],
    "directory_only": false,
@@ -142,9 +143,9 @@
   {
    "key": "harmonylabs",
    "name": "Harmony Labs",
-   "score": 0.0984,
+   "score": 0.0976,
    "role": null,
-   "mission": 0.0984,
+   "mission": 0.0976,
    "like": [
     "Education Analytics",
     "ICF"
@@ -170,9 +171,9 @@
   {
    "key": "coleridge",
    "name": "Coleridge",
-   "score": 0.0931,
+   "score": 0.0926,
    "role": null,
-   "mission": 0.0931,
+   "mission": 0.0926,
    "like": [
     "NYU",
     "ICF"
@@ -193,9 +194,9 @@
   {
    "key": "oregonhealthampscienceuniversity",
    "name": "Oregon Health &amp; Science University",
-   "score": 0.0864,
-   "role": 0.1258,
-   "mission": 0.047,
+   "score": 0.0843,
+   "role": 0.1212,
+   "mission": 0.0475,
    "like": [
     "Data & Society",
     "Stanford University",
@@ -215,49 +216,38 @@
    ]
   },
   {
-   "key": "instructure",
-   "name": "Instructure",
-   "score": 0.0827,
-   "role": 0.1191,
-   "mission": 0.0463,
+   "key": "parentstogetherfoundation",
+   "name": "ParentsTogether Foundation",
+   "score": 0.0837,
+   "role": null,
+   "mission": 0.0837,
    "like": [
-    "Cognia",
-    "ICF",
-    "McGraw Hill"
+    "MDRC",
+    "Via"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "top score",
-   "postings": 4,
+   "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Customer Service Operations Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541"
-    },
-    {
-     "title": "HRIS Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/hris-analyst-66053"
-    },
-    {
-     "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/ela-assessment-item-writereditor-contract-57353"
+     "title": "Director of Audience Growth/Product",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38127/"
     }
    ]
   },
   {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0721,
-   "role": 0.0928,
-   "mission": 0.0514,
+   "score": 0.0714,
+   "role": 0.0914,
+   "mission": 0.0513,
    "like": [
     "Child Trends",
     "ICF",
-    "Code for America"
+    "Reuters"
    ],
    "directory_only": false,
    "excluded": null,
@@ -278,26 +268,36 @@
    ]
   },
   {
-   "key": "joviafinancialcreditunion",
-   "name": "Jovia Financial Credit Union",
-   "score": 0.0787,
-   "role": 0.1153,
-   "mission": 0.0421,
+   "key": "instructure",
+   "name": "Instructure",
+   "score": 0.081,
+   "role": 0.117,
+   "mission": 0.0451,
    "like": [
+    "Cognia",
     "ICF",
-    "McGraw Hill",
-    "Newsela"
+    "Reuters"
    ],
    "directory_only": false,
    "excluded": null,
    "why": "views disagree: a label here teaches the weight",
-   "postings": 1,
+   "postings": 4,
    "readable": null,
    "examples": [
     {
-     "title": "Learning Operations Analyst",
-     "location": "Westbury, NY",
-     "url": "https://www.edtech.com/jobs/learning-operations-analyst-45832"
+     "title": "Customer Service Operations Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541"
+    },
+    {
+     "title": "HRIS Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/hris-analyst-66053"
+    },
+    {
+     "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/ela-assessment-item-writereditor-contract-57353"
     }
    ]
   }
@@ -306,9 +306,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.178,
+   "score": 0.1786,
    "role": null,
-   "mission": 0.178,
+   "mission": 0.1786,
    "like": [
     "Prometheus",
     "We the Action"
@@ -323,9 +323,9 @@
   {
    "key": "manhattaninstituteforpolicyresearch",
    "name": "Manhattan Institute for Policy Research",
-   "score": 0.1707,
+   "score": 0.1716,
    "role": null,
-   "mission": 0.1707,
+   "mission": 0.1716,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -340,9 +340,9 @@
   {
    "key": "projectliberty",
    "name": "Project Liberty",
-   "score": 0.1688,
+   "score": 0.1697,
    "role": null,
-   "mission": 0.1688,
+   "mission": 0.1697,
    "like": [
     "Data & Society",
     "AI Now Institute"
@@ -357,9 +357,9 @@
   {
    "key": "socialscienceresearchcouncilssrc",
    "name": "Social Science Research Council (SSRC)",
-   "score": 0.1651,
+   "score": 0.1664,
    "role": null,
-   "mission": 0.1651,
+   "mission": 0.1664,
    "like": [
     "NYU Public Safety Lab",
     "Data & Society"
@@ -374,9 +374,9 @@
   {
    "key": "reporterscommitteeforfreedomofthepress",
    "name": "Reporters Committee for Freedom of the Press",
-   "score": 0.1629,
+   "score": 0.163,
    "role": null,
-   "mission": 0.1629,
+   "mission": 0.163,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
