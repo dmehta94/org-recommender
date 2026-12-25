@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:27:29+00:00",
+ "generated_at": "2026-12-25T14:21:22+00:00",
  "model": "tfidf",
  "targets": 89,
  "candidates": 105,
@@ -8,8 +8,8 @@
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.281,
-    "recall_at_10": 0.345,
+    "mrr": 0.282,
+    "recall_at_10": 0.333,
     "targets": 87,
     "pool": 101
    }
@@ -43,9 +43,9 @@
   {
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
-   "score": 0.1273,
-   "role": 0.1477,
-   "mission": 0.1069,
+   "score": 0.128,
+   "role": 0.1486,
+   "mission": 0.1074,
    "like": [
     "ICF",
     "J-PAL North America",
@@ -67,9 +67,9 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.1252,
+   "score": 0.126,
    "role": 0.1601,
-   "mission": 0.0903,
+   "mission": 0.092,
    "like": [
     "ICF",
     "Mathematica",
@@ -91,9 +91,9 @@
   {
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
-   "score": 0.1104,
-   "role": 0.1072,
-   "mission": 0.1135,
+   "score": 0.1108,
+   "role": 0.1073,
+   "mission": 0.1144,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -114,9 +114,9 @@
   {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.1061,
-   "role": 0.11,
-   "mission": 0.1022,
+   "score": 0.1062,
+   "role": 0.1099,
+   "mission": 0.1025,
    "like": [
     "Vanderbilt University",
     "The University of Arizona",
@@ -143,9 +143,9 @@
   {
    "key": "harmonylabs",
    "name": "Harmony Labs",
-   "score": 0.0976,
+   "score": 0.0979,
    "role": null,
-   "mission": 0.0976,
+   "mission": 0.0979,
    "like": [
     "Education Analytics",
     "ICF"
@@ -171,9 +171,9 @@
   {
    "key": "coleridge",
    "name": "Coleridge",
-   "score": 0.0926,
+   "score": 0.0943,
    "role": null,
-   "mission": 0.0926,
+   "mission": 0.0943,
    "like": [
     "NYU",
     "ICF"
@@ -194,9 +194,9 @@
   {
    "key": "oregonhealthampscienceuniversity",
    "name": "Oregon Health &amp; Science University",
-   "score": 0.0843,
-   "role": 0.1212,
-   "mission": 0.0475,
+   "score": 0.0846,
+   "role": 0.122,
+   "mission": 0.0473,
    "like": [
     "Data & Society",
     "Stanford University",
@@ -241,9 +241,9 @@
   {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0714,
-   "role": 0.0914,
-   "mission": 0.0513,
+   "score": 0.0708,
+   "role": 0.0908,
+   "mission": 0.0508,
    "like": [
     "Child Trends",
     "ICF",
@@ -270,9 +270,9 @@
   {
    "key": "instructure",
    "name": "Instructure",
-   "score": 0.081,
-   "role": 0.117,
-   "mission": 0.0451,
+   "score": 0.0812,
+   "role": 0.1166,
+   "mission": 0.0457,
    "like": [
     "Cognia",
     "ICF",
@@ -306,9 +306,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1786,
+   "score": 0.1785,
    "role": null,
-   "mission": 0.1786,
+   "mission": 0.1785,
    "like": [
     "Prometheus",
     "We the Action"
