@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:21:22+00:00",
+ "generated_at": "2026-12-26T13:47:50+00:00",
  "model": "tfidf",
  "targets": 89,
  "candidates": 105,
@@ -9,7 +9,7 @@
    {
     "model": "tfidf",
     "mrr": 0.282,
-    "recall_at_10": 0.333,
+    "recall_at_10": 0.356,
     "targets": 87,
     "pool": 101
    }
@@ -44,8 +44,8 @@
    "key": "nycindependentbudgetoffice",
    "name": "NYC Independent Budget Office",
    "score": 0.128,
-   "role": 0.1486,
-   "mission": 0.1074,
+   "role": 0.1485,
+   "mission": 0.1075,
    "like": [
     "ICF",
     "J-PAL North America",
@@ -67,9 +67,9 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.126,
-   "role": 0.1601,
-   "mission": 0.092,
+   "score": 0.1252,
+   "role": 0.1585,
+   "mission": 0.0919,
    "like": [
     "ICF",
     "Mathematica",
@@ -89,11 +89,45 @@
    ]
   },
   {
+   "key": "californiastateuniversitylongbeach",
+   "name": "California State University - Long Beach",
+   "score": 0.1118,
+   "role": 0.0958,
+   "mission": 0.1277,
+   "like": [
+    "Vanderbilt University",
+    "The University of Arizona",
+    "Stanford University"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 3,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Admissions Analyst",
+     "location": "Long Beach, CA",
+     "url": "https://www.edtech.com/jobs/admissions-analyst-50011"
+    },
+    {
+     "title": "Graduation Evaluator",
+     "location": "Long Beach, CA",
+     "url": "https://www.edtech.com/jobs/graduation-evaluator-52220"
+    },
+    {
+     "title": "Curriculum Analyst",
+     "location": "Long Beach, CA",
+     "url": "https://www.edtech.com/jobs/curriculum-analyst-72011"
+    }
+   ]
+  },
+  {
    "key": "kansasstateuniversity",
    "name": "Kansas State University",
-   "score": 0.1108,
-   "role": 0.1073,
-   "mission": 0.1144,
+   "score": 0.1086,
+   "role": 0.1044,
+   "mission": 0.1128,
    "like": [
     "The University of Arizona",
     "NYU"
@@ -108,35 +142,6 @@
      "title": "Admissions Evaluator I",
      "location": "Manhattan, KS",
      "url": "https://www.edtech.com/jobs/admissions-evaluator-i-1942"
-    }
-   ]
-  },
-  {
-   "key": "californiastateuniversitylongbeach",
-   "name": "California State University - Long Beach",
-   "score": 0.1062,
-   "role": 0.1099,
-   "mission": 0.1025,
-   "like": [
-    "Vanderbilt University",
-    "The University of Arizona",
-    "Northwell Health"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 2,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Admissions Analyst",
-     "location": "Long Beach, CA",
-     "url": "https://www.edtech.com/jobs/admissions-analyst-50011"
-    },
-    {
-     "title": "Curriculum Analyst",
-     "location": "Long Beach, CA",
-     "url": "https://www.edtech.com/jobs/curriculum-analyst-72011"
     }
    ]
   },
@@ -171,9 +176,9 @@
   {
    "key": "coleridge",
    "name": "Coleridge",
-   "score": 0.0943,
+   "score": 0.0942,
    "role": null,
-   "mission": 0.0943,
+   "mission": 0.0942,
    "like": [
     "NYU",
     "ICF"
@@ -241,8 +246,8 @@
   {
    "key": "foundationforcaliforniacommunitycolleges",
    "name": "Foundation for California Community Colleges",
-   "score": 0.0708,
-   "role": 0.0908,
+   "score": 0.0707,
+   "role": 0.0907,
    "mission": 0.0508,
    "like": [
     "Child Trends",
@@ -270,7 +275,7 @@
   {
    "key": "instructure",
    "name": "Instructure",
-   "score": 0.0812,
+   "score": 0.0811,
    "role": 0.1166,
    "mission": 0.0457,
    "like": [
@@ -306,9 +311,9 @@
   {
    "key": "techies4reproductivejusticet4rj",
    "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1785,
+   "score": 0.1786,
    "role": null,
-   "mission": 0.1785,
+   "mission": 0.1786,
    "like": [
     "Prometheus",
     "We the Action"
@@ -340,9 +345,9 @@
   {
    "key": "projectliberty",
    "name": "Project Liberty",
-   "score": 0.1697,
+   "score": 0.1698,
    "role": null,
-   "mission": 0.1697,
+   "mission": 0.1698,
    "like": [
     "Data & Society",
     "AI Now Institute"
