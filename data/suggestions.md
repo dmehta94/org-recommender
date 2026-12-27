@@ -1,6 +1,6 @@
 # Employer suggestions (2026-12-27)
 
-105 job-board candidates and 456 directory organizations compared with 89 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.282). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 22.
+105 job-board candidates and 456 directory organizations compared with 89 targets. Vectorizer: tfidf (leave-one-out: tfidf MRR 0.282, embed MRR 0.263). Role weight 0.5, default (not enough labels yet). Set aside after two unanswered weeks: 22.
 
 1. **NYC Independent Budget Office**: score 0.128 (role 0.1485, mission 0.1075), 1 postings. Most like ICF, J-PAL North America, Reuters.
    - [Data Manager](https://jobs.cityandstateny.com/jobs/659764454-data-manager-at-nyc-independent-budget-office) (New York, New York, USA)
