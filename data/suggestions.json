@@ -1,24 +1,17 @@
 {
- "generated_at": "2026-12-27T14:51:00+00:00",
+ "generated_at": "2026-12-28T17:18:38+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 105,
+ "candidates": 106,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.282,
-    "recall_at_10": 0.356,
-    "targets": 87,
-    "pool": 101
-   },
-   {
-    "model": "embed",
-    "mrr": 0.263,
-    "recall_at_10": 0.517,
-    "targets": 87,
-    "pool": 101
+    "mrr": 0.284,
+    "recall_at_10": 0.36,
+    "targets": 86,
+    "pool": 102
    }
   ],
   "labels": [
@@ -48,35 +41,11 @@
  },
  "suggestions": [
   {
-   "key": "nycindependentbudgetoffice",
-   "name": "NYC Independent Budget Office",
-   "score": 0.128,
-   "role": 0.1485,
-   "mission": 0.1075,
-   "like": [
-    "ICF",
-    "J-PAL North America",
-    "Reuters"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Data Manager",
-     "location": "New York, New York, USA",
-     "url": "https://jobs.cityandstateny.com/jobs/659764454-data-manager-at-nyc-independent-budget-office"
-    }
-   ]
-  },
-  {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.1252,
-   "role": 0.1585,
-   "mission": 0.0919,
+   "score": 0.1251,
+   "role": 0.1586,
+   "mission": 0.0917,
    "like": [
     "ICF",
     "Mathematica",
@@ -98,9 +67,9 @@
   {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.1118,
-   "role": 0.0958,
-   "mission": 0.1277,
+   "score": 0.1116,
+   "role": 0.0959,
+   "mission": 0.1274,
    "like": [
     "Vanderbilt University",
     "The University of Arizona",
@@ -130,104 +99,6 @@
    ]
   },
   {
-   "key": "kansasstateuniversity",
-   "name": "Kansas State University",
-   "score": 0.1086,
-   "role": 0.1044,
-   "mission": 0.1128,
-   "like": [
-    "The University of Arizona",
-    "NYU"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Admissions Evaluator I",
-     "location": "Manhattan, KS",
-     "url": "https://www.edtech.com/jobs/admissions-evaluator-i-1942"
-    }
-   ]
-  },
-  {
-   "key": "harmonylabs",
-   "name": "Harmony Labs",
-   "score": 0.0979,
-   "role": null,
-   "mission": 0.0979,
-   "like": [
-    "Education Analytics",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 2,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Senior Product Manager",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38806/"
-    },
-    {
-     "title": "Senior Software Engineer",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38807/"
-    }
-   ]
-  },
-  {
-   "key": "coleridge",
-   "name": "Coleridge",
-   "score": 0.0942,
-   "role": null,
-   "mission": 0.0942,
-   "like": [
-    "NYU",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "VP Products and Services",
-     "location": "Remote (US) / Washington, DC (preferred)",
-     "url": "https://techjobsforgood.com/jobs/38613/"
-    }
-   ]
-  },
-  {
-   "key": "oregonhealthampscienceuniversity",
-   "name": "Oregon Health &amp; Science University",
-   "score": 0.0846,
-   "role": 0.122,
-   "mission": 0.0473,
-   "like": [
-    "Data & Society",
-    "Stanford University",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Research Data Analyst 2",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/research-data-analyst-2-98477"
-    }
-   ]
-  },
-  {
    "key": "parentstogetherfoundation",
    "name": "ParentsTogether Foundation",
    "score": 0.0837,
@@ -251,15 +122,130 @@
    ]
   },
   {
-   "key": "foundationforcaliforniacommunitycolleges",
-   "name": "Foundation for California Community Colleges",
-   "score": 0.0707,
-   "role": 0.0907,
-   "mission": 0.0508,
+   "key": "consumerreports",
+   "name": "Consumer Reports",
+   "score": 0.0766,
+   "role": null,
+   "mission": 0.0766,
    "like": [
-    "Child Trends",
-    "ICF",
-    "Reuters"
+    "Community Service Society of NY",
+    "ProPublica"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Senior Full Stack Python Engineer - AI Applications",
+     "location": "New York, NY/Remote, US",
+     "url": "https://techjobsforgood.com/jobs/38386/"
+    }
+   ]
+  },
+  {
+   "key": "inaturalist",
+   "name": "iNaturalist",
+   "score": 0.0726,
+   "role": null,
+   "mission": 0.0726,
+   "like": [
+    "J-PAL North America",
+    "NYU"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Staff Mobile Engineer",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38726/"
+    }
+   ]
+  },
+  {
+   "key": "syracuseuniversity",
+   "name": "Syracuse University",
+   "score": 0.0721,
+   "role": null,
+   "mission": 0.0721,
+   "like": [
+    "Arnold Ventures",
+    "UnityPoint Health"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Design Specialist - Emerging Technologies",
+     "location": "New York, NY",
+     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
+    }
+   ]
+  },
+  {
+   "key": "ensemblehealthpartners",
+   "name": "Ensemble Health Partners",
+   "score": 0.0718,
+   "role": null,
+   "mission": 0.0718,
+   "like": [
+    "UnityPoint Health",
+    "ICF"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Designer",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-70688"
+    }
+   ]
+  },
+  {
+   "key": "greenriver",
+   "name": "Green River",
+   "score": 0.0698,
+   "role": null,
+   "mission": 0.0698,
+   "like": [
+    "Education Analytics",
+    "Cognia"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "SaaS Product Director",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/38634/"
+    }
+   ]
+  },
+  {
+   "key": "coteach",
+   "name": "Coteach",
+   "score": 0.0626,
+   "role": 0.0922,
+   "mission": 0.033,
+   "like": [
+    "Panorama Education",
+    "WestEd",
+    "Anthropic"
    ],
    "directory_only": false,
    "excluded": null,
@@ -268,121 +254,42 @@
    "readable": null,
    "examples": [
     {
-     "title": "C2C Forward Fellow, Data Infrastructure – Security Engineer",
-     "location": "Remote (CA only)",
-     "url": "https://techjobsforgood.com/jobs/38643/"
+     "title": "Research Scientist, AI Evaluation",
+     "location": "Remote (US) / New York, NY/ San Francisco, CA / Seattle, WA (Hybrid)",
+     "url": "https://techjobsforgood.com/jobs/38638/"
     },
     {
-     "title": "C2C Forward Fellow, Data Infrastructure - Security Architect",
-     "location": "Remote (CA only)",
-     "url": "https://techjobsforgood.com/jobs/38646/"
+     "title": "Research Scientist, AI Evaluation",
+     "location": "NYC, NY",
+     "url": "https://www.edtech.com/jobs/research-scientist-ai-evaluation-15099"
     }
    ]
   },
   {
-   "key": "instructure",
-   "name": "Instructure",
-   "score": 0.0811,
-   "role": 0.1166,
-   "mission": 0.0457,
+   "key": "honor",
+   "name": "Honor",
+   "score": 0.0661,
+   "role": null,
+   "mission": 0.0661,
    "like": [
-    "Cognia",
-    "ICF",
-    "Reuters"
+    "UnityPoint Health",
+    "CentralReach"
    ],
    "directory_only": false,
    "excluded": null,
-   "why": "views disagree: a label here teaches the weight",
-   "postings": 4,
+   "why": "top score",
+   "postings": 1,
    "readable": null,
    "examples": [
     {
-     "title": "Customer Service Operations Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/customer-service-operations-analyst-50541"
-    },
-    {
-     "title": "HRIS Analyst",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/hris-analyst-66053"
-    },
-    {
-     "title": "ELA Assessment Item Writer/Editor (CONTRACT)",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/ela-assessment-item-writereditor-contract-57353"
+     "title": "Sr Staff Product Designer",
+     "location": "Remote (US)",
+     "url": "https://techjobsforgood.com/jobs/37772/"
     }
    ]
   }
  ],
  "directory_suggestions": [
-  {
-   "key": "techies4reproductivejusticet4rj",
-   "name": "Techies 4 Reproductive Justice (T4RJ)",
-   "score": 0.1786,
-   "role": null,
-   "mission": 0.1786,
-   "like": [
-    "Prometheus",
-    "We the Action"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://techies4rj.org/",
-   "place": "USA",
-   "about": "A hub of technologists dedicated to building technology for Reproductive Justice Techies for Reproductive Justice is a coalition space for reproductive justice-minded technologists to convene to build connection, trust, tech literacy, and capacity within the abortion access movement and across value"
-  },
-  {
-   "key": "manhattaninstituteforpolicyresearch",
-   "name": "Manhattan Institute for Policy Research",
-   "score": 0.1716,
-   "role": null,
-   "mission": 0.1716,
-   "like": [
-    "AI Now Institute",
-    "Data & Society"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.manhattan-institute.org/",
-   "place": "New York",
-   "about": "Manhattan Institute works to keep America and its great cities prosperous, safe, and free. Learn about civic tech Research and policy centers The People"
-  },
-  {
-   "key": "projectliberty",
-   "name": "Project Liberty",
-   "score": 0.1698,
-   "role": null,
-   "mission": 0.1698,
-   "like": [
-    "Data & Society",
-    "AI Now Institute"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.projectliberty.io/",
-   "place": "New York",
-   "about": "Project Liberty is advancing responsible development of the internet, designed and governed for the common good. Project Liberty is an initiative that aims to build solutions to help people take back control of their digital lives by reclaiming a voice, choice, and stake in a better internet. It is "
-  },
-  {
-   "key": "socialscienceresearchcouncilssrc",
-   "name": "Social Science Research Council (SSRC)",
-   "score": 0.1664,
-   "role": null,
-   "mission": 0.1664,
-   "like": [
-    "NYU Public Safety Lab",
-    "Data & Society"
-   ],
-   "directory_only": true,
-   "excluded": null,
-   "why": "Civic Tech Field Guide directory",
-   "website": "https://www.ssrc.org/",
-   "place": "Brooklyn",
-   "about": "100 years of social and behavioral science in the public interest Academia Research and policy centers"
-  },
   {
    "key": "reporterscommitteeforfreedomofthepress",
    "name": "Reporters Committee for Freedom of the Press",
@@ -399,9 +306,77 @@
    "website": "https://www.rcfp.org/",
    "place": "USA",
    "about": "The Reporters Committee for Freedom of the Press provides free legal support and legal resources, including training, direct legal representation, and reporting guides, to protect First Amendment freedoms and the newsgathering rights of journalists both nationally and locally in the U.S. The Reporte"
+  },
+  {
+   "key": "instituteforinternationallawandjusticeiilj",
+   "name": "Institute for International Law and Justice (IILJ)",
+   "score": 0.1533,
+   "role": null,
+   "mission": 0.1533,
+   "like": [
+    "AI Now Institute",
+    "Brennan Center for Justice"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.iilj.org/",
+   "place": "New York",
+   "about": "The IILJ brings together research, scholarship, teaching, and outreach activities of NYU School of Law's acclaimed international law program. The IILJ is home to NYU's acclaimed international law program. Its projects include Global Administrative Law (GAL), MegaReg, InfraReg, and the History and Th"
+  },
+  {
+   "key": "pluralityinstitute",
+   "name": "Plurality Institute",
+   "score": 0.148,
+   "role": null,
+   "mission": 0.148,
+   "like": [
+    "AI Now Institute",
+    "Data & Society"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://www.plurality.institute",
+   "place": "USA",
+   "about": "The Plurality Institute develops and experiments with plural technologies by convening researchers and collaborators from a range of fields including computer science, political ethics, sociology, and government. Plurality is an emerging field focused on human cooperation at scale. Our network inclu"
+  },
+  {
+   "key": "research4impact",
+   "name": "research4impact",
+   "score": 0.1425,
+   "role": null,
+   "mission": 0.1425,
+   "like": [
+    "Data & Society",
+    "AI Now Institute"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://r4impact.org/",
+   "place": "USA",
+   "about": "We envision a world in which people with diverse forms of expertise seamlessly learn from each other, particularly those working to understand and solve complex social problems. To that end, we engage in 3 main activities:\n\n1. matchmaking that creates powerful new collaborative relationships between"
+  },
+  {
+   "key": "cornelltech",
+   "name": "Cornell Tech",
+   "score": 0.136,
+   "role": null,
+   "mission": 0.136,
+   "like": [
+    "AI Now Institute",
+    "The University of Arizona"
+   ],
+   "directory_only": true,
+   "excluded": null,
+   "why": "Civic Tech Field Guide directory",
+   "website": "https://tech.cornell.edu/",
+   "place": "New York",
+   "about": "Cornell Tech is a graduate campus and research center of Cornell University, located on Roosevelt Island, Manhattan, in New York City. Academia Academic programs Learn about civic tech"
   }
  ],
- "set_aside": 22,
+ "set_aside": 34,
  "excluded": [
   {
    "name": "Success Academy Charter Schools",
