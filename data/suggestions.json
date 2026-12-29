@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-28T17:18:38+00:00",
+ "generated_at": "2026-12-29T15:30:41+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 106,
+ "candidates": 107,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.284,
+    "mrr": 0.285,
     "recall_at_10": 0.36,
     "targets": 86,
-    "pool": 102
+    "pool": 103
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.1251,
-   "role": 0.1586,
-   "mission": 0.0917,
+   "score": 0.125,
+   "role": 0.1585,
+   "mission": 0.0915,
    "like": [
     "ICF",
     "Mathematica",
@@ -67,9 +67,9 @@
   {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.1116,
-   "role": 0.0959,
-   "mission": 0.1274,
+   "score": 0.1112,
+   "role": 0.0958,
+   "mission": 0.1266,
    "like": [
     "Vanderbilt University",
     "The University of Arizona",
@@ -101,9 +101,9 @@
   {
    "key": "parentstogetherfoundation",
    "name": "ParentsTogether Foundation",
-   "score": 0.0837,
+   "score": 0.0838,
    "role": null,
-   "mission": 0.0837,
+   "mission": 0.0838,
    "like": [
     "MDRC",
     "Via"
@@ -124,9 +124,9 @@
   {
    "key": "consumerreports",
    "name": "Consumer Reports",
-   "score": 0.0766,
+   "score": 0.0767,
    "role": null,
-   "mission": 0.0766,
+   "mission": 0.0767,
    "like": [
     "Community Service Society of NY",
     "ProPublica"
@@ -168,34 +168,11 @@
    ]
   },
   {
-   "key": "syracuseuniversity",
-   "name": "Syracuse University",
+   "key": "ensemblehealthpartners",
+   "name": "Ensemble Health Partners",
    "score": 0.0721,
    "role": null,
    "mission": 0.0721,
-   "like": [
-    "Arnold Ventures",
-    "UnityPoint Health"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Design Specialist - Emerging Technologies",
-     "location": "New York, NY",
-     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
-    }
-   ]
-  },
-  {
-   "key": "ensemblehealthpartners",
-   "name": "Ensemble Health Partners",
-   "score": 0.0718,
-   "role": null,
-   "mission": 0.0718,
    "like": [
     "UnityPoint Health",
     "ICF"
@@ -214,11 +191,34 @@
    ]
   },
   {
+   "key": "syracuseuniversity",
+   "name": "Syracuse University",
+   "score": 0.0719,
+   "role": null,
+   "mission": 0.0719,
+   "like": [
+    "Arnold Ventures",
+    "UnityPoint Health"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Instructional Design Specialist - Emerging Technologies",
+     "location": "New York, NY",
+     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
+    }
+   ]
+  },
+  {
    "key": "greenriver",
    "name": "Green River",
-   "score": 0.0698,
+   "score": 0.0697,
    "role": null,
-   "mission": 0.0698,
+   "mission": 0.0697,
    "like": [
     "Education Analytics",
     "Cognia"
@@ -239,9 +239,9 @@
   {
    "key": "coteach",
    "name": "Coteach",
-   "score": 0.0626,
+   "score": 0.0624,
    "role": 0.0922,
-   "mission": 0.033,
+   "mission": 0.0326,
    "like": [
     "Panorama Education",
     "WestEd",
@@ -268,9 +268,9 @@
   {
    "key": "honor",
    "name": "Honor",
-   "score": 0.0661,
+   "score": 0.0662,
    "role": null,
-   "mission": 0.0661,
+   "mission": 0.0662,
    "like": [
     "UnityPoint Health",
     "CentralReach"
@@ -310,9 +310,9 @@
   {
    "key": "instituteforinternationallawandjusticeiilj",
    "name": "Institute for International Law and Justice (IILJ)",
-   "score": 0.1533,
+   "score": 0.1534,
    "role": null,
-   "mission": 0.1533,
+   "mission": 0.1534,
    "like": [
     "AI Now Institute",
     "Brennan Center for Justice"
@@ -327,9 +327,9 @@
   {
    "key": "pluralityinstitute",
    "name": "Plurality Institute",
-   "score": 0.148,
+   "score": 0.1479,
    "role": null,
-   "mission": 0.148,
+   "mission": 0.1479,
    "like": [
     "AI Now Institute",
     "Data & Society"
