@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-29T15:30:41+00:00",
+ "generated_at": "2026-12-30T14:45:02+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 107,
+ "candidates": 110,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.285,
-    "recall_at_10": 0.36,
+    "mrr": 0.286,
+    "recall_at_10": 0.372,
     "targets": 86,
-    "pool": 103
+    "pool": 106
    }
   ],
   "labels": [
@@ -43,8 +43,8 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.125,
-   "role": 0.1585,
+   "score": 0.1247,
+   "role": 0.1579,
    "mission": 0.0915,
    "like": [
     "ICF",
@@ -67,9 +67,9 @@
   {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.1112,
-   "role": 0.0958,
-   "mission": 0.1266,
+   "score": 0.111,
+   "role": 0.0957,
+   "mission": 0.1263,
    "like": [
     "Vanderbilt University",
     "The University of Arizona",
@@ -99,14 +99,38 @@
    ]
   },
   {
+   "key": "westerngovernorsuniversity",
+   "name": "Western Governors University",
+   "score": 0.0998,
+   "role": 0.1392,
+   "mission": 0.0604,
+   "like": [
+    "ICF",
+    "Panorama Education",
+    "Udacity"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "(1099) Subject Matter Experts - Bachelor of Science, Data Analytics and Applied AI",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/1099-subject-matter-experts-bachelor-of-science-data-analytics-and-applied-ai-11485"
+    }
+   ]
+  },
+  {
    "key": "parentstogetherfoundation",
    "name": "ParentsTogether Foundation",
-   "score": 0.0838,
+   "score": 0.0814,
    "role": null,
-   "mission": 0.0838,
+   "mission": 0.0814,
    "like": [
     "MDRC",
-    "Via"
+    "HR&A Advisors"
    ],
    "directory_only": false,
    "excluded": null,
@@ -124,9 +148,9 @@
   {
    "key": "consumerreports",
    "name": "Consumer Reports",
-   "score": 0.0767,
+   "score": 0.0762,
    "role": null,
-   "mission": 0.0767,
+   "mission": 0.0762,
    "like": [
     "Community Service Society of NY",
     "ProPublica"
@@ -145,57 +169,11 @@
    ]
   },
   {
-   "key": "inaturalist",
-   "name": "iNaturalist",
-   "score": 0.0726,
-   "role": null,
-   "mission": 0.0726,
-   "like": [
-    "J-PAL North America",
-    "NYU"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Staff Mobile Engineer",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38726/"
-    }
-   ]
-  },
-  {
-   "key": "ensemblehealthpartners",
-   "name": "Ensemble Health Partners",
+   "key": "syracuseuniversity",
+   "name": "Syracuse University",
    "score": 0.0721,
    "role": null,
    "mission": 0.0721,
-   "like": [
-    "UnityPoint Health",
-    "ICF"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Designer",
-     "location": "Remote",
-     "url": "https://www.edtech.com/jobs/instructional-designer-70688"
-    }
-   ]
-  },
-  {
-   "key": "syracuseuniversity",
-   "name": "Syracuse University",
-   "score": 0.0719,
-   "role": null,
-   "mission": 0.0719,
    "like": [
     "Arnold Ventures",
     "UnityPoint Health"
@@ -214,14 +192,14 @@
    ]
   },
   {
-   "key": "greenriver",
-   "name": "Green River",
-   "score": 0.0697,
+   "key": "ensemblehealthpartners",
+   "name": "Ensemble Health Partners",
+   "score": 0.0713,
    "role": null,
-   "mission": 0.0697,
+   "mission": 0.0713,
    "like": [
-    "Education Analytics",
-    "Cognia"
+    "UnityPoint Health",
+    "ICF"
    ],
    "directory_only": false,
    "excluded": null,
@@ -230,18 +208,41 @@
    "readable": null,
    "examples": [
     {
-     "title": "SaaS Product Director",
+     "title": "Instructional Designer",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/instructional-designer-70688"
+    }
+   ]
+  },
+  {
+   "key": "inaturalist",
+   "name": "iNaturalist",
+   "score": 0.0712,
+   "role": null,
+   "mission": 0.0712,
+   "like": [
+    "J-PAL North America",
+    "NYU"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "Staff Mobile Engineer",
      "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38634/"
+     "url": "https://techjobsforgood.com/jobs/38726/"
     }
    ]
   },
   {
    "key": "coteach",
    "name": "Coteach",
-   "score": 0.0624,
-   "role": 0.0922,
-   "mission": 0.0326,
+   "score": 0.0621,
+   "role": 0.0915,
+   "mission": 0.0327,
    "like": [
     "Panorama Education",
     "WestEd",
@@ -266,14 +267,14 @@
    ]
   },
   {
-   "key": "honor",
-   "name": "Honor",
-   "score": 0.0662,
+   "key": "greenriver",
+   "name": "Green River",
+   "score": 0.0678,
    "role": null,
-   "mission": 0.0662,
+   "mission": 0.0678,
    "like": [
-    "UnityPoint Health",
-    "CentralReach"
+    "Education Analytics",
+    "Cognia"
    ],
    "directory_only": false,
    "excluded": null,
@@ -282,9 +283,9 @@
    "readable": null,
    "examples": [
     {
-     "title": "Sr Staff Product Designer",
+     "title": "SaaS Product Director",
      "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/37772/"
+     "url": "https://techjobsforgood.com/jobs/38634/"
     }
    ]
   }
@@ -310,9 +311,9 @@
   {
    "key": "instituteforinternationallawandjusticeiilj",
    "name": "Institute for International Law and Justice (IILJ)",
-   "score": 0.1534,
+   "score": 0.1537,
    "role": null,
-   "mission": 0.1534,
+   "mission": 0.1537,
    "like": [
     "AI Now Institute",
     "Brennan Center for Justice"
@@ -327,9 +328,9 @@
   {
    "key": "pluralityinstitute",
    "name": "Plurality Institute",
-   "score": 0.1479,
+   "score": 0.1483,
    "role": null,
-   "mission": 0.1479,
+   "mission": 0.1483,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -361,9 +362,9 @@
   {
    "key": "cornelltech",
    "name": "Cornell Tech",
-   "score": 0.136,
+   "score": 0.1359,
    "role": null,
-   "mission": 0.136,
+   "mission": 0.1359,
    "like": [
     "AI Now Institute",
     "The University of Arizona"
