@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-30T14:45:02+00:00",
+ "generated_at": "2026-12-31T14:57:30+00:00",
  "model": "tfidf",
  "targets": 89,
- "candidates": 110,
+ "candidates": 113,
  "directory_organizations": 456,
  "evaluation": {
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.286,
+    "mrr": 0.284,
     "recall_at_10": 0.372,
     "targets": 86,
-    "pool": 106
+    "pool": 109
    }
   ],
   "labels": [
@@ -43,9 +43,9 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.1247,
-   "role": 0.1579,
-   "mission": 0.0915,
+   "score": 0.1246,
+   "role": 0.1578,
+   "mission": 0.0914,
    "like": [
     "ICF",
     "Mathematica",
@@ -65,11 +65,35 @@
    ]
   },
   {
+   "key": "syneoshealthcommercialsolutions",
+   "name": "Syneos Health Commercial Solutions",
+   "score": 0.1211,
+   "role": 0.1401,
+   "mission": 0.102,
+   "like": [
+    "Cambium Assessment",
+    "ICF",
+    "Reuters"
+   ],
+   "directory_only": false,
+   "excluded": null,
+   "why": "top score",
+   "postings": 1,
+   "readable": null,
+   "examples": [
+    {
+     "title": "LMS Digital Analyst",
+     "location": "Remote",
+     "url": "https://www.edtech.com/jobs/lms-digital-analyst-2745"
+    }
+   ]
+  },
+  {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.111,
-   "role": 0.0957,
-   "mission": 0.1263,
+   "score": 0.1107,
+   "role": 0.0955,
+   "mission": 0.126,
    "like": [
     "Vanderbilt University",
     "The University of Arizona",
@@ -101,9 +125,9 @@
   {
    "key": "westerngovernorsuniversity",
    "name": "Western Governors University",
-   "score": 0.0998,
-   "role": 0.1392,
-   "mission": 0.0604,
+   "score": 0.0993,
+   "role": 0.139,
+   "mission": 0.0596,
    "like": [
     "ICF",
     "Panorama Education",
@@ -169,34 +193,11 @@
    ]
   },
   {
-   "key": "syracuseuniversity",
-   "name": "Syracuse University",
-   "score": 0.0721,
-   "role": null,
-   "mission": 0.0721,
-   "like": [
-    "Arnold Ventures",
-    "UnityPoint Health"
-   ],
-   "directory_only": false,
-   "excluded": null,
-   "why": "top score",
-   "postings": 1,
-   "readable": null,
-   "examples": [
-    {
-     "title": "Instructional Design Specialist - Emerging Technologies",
-     "location": "New York, NY",
-     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
-    }
-   ]
-  },
-  {
    "key": "ensemblehealthpartners",
    "name": "Ensemble Health Partners",
-   "score": 0.0713,
+   "score": 0.0716,
    "role": null,
-   "mission": 0.0713,
+   "mission": 0.0716,
    "like": [
     "UnityPoint Health",
     "ICF"
@@ -217,9 +218,9 @@
   {
    "key": "inaturalist",
    "name": "iNaturalist",
-   "score": 0.0712,
+   "score": 0.0714,
    "role": null,
-   "mission": 0.0712,
+   "mission": 0.0714,
    "like": [
     "J-PAL North America",
     "NYU"
@@ -240,9 +241,9 @@
   {
    "key": "coteach",
    "name": "Coteach",
-   "score": 0.0621,
-   "role": 0.0915,
-   "mission": 0.0327,
+   "score": 0.062,
+   "role": 0.0914,
+   "mission": 0.0326,
    "like": [
     "Panorama Education",
     "WestEd",
@@ -267,14 +268,14 @@
    ]
   },
   {
-   "key": "greenriver",
-   "name": "Green River",
-   "score": 0.0678,
+   "key": "syracuseuniversity",
+   "name": "Syracuse University",
+   "score": 0.0712,
    "role": null,
-   "mission": 0.0678,
+   "mission": 0.0712,
    "like": [
-    "Education Analytics",
-    "Cognia"
+    "Arnold Ventures",
+    "UnityPoint Health"
    ],
    "directory_only": false,
    "excluded": null,
@@ -283,9 +284,9 @@
    "readable": null,
    "examples": [
     {
-     "title": "SaaS Product Director",
-     "location": "Remote (US)",
-     "url": "https://techjobsforgood.com/jobs/38634/"
+     "title": "Instructional Design Specialist - Emerging Technologies",
+     "location": "New York, NY",
+     "url": "https://www.edtech.com/jobs/instructional-design-specialist-emerging-technologies-62547"
     }
    ]
   }
@@ -294,9 +295,9 @@
   {
    "key": "reporterscommitteeforfreedomofthepress",
    "name": "Reporters Committee for Freedom of the Press",
-   "score": 0.163,
+   "score": 0.1633,
    "role": null,
-   "mission": 0.163,
+   "mission": 0.1633,
    "like": [
     "We the Action",
     "Legal Advocates for Safe Science and Technology (LASST)"
@@ -311,9 +312,9 @@
   {
    "key": "instituteforinternationallawandjusticeiilj",
    "name": "Institute for International Law and Justice (IILJ)",
-   "score": 0.1537,
+   "score": 0.1538,
    "role": null,
-   "mission": 0.1537,
+   "mission": 0.1538,
    "like": [
     "AI Now Institute",
     "Brennan Center for Justice"
@@ -328,9 +329,9 @@
   {
    "key": "pluralityinstitute",
    "name": "Plurality Institute",
-   "score": 0.1483,
+   "score": 0.1482,
    "role": null,
-   "mission": 0.1483,
+   "mission": 0.1482,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -362,9 +363,9 @@
   {
    "key": "cornelltech",
    "name": "Cornell Tech",
-   "score": 0.1359,
+   "score": 0.1356,
    "role": null,
-   "mission": 0.1359,
+   "mission": 0.1356,
    "like": [
     "AI Now Institute",
     "The University of Arizona"
