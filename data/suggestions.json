@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:57:30+00:00",
+ "generated_at": "2027-01-01T15:26:25+00:00",
  "model": "tfidf",
  "targets": 89,
  "candidates": 113,
@@ -8,7 +8,7 @@
   "leave_one_out": [
    {
     "model": "tfidf",
-    "mrr": 0.284,
+    "mrr": 0.283,
     "recall_at_10": 0.372,
     "targets": 86,
     "pool": 109
@@ -43,8 +43,8 @@
   {
    "key": "deloitte",
    "name": "Deloitte",
-   "score": 0.1246,
-   "role": 0.1578,
+   "score": 0.1247,
+   "role": 0.1581,
    "mission": 0.0914,
    "like": [
     "ICF",
@@ -67,9 +67,9 @@
   {
    "key": "syneoshealthcommercialsolutions",
    "name": "Syneos Health Commercial Solutions",
-   "score": 0.1211,
-   "role": 0.1401,
-   "mission": 0.102,
+   "score": 0.1213,
+   "role": 0.1404,
+   "mission": 0.1023,
    "like": [
     "Cambium Assessment",
     "ICF",
@@ -91,7 +91,7 @@
   {
    "key": "californiastateuniversitylongbeach",
    "name": "California State University - Long Beach",
-   "score": 0.1107,
+   "score": 0.1108,
    "role": 0.0955,
    "mission": 0.126,
    "like": [
@@ -149,9 +149,9 @@
   {
    "key": "parentstogetherfoundation",
    "name": "ParentsTogether Foundation",
-   "score": 0.0814,
+   "score": 0.0816,
    "role": null,
-   "mission": 0.0814,
+   "mission": 0.0816,
    "like": [
     "MDRC",
     "HR&A Advisors"
@@ -241,9 +241,9 @@
   {
    "key": "coteach",
    "name": "Coteach",
-   "score": 0.062,
-   "role": 0.0914,
-   "mission": 0.0326,
+   "score": 0.0619,
+   "role": 0.0915,
+   "mission": 0.0323,
    "like": [
     "Panorama Education",
     "WestEd",
@@ -270,9 +270,9 @@
   {
    "key": "syracuseuniversity",
    "name": "Syracuse University",
-   "score": 0.0712,
+   "score": 0.0707,
    "role": null,
-   "mission": 0.0712,
+   "mission": 0.0707,
    "like": [
     "Arnold Ventures",
     "UnityPoint Health"
@@ -312,9 +312,9 @@
   {
    "key": "instituteforinternationallawandjusticeiilj",
    "name": "Institute for International Law and Justice (IILJ)",
-   "score": 0.1538,
+   "score": 0.1539,
    "role": null,
-   "mission": 0.1538,
+   "mission": 0.1539,
    "like": [
     "AI Now Institute",
     "Brennan Center for Justice"
@@ -329,9 +329,9 @@
   {
    "key": "pluralityinstitute",
    "name": "Plurality Institute",
-   "score": 0.1482,
+   "score": 0.1481,
    "role": null,
-   "mission": 0.1482,
+   "mission": 0.1481,
    "like": [
     "AI Now Institute",
     "Data & Society"
@@ -363,9 +363,9 @@
   {
    "key": "cornelltech",
    "name": "Cornell Tech",
-   "score": 0.1356,
+   "score": 0.1354,
    "role": null,
-   "mission": 0.1356,
+   "mission": 0.1354,
    "like": [
     "AI Now Institute",
     "The University of Arizona"
